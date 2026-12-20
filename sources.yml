@@ -1,0 +1,58 @@
+# Upstream sources for the Muse Video 2 prompt collection.
+# mode: full = prompts included; link-only = link/context only; skip = disabled
+# parser: maps to p_<id>() in scripts/sync.py
+- id: beatapi
+  repo: BeatAPI/awesome-muse-video-2-prompts
+  branch: main
+  license: MIT
+  mode: full
+  parser: beatapi
+  note: curated Muse Video 2 / Muse Image 2 prompt gallery, 108 cases
+
+- id: apimodels
+  repo: apimodels/muse-video-2-prompts
+  branch: main
+  license: MIT
+  mode: full
+  parser: jsonl
+  note: 339 verified Muse Video 2 prompts.jsonl, capability audit
+
+- id: freebeatfit
+  repo: freebeatfit/awesome-muse-video-2-prompts
+  branch: main
+  license: MIT
+  mode: full
+  parser: freebeatfit
+  note: 56 curated prompts with reference images + previews
+
+- id: plykitai
+  repo: plykitai/awesome-muse-video-2-prompts
+  branch: main
+  license: MIT
+  mode: full
+  parser: plykitai
+  note: 50 verified showcases, 18 original 720p + 32 curated, full prompt tiers
+
+- id: mofa
+  repo: mofa-si/awesome-muse-video-2-videos
+  branch: main
+  license: MIT
+  mode: full
+  parser: mofa
+  note: 96 entries, creator videos + verbatim prompts + skill
+
+- id: joguray
+  repo: joguray821/muse-video-prompts-hub
+  branch: main
+  license: MIT
+  mode: full
+  parser: joguray
+  note: 137 Muse Video prompts, 2.0 and 1.0, searchable multilingual
+
+- id: cheercheung
+  repo: cheercheung/awesome-muse-video-2-demos
+  branch: main
+  license: MIT
+  mode: full
+  parser: cheercheung
+  note: 849 examples / 890 full videos in 11 languages
