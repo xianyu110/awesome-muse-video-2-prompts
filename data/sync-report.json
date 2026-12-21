@@ -1,10 +1,10 @@
 {
- "added": 0,
- "total": 1386,
+ "added": 123,
+ "total": 1509,
  "sources": {
   "beatapi": {
    "status": "ok",
-   "parsed": 108,
+   "parsed": 214,
    "mode": "full"
   },
   "apimodels": {
@@ -24,12 +24,12 @@
   },
   "mofa": {
    "status": "ok",
-   "parsed": 96,
+   "parsed": 111,
    "mode": "full"
   },
   "joguray": {
    "status": "ok",
-   "parsed": 138,
+   "parsed": 143,
    "mode": "full"
   },
   "cheercheung": {
