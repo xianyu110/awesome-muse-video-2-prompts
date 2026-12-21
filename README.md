@@ -3,6 +3,10 @@
 <p align="center"><a href="https://linux.do" alt="LINUX DO"><img src="https://img.shields.io/badge/LINUX-DO-FFB003.svg?logo=data:image/svg%2bxml;base64,DQo8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIxMDAiPjxwYXRoIGQ9Ik00Ni44Mi0uMDU1aDYuMjVxMjMuOTY5IDIuMDYyIDM4IDIxLjQyNmM1LjI1OCA3LjY3NiA4LjIxNSAxNi4xNTYgOC44NzUgMjUuNDV2Ni4yNXEtMi4wNjQgMjMuOTY4LTIxLjQzIDM4LTExLjUxMiA3Ljg4NS0yNS40NDUgOC44NzRoLTYuMjVxLTIzLjk3LTIuMDY0LTM4LjAwNC0yMS40M1EuOTcxIDY3LjA1Ni0uMDU0IDUzLjE4di02LjQ3M0MxLjM2MiAzMC43ODEgOC41MDMgMTguMTQ4IDIxLjM3IDguODE3IDI5LjA0NyAzLjU2MiAzNy41MjcuNjA0IDQ2LjgyMS0uMDU2IiBzdHlsZT0ic3Ryb2tlOm5vbmU7ZmlsbC1ydWxlOmV2ZW5vZGQ7ZmlsbDojZWNlY2VjO2ZpbGwtb3BhY2l0eToxIi8+PHBhdGggZD0iTTQ3LjI2NiAyLjk1N3EyMi41My0uNjUgMzcuNzc3IDE1LjczOGE0OS43IDQ5LjcgMCAwIDEgNi44NjcgMTAuMTU3cS00MS45NjQuMjIyLTgzLjkzIDAgOS43NS0xOC42MTYgMzAuMDI0LTI0LjM4N2E2MSA2MSAwIDAgMSA5LjI2Mi0xLjUwOCIgc3R5bGU9InN0cm9rZTpub25lO2ZpbGwtcnVsZTpldmVub2RkO2ZpbGw6IzE5MTkxOTtmaWxsLW9wYWNpdHk6MSIvPjxwYXRoIGQ9Ik03Ljk4IDcwLjkyNmMyNy45NzctLjAzNSA1NS45NTQgMCA4My45My4xMTNRODMuNDI2IDg3LjQ3MyA2Ni4xMyA5NC4wODZxLTE4LjgxIDYuNTQ0LTM2LjgzMi0xLjg5OC0xNC4yMDMtNy4wOS0yMS4zMTctMjEuMjYyIiBzdHlsZT0ic3Ryb2tlOm5vbmU7ZmlsbC1ydWxlOmV2ZW5vZGQ7ZmlsbDojZjlhZjAwO2ZpbGwtb3BhY2l0eToxIi8+PC9zdmc+" alt="LINUX DO Community" height="22" /></a></p>
 
 
+<!-- SEO:NORCANVAS:START -->
+> 👉 **在线浏览 / 试用全部提示词**：[Nor Canvas 提示词库](https://norcanvas.com/prompts) —— 按模型筛选、一键复制、直接生成。
+<!-- SEO:NORCANVAS:END -->
+
 > 非官方精选合集：收录 Meta **Muse Video 2** 的提示词、可复现案例与开源索引。
 > 提示词与示例图均整理自公开上游仓库，版权归原作者 / 相应仓库所有，仅作学习索引。
 
@@ -17,7 +21,7 @@
 
 ### 动作 / 武打（61）
 
-**[ 南方乡村细雨田野 ](https://x.com/yangleiocx3/status/2106341712100532723)** · @@yangleiocx3 · 来源 `apimodels`
+**[ 南方乡村细雨田野 ](https://x.com/yangleiocx3/status/2106341712100532723)** · @@yangleiocx3
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2106341470475022336/img/7Mo4N6_abwgtpLq_.jpg" width="240" alt="南方乡村细雨田野" />
 
@@ -48,7 +52,7 @@
 
 ---
 
-**[ 夜晚停车场·UNO +2 卡牌 ](https://x.com/beizhi606/status/2115886145427108239)** · @@beizhi606 · 来源 `apimodels`
+**[ 夜晚停车场·UNO +2 卡牌 ](https://x.com/beizhi606/status/2115886145427108239)** · @@beizhi606
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2115886117132337152/img/EuvVT06VztFWP7bi.jpg" width="240" alt="夜晚停车场·UNO +2 卡牌" />
 
@@ -131,7 +135,7 @@
 
 ---
 
-**[ 云端白衣蒙眼仙子 ](https://x.com/BaiSu_M/status/2115631959200223364)** · @@BaiSu_M · 来源 `apimodels`
+**[ 云端白衣蒙眼仙子 ](https://x.com/BaiSu_M/status/2115631959200223364)** · @@BaiSu_M
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2115620317389529088/img/FkXDZjZI1oDIovZt.jpg" width="240" alt="云端白衣蒙眼仙子" />
 
@@ -173,7 +177,7 @@
 
 ---
 
-**[ MMA 训练前后单硬切 R2V 锁脸与汗水疲劳质感实测（含完整原文提示词） ](https://x.com/chrisonss/status/2134352487024849005)** · 来源 `mofa`
+**[ MMA 训练前后单硬切 R2V 锁脸与汗水疲劳质感实测（含完整原文提示词） ](https://x.com/chrisonss/status/2134352487024849005)**
 
 <img src="https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134352487024849005-preview.webp" width="240" alt="MMA 训练前后单硬切 R2V 锁脸与汗水疲劳质感实测（含完整原文提示词）" />
 
@@ -279,7 +283,7 @@ The final result must look indistinguishable from an authentic TikTok before-and
 
 ---
 
-**[ 萨赫勒黎明·牧人 ](https://x.com/LigtManTogo/status/2116004346244796701)** · @@LigtManTogo · 来源 `apimodels`
+**[ 萨赫勒黎明·牧人 ](https://x.com/LigtManTogo/status/2116004346244796701)** · @@LigtManTogo
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2116003467093516288/img/S1EIMvm2dxpsZQ3o.jpg" width="240" alt="萨赫勒黎明·牧人" />
 
@@ -310,7 +314,7 @@ Humanistic documentary footage, 10 seconds, 16:9, 24fps, 1080p, Sahel at dawn, l
 
 ---
 
-**[ 居家厨房走到客厅 ](https://x.com/beizhi606/status/2114281614973010122)** · @@beizhi606 · 来源 `apimodels`
+**[ 居家厨房走到客厅 ](https://x.com/beizhi606/status/2114281614973010122)** · @@beizhi606
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2114281583586983936/img/HYL3kO2I9Qt9j8b-.jpg" width="240" alt="居家厨房走到客厅" />
 
@@ -391,7 +395,7 @@ Humanistic documentary footage, 10 seconds, 16:9, 24fps, 1080p, Sahel at dawn, l
 
 ---
 
-**[ Muse Video 2 电影级剧情与模型横评（@Gertywood5） ](https://x.com/Gertywood5/status/2133745383885185388)** · @@Gertywood5 · 来源 `apimodels`
+**[ Muse Video 2 电影级剧情与模型横评（@Gertywood5） ](https://x.com/Gertywood5/status/2133745383885185388)** · @@Gertywood5
 
 <img src="https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133745383885185388-preview.webp" width="240" alt="Muse Video 2 电影级剧情与模型横评（@Gertywood5）" />
 
@@ -405,7 +409,7 @@ Muse video 2 can't do action, its sound comes out of a cheesegrater, it's 720p. 
 
 ---
 
-**[ RUVESQ 30 秒高定香水商业广告大片（玫瑰/镜海/流金三世界 + 完整中文提示词） ](https://x.com/mzixioxio155612/status/2134105977272279115)** · 来源 `mofa`
+**[ RUVESQ 30 秒高定香水商业广告大片（玫瑰/镜海/流金三世界 + 完整中文提示词） ](https://x.com/mzixioxio155612/status/2134105977272279115)**
 
 <img src="https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134105977272279115-preview.webp" width="240" alt="RUVESQ 30 秒高定香水商业广告大片（玫瑰/镜海/流金三世界 + 完整中文提示词）" />
 
@@ -811,7 +815,7 @@ RUVESQ
 
 ---
 
-**[ 地铁车厢 ](https://x.com/beizhi606/status/2115301628387655983)** · @@beizhi606 · 来源 `apimodels`
+**[ 地铁车厢 ](https://x.com/beizhi606/status/2115301628387655983)** · @@beizhi606
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2115301606828986368/img/PM0M2NoJjXNQO4TO.jpg" width="240" alt="地铁车厢" />
 
@@ -902,7 +906,7 @@ RUVESQ
 
 ---
 
-**[ 欧式客厅·壁炉夜 ](https://x.com/beizhi606/status/2115034789447438791)** · @@beizhi606 · 来源 `apimodels`
+**[ 欧式客厅·壁炉夜 ](https://x.com/beizhi606/status/2115034789447438791)** · @@beizhi606
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2115034734447525888/img/Sa4FgAOyIVgsXdlp.jpg" width="240" alt="欧式客厅·壁炉夜" />
 
@@ -980,7 +984,7 @@ RUVESQ
 
 ### 电影 / 剧情（46）
 
-**[ 翡翠洞窟·发光锦鲤泉 ](https://x.com/hanagekkou/status/2115708607497138599)** · @@hanagekkou · 来源 `apimodels`
+**[ 翡翠洞窟·发光锦鲤泉 ](https://x.com/hanagekkou/status/2115708607497138599)** · @@hanagekkou
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2115708502543097857/img/AcUu8_GELVN2HSGz.jpg" width="240" alt="翡翠洞窟·发光锦鲤泉" />
 
@@ -994,7 +998,7 @@ RUVESQ
 
 ---
 
-**[ 日本女孩前置自拍（英文） ](https://x.com/hai_vara/status/2113847654602191191)** · @@hai_vara · 来源 `apimodels`
+**[ 日本女孩前置自拍（英文） ](https://x.com/hai_vara/status/2113847654602191191)** · @@hai_vara
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2113847264896851968/img/nIf1Ju9pI1oLPkoy.jpg" width="240" alt="日本女孩前置自拍（英文）" />
 
@@ -1008,7 +1012,7 @@ Vertical selfie video, 9:16 aspect ratio, first-person phone camera view. A 22-y
 
 ---
 
-**[ 古风甜宠·夏夜灯下 ](https://x.com/7998l201/status/2107090279086076220)** · @@7998l201 · 来源 `apimodels`
+**[ 古风甜宠·夏夜灯下 ](https://x.com/7998l201/status/2107090279086076220)** · @@7998l201
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2107089610753142784/img/raLum13usw8bVoxv.jpg" width="240" alt="古风甜宠·夏夜灯下" />
 
@@ -1032,7 +1036,7 @@ Vertical selfie video, 9:16 aspect ratio, first-person phone camera view. A 22-y
 
 ---
 
-**[ 黏土动画老鼠偷奶酪 ](https://research.meta.ai/blog/muse-video2-and-image2)** · @Meta AI Research · 来源 `freebeatfit`
+**[ 黏土动画老鼠偷奶酪 ](https://research.meta.ai/blog/muse-video2-and-image2)** · @Meta AI Research
 
 <img src="https://research.meta.ai/media/visual-check-k8r4/c30-clay/v1?resource=poster" width="240" alt="黏土动画老鼠偷奶酪" />
 
@@ -1050,7 +1054,7 @@ Sound from the first frame to the last: the cat's slow snoring, a ticking clock,
 
 ---
 
-**[ 5 张参考图 R2V 东方神话巨构之旅（5 段硬切 + 连续配乐） ](https://x.com/super_builds/status/2133354798984642864)** · 来源 `mofa`
+**[ 5 张参考图 R2V 东方神话巨构之旅（5 段硬切 + 连续配乐） ](https://x.com/super_builds/status/2133354798984642864)**
 
 <img src="https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133354798984642864-preview.webp" width="240" alt="5 张参考图 R2V 东方神话巨构之旅（5 段硬切 + 连续配乐）" />
 
@@ -1076,7 +1080,7 @@ Sound from the first frame to the last: the cat's slow snoring, a ticking clock,
 
 ---
 
-**[ 梵高星月夜油画动态 ](https://x.com/voidJan/status/2108198418728595864)** · @@voidJan · 来源 `apimodels`
+**[ 梵高星月夜油画动态 ](https://x.com/voidJan/status/2108198418728595864)** · @@voidJan
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2108196805137883138/img/EASTDVjoMDJbn0cf.jpg" width="240" alt="梵高星月夜油画动态" />
 
@@ -1090,7 +1094,7 @@ Sound from the first frame to the last: the cat's slow snoring, a ticking clock,
 
 ---
 
-**[ 夜市灯火·糖葫芦 ](https://x.com/7998l201/status/2106764215289827588)** · @@7998l201 · 来源 `apimodels`
+**[ 夜市灯火·糖葫芦 ](https://x.com/7998l201/status/2106764215289827588)** · @@7998l201
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2106764088646963200/img/P2s0EYs-yZVs7yuy.jpg" width="240" alt="夜市灯火·糖葫芦" />
 
@@ -1117,7 +1121,7 @@ Sound from the first frame to the last: the cat's slow snoring, a ticking clock,
 
 ---
 
-**[ Muse Video 2（30s）对比 Kling 4.5（45s）：零参考图水墨长镜头 ](https://x.com/vastxie/status/2133357152974844198)** · 来源 `mofa`
+**[ Muse Video 2（30s）对比 Kling 4.5（45s）：零参考图水墨长镜头 ](https://x.com/vastxie/status/2133357152974844198)**
 
 <img src="https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133357152974844198-preview.webp" width="240" alt="Muse Video 2（30s）对比 Kling 4.5（45s）：零参考图水墨长镜头" />
 
@@ -1136,7 +1140,7 @@ Native Diegetic Audio (minimalist, spacious, zero background music): [0:00–0:0
 
 ---
 
-**[ 参考图生成 3 分钟先导片 ](https://x.com/jarvis11x/status/2113157755225669993)** · @@jarvis11x · 来源 `apimodels`
+**[ 参考图生成 3 分钟先导片 ](https://x.com/jarvis11x/status/2113157755225669993)** · @@jarvis11x
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2113155584228839424/img/iIO_QwNTVBlZYtbt.jpg" width="240" alt="参考图生成 3 分钟先导片" />
 
@@ -1150,7 +1154,7 @@ Native Diegetic Audio (minimalist, spacious, zero background music): [0:00–0:0
 
 ---
 
-**[ 天台落日 ](https://x.com/7998l201/status/2106978313550102814)** · @@7998l201 · 来源 `apimodels`
+**[ 天台落日 ](https://x.com/7998l201/status/2106978313550102814)** · @@7998l201
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2106977752494817280/img/6lTeY1RNenLCz27I.jpg" width="240" alt="天台落日" />
 
@@ -1179,7 +1183,7 @@ Native Diegetic Audio (minimalist, spacious, zero background music): [0:00–0:0
 
 ### 其他案例（15）
 
-**[ 把我放进去：一句话将真人参考图替换进跳水片段 ](https://research.meta.ai/blog/muse-video2-and-image2)** · @Meta AI Research · 来源 `freebeatfit`
+**[ 把我放进去：一句话将真人参考图替换进跳水片段 ](https://research.meta.ai/blog/muse-video2-and-image2)** · @Meta AI Research
 
 <img src="https://research.meta.ai/media/visual-check-k8r4/s-pool/v1?resource=poster" width="240" alt="把我放进去：一句话将真人参考图替换进跳水片段" />
 
@@ -1193,7 +1197,7 @@ put me in this, I'm the one doing the cannonball (that's me in Image 1)
 
 ---
 
-**[ 一句话历史提示词：1903 年 12 月 17 日基蒂霍克首飞 ](https://x.com/influencer_seo/status/2133435545888129365)** · 来源 `mofa`
+**[ 一句话历史提示词：1903 年 12 月 17 日基蒂霍克首飞 ](https://x.com/influencer_seo/status/2133435545888129365)**
 
 <img src="https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133435545888129365-preview.webp" width="240" alt="一句话历史提示词：1903 年 12 月 17 日基蒂霍克首飞" />
 
@@ -1207,7 +1211,7 @@ put me in this, I'm the one doing the cannonball (that's me in Image 1)
 
 ---
 
-**[ 女大怼脸撒娇自拍 ](https://x.com/loyu266934/status/2107376078893543543)** · @@loyu266934 · 来源 `apimodels`
+**[ 女大怼脸撒娇自拍 ](https://x.com/loyu266934/status/2107376078893543543)** · @@loyu266934
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2107375576197775360/img/_TNeaZi_4zgM7brR.jpg" width="240" alt="女大怼脸撒娇自拍" />
 
@@ -1221,7 +1225,7 @@ put me in this, I'm the one doing the cannonball (that's me in Image 1)
 
 ---
 
-**[ 一句话提示词：吉祥物刷自己短视频后抬头看镜头 ](https://x.com/baaadas/status/2133432821146599689)** · 来源 `cheercheung`
+**[ 一句话提示词：吉祥物刷自己短视频后抬头看镜头 ](https://x.com/baaadas/status/2133432821146599689)**
 
 <img src="https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133432821146599689-preview.webp" width="240" alt="一句话提示词：吉祥物刷自己短视频后抬头看镜头" />
 
@@ -1235,7 +1239,7 @@ Jolly scrolling through Reels of itself, then looking at the camera.
 
 ---
 
-**[ 客厅洪流：保留原运镜与猫咪的 V2V 暴风海景改造 ](https://research.meta.ai/blog/muse-video2-and-image2)** · @Meta AI Research · 来源 `freebeatfit`
+**[ 客厅洪流：保留原运镜与猫咪的 V2V 暴风海景改造 ](https://research.meta.ai/blog/muse-video2-and-image2)** · @Meta AI Research
 
 <img src="https://research.meta.ai/media/visual-check-k8r4/s-odyssey/v1?resource=poster" width="240" alt="客厅洪流：保留原运镜与猫咪的 V2V 暴风海景改造" />
 
@@ -1249,7 +1253,7 @@ Jolly scrolling through Reels of itself, then looking at the camera.
 
 ---
 
-**[ 卧室亲吻镜头（日文） ](https://x.com/kusaionara0303/status/2116840351713649007)** · @@kusaionara0303 · 来源 `apimodels`
+**[ 卧室亲吻镜头（日文） ](https://x.com/kusaionara0303/status/2116840351713649007)** · @@kusaionara0303
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2116840329869742080/img/bQIuvdYHvlT_K40G.jpg" width="240" alt="卧室亲吻镜头（日文）" />
 
@@ -1265,7 +1269,7 @@ Jolly scrolling through Reels of itself, then looking at the camera.
 
 ---
 
-**[ 前所未有的摩托车（英文） ](https://x.com/Preda2005/status/2117725540727861333)** · @@Preda2005 · 来源 `apimodels`
+**[ 前所未有的摩托车（英文） ](https://x.com/Preda2005/status/2117725540727861333)** · @@Preda2005
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2117725508733640704/img/QSeADqYsgvH7ayNF.jpg" width="240" alt="前所未有的摩托车（英文）" />
 
@@ -1279,7 +1283,7 @@ I want a motorcycle unlike anything that's ever been built.
 
 ---
 
-**[ 推文配图一键转视频 ](https://x.com/jarvis11x/status/2108775744096604641)** · @@jarvis11x · 来源 `apimodels`
+**[ 推文配图一键转视频 ](https://x.com/jarvis11x/status/2108775744096604641)** · @@jarvis11x
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2108772251633881088/img/Q5-dMxbFqEIwn2Xw.jpg" width="240" alt="推文配图一键转视频" />
 
@@ -1293,7 +1297,7 @@ I want a motorcycle unlike anything that's ever been built.
 
 ---
 
-**[ 斯里兰卡人说 Ayubowan（英文） ](https://x.com/chenuka_j/status/2102802573099143637)** · @@chenuka_j · 来源 `apimodels`
+**[ 斯里兰卡人说 Ayubowan（英文） ](https://x.com/chenuka_j/status/2102802573099143637)** · @@chenuka_j
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2102801960847978496/img/x8GqxT6G1DVwTM93.jpg" width="240" alt="斯里兰卡人说 Ayubowan（英文）" />
 
@@ -1307,7 +1311,7 @@ Generate a video of a Sri Lankan person saying "Ayubowan"
 
 ---
 
-**[ 童话小镇骑自行车 ](https://x.com/EianLu/status/2103842716836872375)** · @@EianLu · 来源 `apimodels`
+**[ 童话小镇骑自行车 ](https://x.com/EianLu/status/2103842716836872375)** · @@EianLu
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2103842023598149632/img/r6BYCLho-ElzJI1p.jpg" width="240" alt="童话小镇骑自行车" />
 
