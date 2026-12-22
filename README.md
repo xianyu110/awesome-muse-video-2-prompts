@@ -23,11 +23,11 @@
 
 > 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。图片为原帖/官方外链，提示词点开即可复制。
 
-**当前合计 1509 条案例**（2026-12-21 更新）· 完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。
+**当前合计 1530 条案例**（2026-12-22 更新）· 完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。
 
 ### 🖼️ 图文案例速览（打开即看）
 
-### 动作 / 武打（62）
+### 动作 / 武打（69）
 
 **[ 南方乡村细雨田野 ](https://x.com/yangleiocx3/status/2106341712100532723)** · @@yangleiocx3
 
@@ -397,6 +397,36 @@ Humanistic documentary footage, 10 seconds, 16:9, 24fps, 1080p, Sahel at dawn, l
 参考图怎么上传： 大头照和三视图最好同时上传。如果平台只能传一张，就把它们拼成"左边大头照、右边三视图"的一张图，在提示词里分别指定脸部和服装。
 拆成4段生成： 建议按4个镜头分别生成（3.27秒、1.43秒、0.80秒、4.50秒），再按切镜时间点剪到一起。
 镜子最容易出错： 镜头2的镜子倒影最容易出现两个人长得不一样的问题，可以在这一段的提示词里加一句"镜中倒影与本人完全一致，同一张脸、同一套服装"。如果还是不稳，可以把这个镜头改成"背对镜头再回头"，不要镜子。
+```
+
+</details>
+
+---
+
+**[ 微表情：8 段生成 + 桥接片段 ](https://x.com/second_bassoon/status/2133697799141146822)** · @@second_bassoon
+
+<img src="https://pbs.twimg.com/amplify_video_thumb/2133325835360784385/img/AViDGUDvxmhGy9yk.jpg" width="240" alt="微表情：8 段生成 + 桥接片段" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Clip 1: Extreme close-up of an elderly man's face against a plain dark background, soft window light from the left. He stares blankly, exhausted, eyes unfocused. Very slowly, his eyebrows lift a fraction as if hearing a distant familiar voice. Real skin texture, every wrinkle and pore visible, shallow depth of field. No camera movement. Silence except faint room tone.
+
+Clip 2 (bridge): Same man, same framing and lighting, identical face and grey sweater. The faint recognition fades; his gaze drops down and to the side, jaw tightening, holding back emotion. A single slow blink. Nothing else moves.
+
+Clip 3: Same setup. He looks back up, eyes now wet and shining. His lips part slightly, then press together as he fights a tremble. A tear gathers but does not fall. Breathing becomes audible, shaky.
+
+Clip 4 (bridge): Same man and framing. He closes his eyes for two full seconds, exhales slowly through his nose, shoulders dropping as grief settles. When his eyes open, they are red-rimmed but calmer.
+
+Clip 5: Same setup. A memory seems to reach him: the corners of his mouth twitch upward against his will, a fragile, surprised half-smile through tears. He gives one small, disbelieving shake of the head.
+
+Clip 6 (bridge): Same man, same light. The half-smile softens into something grateful; he wants to speak but only manages a whispered, broken 'thank you', lips trembling, eyes locked on someone just off camera.
+
+Clip 7: Same framing. He lifts one wrinkled hand slowly into frame and presses it flat over his heart, fingers spreading, holding it there. His expression settles into quiet peace, tears finally rolling down both cheeks.
+
+Clip 8: Same setup, final beat. He lowers his hand, looks directly into the lens with clear, calm eyes, and gives a single slow nod, as if saying goodbye. Hold on his face for two seconds, then fade to black. No text, no music, only his breathing and faint room tone throughout all clips.
+
+Consistency rules for every clip: identical face, age, grey sweater, background, lighting direction and camera position; photorealistic skin; no morphing; no extra people; no captions.
 ```
 
 </details>
@@ -914,83 +944,7 @@ RUVESQ
 
 ---
 
-**[ 欧式客厅·壁炉夜 ](https://x.com/beizhi606/status/2115034789447438791)** · @@beizhi606
-
-<img src="https://pbs.twimg.com/amplify_video_thumb/2115034734447525888/img/Sa4FgAOyIVgsXdlp.jpg" width="240" alt="欧式客厅·壁炉夜" />
-
-<details open><summary>📝 提示词（点击折叠/展开）</summary>
-
-```text
-中文提示词（10.00秒）
-人物
-
-• 脸部：完全按【参考图左侧大头照】，五官、脸型、发型、发色都以大头照为准，每个镜头保持同一张脸。原视频里是深棕色长卷发，额前有碎发。
-• 服装和身材：完全按【参考图右侧三视图】。原视频里是红蓝配色的蜘蛛侠紧身连体衣，红色部分带黑色蛛网纹，胸前有黑色蜘蛛标志，手臂侧面和腋下是深蓝色，手套也是红色带蛛网纹。这些只作为没有参考时的备用。
-• 一致性：三个镜头里人物的脸、服装都不能变。
-
-场景
-
-• 室内客厅，奶白色欧式护墙板，墙上有浮雕线框装饰。
-• 背景墙上挂着黑色壁挂电视，下方是嵌入式壁炉，里面有橙红色火焰。
-• 右侧有奶白色矮柜，地面是浅灰色地毯。
-
-光线：室内偏暗的暖色调。主光从正前方偏上打在脸上，壁炉的火光在背景里形成橙色光点，整体是暗调、低饱和的暖棕色。
-
-机位：都是近距离拍摄，类似手机自拍或前置镜头的视角。镜头3是广角低机位，伸向镜头的手会有明显的透视放大。
-
-分镜
-镜头1｜0.00–1.50秒｜倾斜构图，手指轻触嘴唇
-
-• 机位：低角度仰拍，画面整体向左倾斜约 20°（荷兰角），中近景，画面里是胸部以上，背景是护墙板和天花板的角落。
-• 0.00–0.50：人物侧身微微仰头，右手抬起，手指尖轻轻放在下唇边，嘴唇微张，眼睛向下看着镜头。
-• 0.50–1.20：保持这个姿势，头往后仰的幅度略微加大，手指在唇边轻轻移动。
-• 1.20–1.50：姿势不变，镜头有轻微的手持晃动。
-
-镜头2｜1.50–6.63秒｜特写，手掌托着脸颊，歪头看镜头
-
-• 机位：平视近景到特写，画面里是头部和肩部，人物在画面中间偏左，背景右上是电视，左边是壁炉火光。镜头轻微手持晃动。
-• 1.50–2.20：硬切进来。人物头向右歪，右手手掌托住右脸颊，手指贴在耳边和颧骨上，嘴唇微张，看着镜头。
-• 2.20–2.90：头慢慢歪得更低，脸颊在手掌里蹭了一下，眼神放松。
-• 2.90–3.40：眼睛缓缓眯起，接近闭上，嘴角微微上扬。
-• 3.40–4.60：眼睛重新睁开看着镜头，嘴角慢慢上扬，露出浅浅的微笑。
-• 4.60–5.40：微笑加深，头还歪着，手继续托着脸。
-• 5.40–6.20：头慢慢往回收，接近正中，手还贴着脸颊，看着镜头。
-• 6.20–6.63：保持微笑，头微微往前探，靠近镜头。
-
-镜头3｜6.63–10.00秒｜广角低机位，对着镜头做蜘蛛侠发射蛛丝手势
-
-• 机位：广角低角度仰拍，画面略微倾斜，中近景，背景是护墙板和天花板。伸向镜头的手因为离镜头很近，透视明显放大。
-• 6.63–6.85：硬切进来。人物左手弯到脑后，右手握拳举到肩膀上方，眼睛半闭，嘴唇微张。
-• 6.85–7.10：右手快速伸向镜头，手掌张开靠近镜头，带一点运动模糊。
-• 7.10–8.00：右手做蜘蛛侠发射蛛丝的手势（中指和无名指弯下，大拇指、食指和小指伸直），手背朝向镜头，伸到镜头前，手的位置轻微晃动。左手一直放在脑后。人物歪头看着镜头，嘴角上扬。
-• 8.00–8.50：右手往回收，露出整个笑脸，开口笑着看镜头。
-• 8.50–8.90：右臂快速往上甩到头顶，有运动模糊。头向左歪，眯眼笑。
-• 8.90–9.30：双手都抱在脑后，身体微微扭动，开口笑着看镜头。
-• 9.30–9.60：右手再次快速伸向镜头，有运动模糊。
-• 9.60–10.00：右手又做发射蛛丝的手势，伸到镜头前，手背朝前，把画面右半边几乎挡住。左手放在脑后，人物歪头笑着看镜头，画面停在这里。
-
-风格：写实真人质感，高清，暗调暖色，手机自拍感的短视频，有手持晃动，快速动作带自然的运动模糊。
-
-音频：保留背景音乐。切镜点 1.50 秒和 6.63 秒对准音乐节拍。镜头3里两次伸手（6.85 秒和 9.30 秒）卡在重拍上。
-
-参数：10.00 秒，16:9 横屏，1920×1080，24fps。
-
-负面提示词：换脸、五官变形、发型改变、服装颜色或纹样变化、蛛网纹错乱、多出手指、少手指、手势错误、手部畸形、肢体扭曲、画面闪烁、文字水印、背景变形、多人出现、面罩遮脸。
-
-用法
-
-• 如果要分段生成，可以分 3 段：1.50 秒、5.13 秒、3.37 秒。镜头3动作多，也可以从 8.50 秒处再拆成两段。
-• 容易出错的地方：
-• 手势：蜘蛛侠手势很容易被生成成“摇滚手势”或多出手指。建议在提示词里明确写“中指和无名指弯曲贴住掌心，其余三指伸直”。
-• 服装：服装不能出现面罩，要露出完整的脸。
-• 镜头2：时间比较长，容易出现脸部漂移，建议在这一段把大头照的权重调高。
-```
-
-</details>
-
----
-
-### 电影 / 剧情（47）
+### 电影 / 剧情（55）
 
 **[ 翡翠洞窟·发光锦鲤泉 ](https://x.com/hanagekkou/status/2115708607497138599)** · @@hanagekkou
 
@@ -1189,7 +1143,7 @@ Native Diegetic Audio (minimalist, spacious, zero background music): [0:00–0:0
 
 ---
 
-### 其他案例（15）
+### 其他案例（19）
 
 **[ 把我放进去：一句话将真人参考图替换进跳水片段 ](https://research.meta.ai/blog/muse-video2-and-image2)** · @Meta AI Research
 
@@ -1305,6 +1259,20 @@ I want a motorcycle unlike anything that's ever been built.
 
 ---
 
+**[ 比特币刚诞生时做蠢事一句话 ](https://x.com/WolfRiccardo/status/2134014159599931591)** · @@WolfRiccardo
+
+<img src="https://pbs.twimg.com/amplify_video_thumb/2134014125453799424/img/5S27QVId9VtnSAVp.jpg" width="240" alt="比特币刚诞生时做蠢事一句话" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Make a video of someone doing something stupid back when Bitcoin first came out.
+```
+
+</details>
+
+---
+
 **[ 斯里兰卡人说 Ayubowan（英文） ](https://x.com/chenuka_j/status/2102802573099143637)** · @@chenuka_j
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2102801960847978496/img/x8GqxT6G1DVwTM93.jpg" width="240" alt="斯里兰卡人说 Ayubowan（英文）" />
@@ -1319,21 +1287,7 @@ Generate a video of a Sri Lankan person saying "Ayubowan"
 
 ---
 
-**[ 童话小镇骑自行车 ](https://x.com/EianLu/status/2103842716836872375)** · @@EianLu
-
-<img src="https://pbs.twimg.com/amplify_video_thumb/2103842023598149632/img/r6BYCLho-ElzJI1p.jpg" width="240" alt="童话小镇骑自行车" />
-
-<details open><summary>📝 提示词（点击折叠/展开）</summary>
-
-```text
-帮我做一个童话风格的，一个小女孩在童话小镇骑自行车
-```
-
-</details>
-
----
-
-> 以上为图文速览（每类最多 10 条，共 30 条）。完整 **1509** 条见 [SYNCED_CASES.md](SYNCED_CASES.md)。
+> 以上为图文速览（每类最多 10 条，共 30 条）。完整 **1530** 条见 [SYNCED_CASES.md](SYNCED_CASES.md)。
 
 同步逻辑见 `scripts/sync.py`，上游清单见 `sources.yml`，可在 Actions 页面手动触发。
 <!-- SYNC:END -->

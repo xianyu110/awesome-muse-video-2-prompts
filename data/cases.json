@@ -1,8 +1,8 @@
 {
  "name": "awesome-muse-video-2-prompts",
  "model": "Meta Muse Video 2",
- "updated_at": "2026-12-21",
- "count": 1509,
+ "updated_at": "2026-12-22",
+ "count": 1530,
  "sources": [
   {
    "id": "beatapi",
@@ -86,7 +86,7 @@
    "link-only": 0
   },
   "mofa": {
-   "full": 83,
+   "full": 97,
    "link-only": 0
   },
   "freebeatfit": {
@@ -94,7 +94,7 @@
    "link-only": 0
   },
   "joguray": {
-   "full": 21,
+   "full": 28,
    "link-only": 0
   }
  },
@@ -7313,11 +7313,11 @@
    "title_en": "Micro-expressions: 8 generations with bridge clips",
    "original_url": "https://x.com/second_bassoon/status/2133697799141146822",
    "video_url": null,
-   "poster_url": null,
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2133325835360784385/img/AViDGUDvxmhGy9yk.jpg",
    "model": "Muse Video 2",
    "duration": null,
    "ratio": null,
-   "image": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2133325835360784385/img/AViDGUDvxmhGy9yk.jpg",
    "category": "动作 / 武打",
    "also_in": []
   },
@@ -8473,11 +8473,11 @@
    "title_en": "Demon Slayer showcase, one-sentence prompt",
    "original_url": "https://x.com/SUOHA_AI/status/2133414919920136612",
    "video_url": null,
-   "poster_url": null,
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2133414506806013952/img/VUPbKK-2EQoPfdz6.jpg",
    "model": "Muse Video 2",
    "duration": null,
    "ratio": null,
-   "image": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2133414506806013952/img/VUPbKK-2EQoPfdz6.jpg",
    "category": "短剧 / 连续叙事",
    "also_in": []
   },
@@ -11965,11 +11965,11 @@
    "title_en": "Maid-café anime MV (Japanese, R2V-style)",
    "original_url": "https://x.com/Eris_Create_Lab/status/2133349374252200070",
    "video_url": null,
-   "poster_url": null,
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2133349052922368000/img/dQb8SMhhtOpEDXTt.jpg",
    "model": "Muse Video 2",
    "duration": null,
    "ratio": null,
-   "image": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2133349052922368000/img/dQb8SMhhtOpEDXTt.jpg",
    "category": "动漫 / 风格化",
    "also_in": []
   },
@@ -15683,11 +15683,11 @@
    "title_en": "THE BLOOM perfume film, 5 shots",
    "original_url": "https://x.com/badxstudio/status/2133384955082465300",
    "video_url": null,
-   "poster_url": null,
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2133382580129181696/img/R2ikjOKR0Sf_Oz9t.jpg",
    "model": "Muse Video 2",
    "duration": null,
    "ratio": null,
-   "image": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2133382580129181696/img/R2ikjOKR0Sf_Oz9t.jpg",
    "category": "动作 / 武打",
    "also_in": []
   },
@@ -16078,11 +16078,11 @@
    "title_en": "Attack on Titan showcase, one-sentence prompt",
    "original_url": "https://x.com/leaf_sanren/status/2133497429215617341",
    "video_url": null,
-   "poster_url": null,
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2133493707785789440/img/UYEKlQ7UlRJNKoHI.jpg",
    "model": "Muse Video 2",
    "duration": null,
    "ratio": null,
-   "image": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2133493707785789440/img/UYEKlQ7UlRJNKoHI.jpg",
    "category": "短剧 / 连续叙事",
    "also_in": []
   },
@@ -17121,11 +17121,11 @@
    "title_en": "Night-market selfie walk (Japanese prompt)",
    "original_url": "https://x.com/y_ruo1/status/2133449046094393735",
    "video_url": null,
-   "poster_url": null,
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2133447939951628288/img/8z1rxOepHFB2J0T2.jpg",
    "model": "Muse Video 2",
    "duration": null,
    "ratio": null,
-   "image": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2133447939951628288/img/8z1rxOepHFB2J0T2.jpg",
    "category": "角色 / 一致性",
    "also_in": []
   },
@@ -18479,11 +18479,11 @@
    "title_en": "Natural-Language Video Editing & Scene Preservation",
    "original_url": "https://x.com/techhalla/status/2133522947214041441",
    "video_url": "https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-28-techhalla-19990bde8e87.webp",
-   "poster_url": null,
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2133521359930019840/img/qr82TJf1CgeANi1i.jpg",
    "model": "Muse Video 2",
    "duration": "22s",
    "ratio": "16:9",
-   "image": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2133521359930019840/img/qr82TJf1CgeANi1i.jpg",
    "category": "广告 / 商业",
    "also_in": [
     {
@@ -22376,11 +22376,11 @@
    "title_en": "Early Bitcoin era — one-line prompt",
    "original_url": "https://x.com/WolfRiccardo/status/2134014159599931591",
    "video_url": null,
-   "poster_url": null,
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2134014125453799424/img/5S27QVId9VtnSAVp.jpg",
    "model": "Muse Video 2",
    "duration": null,
    "ratio": null,
-   "image": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2134014125453799424/img/5S27QVId9VtnSAVp.jpg",
    "category": "其他案例",
    "also_in": []
   },
@@ -28260,11 +28260,11 @@
    "title_en": "Muse video 2 确实是一句话直出！！！提示词就下面这句话。",
    "original_url": "https://x.com/leaf_sanren/status/2133492272968720710",
    "video_url": null,
-   "poster_url": null,
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2133491892369436672/img/zf5lCOnOSxhEnvor.jpg",
    "model": "Muse Video 2",
    "duration": null,
    "ratio": "16:9",
-   "image": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2133491892369436672/img/zf5lCOnOSxhEnvor.jpg",
    "category": "动漫 / 风格化",
    "also_in": [
     {
@@ -30079,11 +30079,11 @@
    "title_en": "Six people at the Eiffel Tower, 3 shots (author-declared failure)",
    "original_url": "https://x.com/ai_lifehack55/status/2133732335476736497",
    "video_url": null,
-   "poster_url": null,
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2133731243670056960/img/ePg6EKjP1WFx9dpE.jpg",
    "model": "Muse Video 2",
    "duration": null,
    "ratio": null,
-   "image": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2133731243670056960/img/ePg6EKjP1WFx9dpE.jpg",
    "category": "角色 / 一致性",
    "also_in": [
     {
@@ -33394,11 +33394,11 @@
    "title_en": "Coffee selfie vlog (unintended backpack output)",
    "original_url": "https://x.com/Preda2005/status/2133607051221946589",
    "video_url": null,
-   "poster_url": null,
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2133606479089520640/img/P7foKDroelZQqpZx.jpg",
    "model": "Muse Video 2",
    "duration": null,
    "ratio": null,
-   "image": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2133606479089520640/img/P7foKDroelZQqpZx.jpg",
    "category": "动漫 / 风格化",
    "also_in": [
     {
@@ -37360,11 +37360,11 @@
    "title_en": "Morning routine lifestyle vlog",
    "original_url": "https://x.com/johnAGI168/status/2133481463278370935",
    "video_url": null,
-   "poster_url": null,
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2133480892681138176/img/ZrIOcMXVohMsHJJv.jpg",
    "model": "Muse Video 2",
    "duration": null,
    "ratio": null,
-   "image": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2133480892681138176/img/ZrIOcMXVohMsHJJv.jpg",
    "category": "电影 / 剧情",
    "also_in": []
   },
@@ -38978,11 +38978,11 @@
    "title_en": "Hair-oil UGC ad, Chinese creator variation",
    "original_url": "https://x.com/mukuarchives/status/2133591803198833096",
    "video_url": null,
-   "poster_url": null,
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2133413263132233728/img/HehvJRMk_6uSMiiR.jpg",
    "model": "Muse Video 2",
    "duration": null,
    "ratio": null,
-   "image": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2133413263132233728/img/HehvJRMk_6uSMiiR.jpg",
    "category": "动作 / 武打",
    "also_in": []
   },
@@ -40297,11 +40297,11 @@
    "title_en": "Bathroom serum UGC testimonial",
    "original_url": "https://x.com/arcads_ai/status/2133575695179866503",
    "video_url": null,
-   "poster_url": null,
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2133575293507952640/img/4RgSXdHat-ifgXO0.jpg",
    "model": "Muse Video 2",
    "duration": null,
    "ratio": null,
-   "image": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2133575293507952640/img/4RgSXdHat-ifgXO0.jpg",
    "category": "电影 / 剧情",
    "also_in": [
     {
@@ -44325,11 +44325,11 @@
    "title_en": "The rugby interview — mistaken identity",
    "original_url": "https://x.com/gokayfem/status/2133503846487846987",
    "video_url": null,
-   "poster_url": null,
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2133376397745758208/img/5s9g_8sxR9DSYyHj.jpg",
    "model": "Muse Video 2",
    "duration": null,
    "ratio": null,
-   "image": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2133376397745758208/img/5s9g_8sxR9DSYyHj.jpg",
    "category": "动作 / 武打",
    "also_in": []
   },
@@ -45439,11 +45439,11 @@
    "title_en": "Seaside promenade, straw hat (from reference)",
    "original_url": "https://x.com/daiusami/status/2133573526028189944",
    "video_url": null,
-   "poster_url": null,
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2133573299389255680/img/xCDfEG38Ljwll81b.jpg",
    "model": "Muse Video 2",
    "duration": null,
    "ratio": null,
-   "image": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2133573299389255680/img/xCDfEG38Ljwll81b.jpg",
    "category": "动作 / 武打",
    "also_in": []
   },
@@ -46544,11 +46544,11 @@
    "title_en": "The Stopped Clock — Hong Kong crime short",
    "original_url": "https://x.com/joshesye/status/2133463965032222865",
    "video_url": null,
-   "poster_url": null,
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2133463537620058113/img/cWLf5qK7CD38vwkv.jpg",
    "model": "Muse Video 2",
    "duration": null,
    "ratio": null,
-   "image": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2133463537620058113/img/cWLf5qK7CD38vwkv.jpg",
    "category": "电影 / 剧情",
    "also_in": []
   },
@@ -46805,11 +46805,11 @@
    "title_en": "Cube-stacking logic puzzle — 7 ordered moves, one continuous shot",
    "original_url": "https://x.com/Gdgtify/status/2134144194289516568",
    "video_url": null,
-   "poster_url": null,
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2133570294048542720/img/oVJcAGbN_plY9elj.jpg",
    "model": "Muse Video 2",
    "duration": null,
    "ratio": null,
-   "image": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2133570294048542720/img/oVJcAGbN_plY9elj.jpg",
    "category": "其他案例",
    "also_in": []
   },
@@ -47134,11 +47134,11 @@
    "title_en": "Night apartment selfie — quiet emo mood, 9:16 one-take",
    "original_url": "https://x.com/liukx348306/status/2134853066503623151",
    "video_url": null,
-   "poster_url": null,
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2134853034165575680/img/Az9YKCwopBobb69f.jpg",
    "model": "Muse Video 2",
    "duration": null,
    "ratio": null,
-   "image": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2134853034165575680/img/Az9YKCwopBobb69f.jpg",
    "category": "动漫 / 风格化",
    "also_in": []
   },
@@ -47299,11 +47299,11 @@
    "title_en": "8-second emotional acting test — holding back tears, then laughing",
    "original_url": "https://x.com/Segmind_ai/status/2134859014391423346",
    "video_url": null,
-   "poster_url": null,
+   "poster_url": "https://pbs.twimg.com/ext_tw_video_thumb/2134858996427190272/pu/img/v1m4yl6qK6nc8OAi.jpg",
    "model": "Muse Video 2",
    "duration": null,
    "ratio": null,
-   "image": null,
+   "image": "https://pbs.twimg.com/ext_tw_video_thumb/2134858996427190272/pu/img/v1m4yl6qK6nc8OAi.jpg",
    "category": "其他案例",
    "also_in": []
   },
@@ -48153,11 +48153,11 @@
    "title_en": "One-line video replication — restyle the alien",
    "original_url": "https://x.com/Gooda6ii/status/2134858112511119665",
    "video_url": null,
-   "poster_url": null,
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2134857704963194881/img/t6O8NrOW_79TqAl-.jpg",
    "model": "Muse Video 2",
    "duration": null,
    "ratio": null,
-   "image": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2134857704963194881/img/t6O8NrOW_79TqAl-.jpg",
    "category": "其他案例",
    "also_in": []
   },
@@ -48186,11 +48186,11 @@
    "title_en": "Christmas snow at Bondi Beach — bystander phone recording",
    "original_url": "https://x.com/jerrod_lew/status/2134611458088689974",
    "video_url": null,
-   "poster_url": null,
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2134611292191326208/img/7RM-UnRU36Tk6O_w.jpg",
    "model": "Muse Video 2",
    "duration": null,
    "ratio": null,
-   "image": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2134611292191326208/img/7RM-UnRU36Tk6O_w.jpg",
    "category": "电影 / 剧情",
    "also_in": []
   },
@@ -50666,6 +50666,691 @@
    "ratio": "16:9",
    "image": null,
    "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "005386d58c",
+   "added_at": "2026-12-22",
+   "keys": [
+    "t:6420bc15f2e99af3",
+    "x:2135190039353307139"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "单张原画一次直出 13 秒原创企鹅帽角色动感动画 MV（含原生配乐）",
+   "title_zh": "单张原画一次直出 13 秒原创企鹅帽角色动感动画 MV（含原生配乐）",
+   "title_en": "13s Original Penguin-Hoodie Character Anime MV with Native Soundtrack (1 Illustration)",
+   "original_url": "https://x.com/onomatoai/status/2135190039353307139",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135190039353307139-video.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135190039353307139-preview.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135190039353307139-preview.webp",
+   "category": "动漫 / 风格化",
+   "also_in": []
+  },
+  {
+   "id": "07fad09611",
+   "added_at": "2026-12-22",
+   "keys": [
+    "fp:3603b6fd0ae70819",
+    "t:11a404a3934132a6",
+    "x:2134960570487001598"
+   ],
+   "mode": "full",
+   "prompt": "第1段：大远景渔村全貌（蚵壳屋顶、渔船海面）→远景巷中他提花篮走来→中景推开老宅木门。清晨薄雾。\n第2段：全景小院奶奶晒渔网→中景奶奶抬头→祖孙相见，奶奶惊喜笑。\n第3段：中景他笨拙给奶奶簪花，手抖→手部特写一朵花掉地上→中景祖孙相视而笑。\n第4段：中景奶奶握住他的手手把手教簪花，簪花围渐成形→近景祖孙相视而笑。\n第5段（待补）：中景奶奶坐镜前、他身后扶肩→缓推奶奶近景，触花、眼眶泛红却笑着。\n第6段（待补）：大远景夕阳海边祖孙坐海堤，他靠奶奶肩望海，镜头缓拉远渐暗。",
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "38 秒泉州蟳埔簪花东方美学微电影：孙子笨拙为奶奶戴簪花（附分段中文提示词）",
+   "title_zh": "38 秒泉州蟳埔簪花东方美学微电影：孙子笨拙为奶奶戴簪花（附分段中文提示词）",
+   "title_en": "38s Eastern-Aesthetic Quanzhou Floral Headdress (Zanhua) Micro-Film (With Storyboard Prompt)",
+   "original_url": "https://x.com/123dghas/status/2134960570487001598",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134960570487001598-video.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134960570487001598-preview.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134960570487001598-preview.webp",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "11c25df6cc",
+   "added_at": "2026-12-22",
+   "keys": [
+    "fp:065a1cce822a92fc",
+    "t:ac148c97ffbcec48",
+    "x:2135084134796005428"
+   ],
+   "mode": "full",
+   "prompt": "The prompt (Muse Video 2.0, 30s, 9:16): 30 seconds, premium sportswear commercial, vertical, snowy city rooftops at dusk, realistic, dynamic tracking camera. 0-10s: opens mid-air: a runner in bright white sneakers leaping between two rooftops, snow puffing off the ledge. 10-20s: a fast tracking shot alongside the runner sprinting across a snow-covered rooftop, breath visible in the cold air, city lights bokeh below. 20-30s: the runner lands in a spray of snow, skids to a stop and looks at the camera, final frame holds on the white sneakers in the snow. No text, no logo, no watermark.",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@0hearl",
+    "url": "https://x.com/0hearl"
+   },
+   "title": "雪地屋顶跑者：运动品牌广告，30秒竖屏",
+   "title_zh": "雪地屋顶跑者：运动品牌广告，30秒竖屏",
+   "title_en": "Snowy rooftop runner — sportswear commercial, 30s vertical",
+   "original_url": "https://x.com/0hearl/status/2135084134796005428",
+   "video_url": null,
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2134946529131507713/img/ZtxDAfhPvuFsLkQ4.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2134946529131507713/img/ZtxDAfhPvuFsLkQ4.jpg",
+   "category": "广告 / 商业",
+   "also_in": []
+  },
+  {
+   "id": "153df748dc",
+   "added_at": "2026-12-22",
+   "keys": [
+    "fp:46ea023e2a5c2cc8",
+    "t:5536b0d8de577f5e",
+    "x:2134999097668968607"
+   ],
+   "mode": "full",
+   "prompt": "[Image 1] is a frame from a feature film, a science-fiction comedy. Make its fast-cut 25-second theatrical trailer: about twenty shots, hard cuts, every shot in the world, design and palette of Image 1, building to a climax. Tone: funny from the first shot, quick comic timing, visual gags, dry spoken lines, real stakes played straight",
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "单张 Midjourney V9 剧照 → 25 秒 20 镜快切科幻喜剧院线预告片（含原文提示词）",
+   "title_zh": "单张 Midjourney V9 剧照 → 25 秒 20 镜快切科幻喜剧院线预告片（含原文提示词）",
+   "title_en": "25s Fast-Cut Sci-Fi Comedy Theatrical Trailer (~20 Shots from 1 MJ V9 Still + Prompt)",
+   "original_url": "https://x.com/maxescu/status/2134999097668968607",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134999097668968607-video.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134999097668968607-preview.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134999097668968607-preview.webp",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "2b5461c281",
+   "added_at": "2026-12-22",
+   "keys": [
+    "t:d5fdecd40876f22b",
+    "x:2135030259766444092"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "单提示词 30 秒阿根廷社区球赛赛后手持采访实拍感直出",
+   "title_zh": "单提示词 30 秒阿根廷社区球赛赛后手持采访实拍感直出",
+   "title_en": "30s Post-Match Neighborhood Soccer Handheld Interview (Single Prompt)",
+   "original_url": "https://x.com/CaveCoder/status/2135030259766444092",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135030259766444092-video.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135030259766444092-preview.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135030259766444092-preview.webp",
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "2d7f6eaf5b",
+   "added_at": "2026-12-22",
+   "keys": [
+    "fp:b07aacf5816248d1",
+    "t:5a99720200247d6b",
+    "x:2134926417406415231"
+   ],
+   "mode": "full",
+   "prompt": "【MUSE 单镜 30 秒主提示词：故宫黄金时刻纪录片】\n超写实 8K IMAX 纪录片影像，拍摄北京明清故宫（Gugong），为单次连续 30 秒不间断长镜头设计，要求画面在时间上极度稳定：零闪烁、零掉帧、零 AI 变形，物理规律严格一致。使用 ARRI Alexa 65 大画幅电影摄影机拍摄，35mm–50mm 平滑球面镜头质感，真 24fps，180 度快门角，ACEScct 自然电影级反差，细腻有机的银盐颗粒，暗部层次丰富，高光过渡干净。\n【锁定的物理常量】\n黄金时刻傍晚，低角度夕阳固定于西南偏西方向，仰角 14 度，投下细长清晰的斜影。持续微风严格锁定为从左至右 2.2 米 / 秒，以完全一致的方式吹动每一面旗帜、柳枝、袍角与香烟。建筑几何严格锁定：红色立柱笔直，墙体绝对垂直，黄琉璃屋顶左右对称，带窑烧陶瓷的光泽、发丝般的开片纹与真实的风化痕迹。没有现代游客，没有现代物件，没有突然的曝光跳变。\n【连续 30 秒单镜调度】\n00–03 秒：摄影机稳稳滑行在南北中轴线上方 90 米，笔直向北推向午门。下方是广阔对称、闪着光的黄琉璃屋顶海洋，在暖金阳光下铺开；屋脊小兽的剪影在清透的琥珀蓝天空中轮廓锐利，远处有北京特有的柔和薄霾。\n03–06 秒：阻尼平顺下降至 50 米；掠射阳光显出风化的红砖墙层、内凹的格子窗，以及高大城台两翼上手绘的青绿金彩画檐口。\n06–09 秒：低空流畅贴掠过双阙楼与墨玉色的金水河；白色石桥干净地拱在水面之上，水面泛着真实的多尺度风纹反光，严格从左向右移动，不出现频闪。\n09–12 秒：精确稳定的滑行，直接穿过午门中央石券门洞；厚重砖石拱壁以真实的视差从画面两侧快速掠过，投影深重，几何零变形。\n12–15 秒：不间断驶出，进入阳光充沛的巨大外朝广场；风化的灰色花岗岩地砖板缝清晰，拖着长长的斜影。远处汉白玉栏杆旁的仪仗丝绸旗幡，以同步的从左至右波浪状飘动。\n15–18 秒：匀速贴地滑轨，沿中央御道推进至太和门；两侧身着暗绛红与靛蓝丝袍的明清侍卫静立不动，手握仪仗戟，袍角被风轻轻掀起，同一方向向右。\n18–21 秒：平顺穿行于太和门廊下；两侧巨大的朱红木柱与铜箍柱础干净掠过，头顶雕金藻井与彩绘斗拱在暖色反弹光中清晰锐利。\n21–24 秒：广场展开，正对太和殿三层汉白玉台基；摄影机在推进中做 12 度的缓幅上摇，捕捉水晶般的石材纹理、雕龙螭首与泛光的铜香炉上的金光。\n24–27 秒：近距离滑过雕花汉白玉栏杆与一只冒烟的铜香炉；浅色檀香烟雾的细薄丝缕轻轻卷起，顺风平稳向右飘移，边缘柔和半透明，无块状噪点。\n27–30 秒：一个庄严的上升弧线揭示镜头，优雅升到太和殿重檐金顶上方，略微后拉，框入整条对称的金色宫殿轴线，尽头融进温暖的琥珀紫色暮霭，地平线稳定至最后一帧。\n二、Muse 单次直出 30 秒音频提示词（中文版）\n【MUSE 单镜 30 秒音频：杜比全景声纪录片声景】\n真实电影纪录片现场录音，96kHz/24bit 自然保真，-24 LUFS，无现代交通声，无合成嗡鸣，无突发音频断点。声学过渡与摄影机位置严格同步、物理准确，风向从左至右 2.2 米 / 秒：\n00–06 秒：开阔通透的高空风声掠过广袤瓦顶，下降过程中音高轻微降低，伴以燕翅拍击声微弱地在左右声场间移动。\n06–09 秒：静水轻拍雕花石岸，涟漪质感清晰，左声场有柔和的柳叶窸窣。\n09–12 秒：进入午门石券门洞时的自然声遮挡：高频平滑衰减约 6dB，温暖空旷的低中频拱顶共鸣（120–250Hz）包裹听者，夹杂极轻的远处脚步声残响。\n12–15 秒：骤然展开进入阳光外朝广场：红墙之间宽阔干燥的拍击回声（RT60 约 3.2 秒），伴有稀疏、有节奏的软底布靴踏在花岗岩上的脚步声。\n15–18 秒：贴地层次中，静止侍卫丝绸袍角的细微立体声摩擦、戟杆轻微的木质吱呀，以及同步轻响的旗幡拍动。\n18–21 秒：太和门斗拱下方短暂而亲密的木质顶棚共鸣，院中风声转柔。\n21–24 秒：开阔阳光下的汉白玉台基环境声，一声深沉庄严的古代铜磬从宫殿深处响起，泛音丰富、有机地绽放。\n24–27 秒：檀香阴燃的极轻嘶嘶声随微风自左向右掠过，与铜磬悠长的暖色余韵交织。\n27–30 秒：高空中暮色风势平顺回升，铜磬最后的庄严泛音自然消散，归于静谧。\n三、统一反向词（分别填入视频 / 音频负面框）\n视频反向词：闪烁、频闪、掉帧、卡顿、抖动、晃动、变形、建筑扭曲、立柱歪斜、屋顶融化、贴图滑动、烟雾沸腾、模糊、虚焦、低分辨率、CG 塑料感、虚幻引擎质感、过饱和、高光死白、暗部死黑、现代游客、现代汽车、电线、突然切镜、快速变焦、水印、文字。\n音频反向词：现代交通声、汽车喇叭、飞机嗡鸣、游客喧哗、快门声、电子合成器、激昂史诗鼓、预告片低音冲击、假风声、失真低频、削波、数码刺耳感、突然静音、爆音、嘶声。",
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "30 秒黄金时刻 IMAX 一镜到底飞越明清故宫纪录片（锁物理常量 + 2000 字完整中文提示词）",
+   "title_zh": "30 秒黄金时刻 IMAX 一镜到底飞越明清故宫纪录片（锁物理常量 + 2000 字完整中文提示词）",
+   "title_en": "30s Golden-Hour IMAX Single-Take Documentary Gliding Through the Forbidden City (Full Prompt)",
+   "original_url": "https://x.com/Juntaohello/status/2134926417406415231",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134926417406415231-video.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134926417406415231-preview.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134926417406415231-preview.webp",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "45e5ed6b05",
+   "added_at": "2026-12-22",
+   "keys": [
+    "t:c6017e5ef27b4149",
+    "x:2135003169029800298"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "四模型同屏四宫格对比：Muse 初代 vs Muse Video 2 vs Seedance 2.6 vs Google Flow（雪地小橘猫）",
+   "title_zh": "四模型同屏四宫格对比：Muse 初代 vs Muse Video 2 vs Seedance 2.6 vs Google Flow（雪地小橘猫）",
+   "title_en": "4-Model Quadrant Same-Prompt Test: Muse v1 vs Muse Video 2 vs Seedance 2.6 vs Google Flow",
+   "original_url": "https://x.com/MeME2P00/status/2135003169029800298",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135003169029800298-video.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135003169029800298-preview.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135003169029800298-preview.webp",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "4a332cdf1b",
+   "added_at": "2026-12-22",
+   "keys": [
+    "fp:2268ba0bf27a3533",
+    "t:85bdffaac8732449",
+    "x:2134936411371352096"
+   ],
+   "mode": "full",
+   "prompt": "The prompt (Muse Video 2.0, 28s, 9:16):\n\n28 seconds, premium drinks commercial, vertical, photoreal macro cinematography, cold blue light. The glass is plain clear glass with no label, no sticker, no logo and no text on it anywhere. The ice is real ice: irregular, slightly cloudy in the center, wet melting edges.\n0-9s: opens already in extreme slow motion: sparkling water pouring into a clear glass over real ice, thousands of bubbles rising like snow falling upward, a lime wheel drifting down.\n9-18s: a woman in a white knit sweater on a sunny snowy balcony lifts the plain glass and takes a sip; as she swallows, soft snow starts falling around her from a clear blue sky. She opens her eyes, surprised, and laughs.\n18-28s: a crisp voiceover says: \"Glace. It's basically snow you can drink.\" Last 6 seconds: no dialogue, macro bubbles rising in the plain glass with snowflakes landing on the rim.\nNative sound: pouring, fizz, ice clinks, crisp minimal music.",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@0hearl",
+    "url": "https://x.com/0hearl"
+   },
+   "title": "气泡水微距广告：能喝的雪，28秒竖屏",
+   "title_zh": "气泡水微距广告：能喝的雪，28秒竖屏",
+   "title_en": "Sparkling drink macro — snow you can drink, 28s vertical ad",
+   "original_url": "https://x.com/0hearl/status/2134936411371352096",
+   "video_url": null,
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2134934022497181696/img/RTd7OAzFg5gC5Cy9.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2134934022497181696/img/RTd7OAzFg5gC5Cy9.jpg",
+   "category": "广告 / 商业",
+   "also_in": []
+  },
+  {
+   "id": "5fedad7f83",
+   "added_at": "2026-12-22",
+   "keys": [
+    "fp:ad6205ce25c03aa2",
+    "t:77c7731f1670dc95",
+    "x:2135012923999506702"
+   ],
+   "mode": "full",
+   "prompt": "15-second high-fashion lookbook video with animated graphic design overlays. Same man throughout: man in his mid-30s with dark hair, well groomed beard and mustache, black rectangular sunglasses, confident expression with occasional slight smile. Studio setting with continuous falling white particles. Bold black, white, and red graphic system: large sans-serif typography that animates in (slides, scales, and reveals), numbered looks, color blocks, abstract lines, grids, and barcodes that move and settle.\n\n0–1.5s: Full-body of the man standing in an oversized grey suit jacket and wide grey trousers over a black t-shirt, hands in pockets. Large white “01” animates in on the left. “FASHION LOOKBOOK” and “PARIS MILAN LONDON” appear above. Abstract white lines and a barcode slide into place on the dark grey background. Particles fall.\n\n1.5–3s: Medium shot, man in the grey suit turns his head. Massive white “HEIS” letters slam and scale into frame with red accent bars sliding across. Cut to close-up of his face as the text holds and subtle UI lines move.\n\n3–4.5s: Full-body of the man in a black leather bomber jacket and dark wide trousers, hands in pockets. Large white “02 LEATHER” text animates across the frame while geometric black and white panels and red blocks shift and lock into place.\n\n4.5–6s: Man walks forward in a cream ivory double-breasted suit. Large “03 IVORY” letters reveal and stretch across the background with marble and abstract shapes. Cut to side/back view in a burgundy leather jacket as “04 BURGUNDY” and red panels slide in and settle.\n\n6–7.5s: Close-up of the man smiling in the burgundy leather jacket as the text holds. Then close-up in a black/white/red sport racing jacket on a red background while “05 SPORT” and digital UI elements animate on screen.\n\n7.5–9s: Lower-body shot of black track pants with white side stripes and chunky sneakers on a red floor as graphic elements shift. Then the man crouches in a light-wash denim jacket and loose jeans while large white “06 DENIM” letters scale and lock behind him.\n\n9–11s: Side view of the man in a grey oversized coat with a long red scarf flowing. Full-body standing pose as large white “07 GRAPHITE” text and “FINAL LOOK” animate in with barcode and grid elements sliding into position.\n\n11–13s: Man walks then stands in a dark pinstripe double-breasted suit, white shirt, and black tie while large white “08 TAILORING” letters animate across the black background with a red bar sliding in from the top.\n\n13–15s: Final full-body of the man standing with arms crossed in a solid black suit. Big white “HEIS” text with a red vertical stripe animates and locks into place. Particles continue falling.\n\nThroughout: continuous white particles falling, clean studio lighting, sharp fashion editorial look, hard cuts between looks, all typography and graphic elements animate in with slide, scale, and reveal motion. No speech. Sound: driving electronic fashion track with deep bass, crisp percussion, and whooshes synced to the text and cut animations, playing the whole time. No dialogue.",
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "15 秒男士高定 Lookbook 动态杂志排版大片（HEIS / 05 SPORT / 08 TAILORING + 完整提示词）",
+   "title_zh": "15 秒男士高定 Lookbook 动态杂志排版大片（HEIS / 05 SPORT / 08 TAILORING + 完整提示词）",
+   "title_en": "15s High-Fashion Menswear Lookbook with Kinetic Graphic Overlays (Full Prompt)",
+   "original_url": "https://x.com/rovvmut_/status/2135012923999506702",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135012923999506702-video.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135012923999506702-preview.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135012923999506702-preview.webp",
+   "category": "对话 / 音效",
+   "also_in": []
+  },
+  {
+   "id": "607c465ed9",
+   "added_at": "2026-12-22",
+   "keys": [
+    "fp:5cc010933a29d609",
+    "t:102ad2c937b62af4",
+    "x:2135164202004439187"
+   ],
+   "mode": "full",
+   "prompt": "30 秒、16:9 横屏，一次直出，一镜到底，不要切镜，不要拆成多段。全程同一个人，人物一致性最高优先级：同一张脸、同一发型、同一套衣服，不许换脸、换发型、换装。无字幕、无水印、不要配乐；声音是她本人的中文原声台词和笑声，口型与台词同步，环境声（海浪声、远处海鸥叫、清晨微风）打底。她的声音是年轻女性自然清亮的普通话，语气轻快带一点刚睡醒的慵懒。\n人物锁定：年轻成年东亚女性，黑色长直发自然披散、发尾被海风轻轻吹动，淡妆，白色宽松衬衫外搭米色针织背心，浅蓝色牛仔短裤，赤脚踩在湿沙滩上，手里拎着一双白色凉鞋。\n场景：清晨日出时分的海滩，天边橙粉色朝霞，海面平静泛着金光，远处有低矮的礁石和一艘小渔船，沙滩上散落着贝壳和海星，空气里有薄薄的海雾。\n分秒节拍（严格按秒执行）：\n0.0–3.0 秒：虚焦开场，镜头从她背影缓缓推进、逐渐对焦；她站在水边看日出，头发被风吹动，无台词，只有海浪声。\n3.0–6.0 秒：她回头看向镜头，笑着打招呼，口型对齐台词：「早啊，你也起这么早？」\n6.0–11.0 秒：她拎着凉鞋走进浅水，浪花没过脚踝，她低头看水，台词：「昨晚睡得好吗？我梦见自己在海边捡贝壳。」\n11.0–16.0 秒：她弯腰捡起一枚白色贝壳，举到镜头前展示，台词：「你看这个，像不像一颗小月亮？」\n16.0–21.0 秒：她把贝壳贴到耳边听，闭眼微笑，台词：「嘘……好像真的能听见海的声音。」\n21.0–26.0 秒：她沿着水边慢慢走，裙摆和发尾被风吹起，台词：「新的一天开始啦，咱们一起加油吧。」\n26.0–30.0 秒：她停下脚步，回头对镜头挥手，笑出声，台词：「明天见，记得早点睡哦。」镜头缓慢拉远，以她和日出同框收尾。\n负面要求：不要换脸、不要变装、不要多出人物、不要字幕、不要水印、不要配乐、不要口型错位、不要手指畸形。",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@Cameronuw5t",
+    "url": "https://x.com/Cameronuw5t"
+   },
+   "title": "海边日出一镜到底：中文原声台词，30秒横屏",
+   "title_zh": "海边日出一镜到底：中文原声台词，30秒横屏",
+   "title_en": "Sunrise beach one-take — Mandarin dialogue, 30s landscape",
+   "original_url": "https://x.com/Cameronuw5t/status/2135164202004439187",
+   "video_url": null,
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2135163156645523456/img/sT-WMX0U0MLL-M3N.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2135163156645523456/img/sT-WMX0U0MLL-M3N.jpg",
+   "category": "角色 / 一致性",
+   "also_in": []
+  },
+  {
+   "id": "6171c6e58f",
+   "added_at": "2026-12-22",
+   "keys": [
+    "fp:c71e4a099c1731f4",
+    "t:0903f494b3887092",
+    "x:2135191104102543469"
+   ],
+   "mode": "full",
+   "prompt": "Step 1（用 Codex 生成图片）：画一只橘色小猫，鼻梁有一道白纹，脖子系着天蓝色三角方巾，圆脸大眼，暖黄色背景，粗线条彩色漫画风格，竖版，不加文字。\nStep 2（打开 Muse，上传图片，输入提示词）：生成一段 6 秒横版动画，保持猫咪原有特征。镜头固定在木桌边，橘猫听见开罐声，从远处朝镜头飞奔过来，四只脚跑得飞快，耳朵和方巾被风吹起。跑到木桌前急刹车，低头看罐头，发现里面全是玉米，耳朵耷拉下来，表情失望又委屈。画面明亮，动作连贯，不要文字，不要水印。",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@xoyif63862452",
+    "url": "https://x.com/xoyif63862452"
+   },
+   "title": "橘猫冲向罐头：照片变6秒动画",
+   "title_zh": "橘猫冲向罐头：照片变6秒动画",
+   "title_en": "Orange cat runs for the can — 6s animation from a photo",
+   "original_url": "https://x.com/xoyif63862452/status/2135191104102543469",
+   "video_url": null,
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2134880732506185728/img/V2IbVmG55ZmBI7Na.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2134880732506185728/img/V2IbVmG55ZmBI7Na.jpg",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "65b27300f6",
+   "added_at": "2026-12-22",
+   "keys": [
+    "t:1a1d6abaedf8c78e",
+    "x:2135100712799604822"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "15 秒网球场原创动画原生俄语对白与口型同步实测",
+   "title_zh": "15 秒网球场原创动画原生俄语对白与口型同步实测",
+   "title_en": "15s Sunlit Tennis-Court Original Anime Scene Testing Native Russian Dialogue & Lip-Sync",
+   "original_url": "https://x.com/Scarab2000/status/2135100712799604822",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135100712799604822-video.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135100712799604822-preview.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135100712799604822-preview.webp",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "93eef6787c",
+   "added_at": "2026-12-22",
+   "keys": [
+    "fp:b29710ba2161544a",
+    "t:5682a6bcbf1e3bb5",
+    "x:2135099680971514178"
+   ],
+   "mode": "full",
+   "prompt": "[Image 1] is a frame from a science-fiction feature film. Make the 25-second scene it belongs to, beginning on the exact frame of Image 1 and keeping its people, faces, clothes, place, light and colour. One single continuous shot with no cuts: it holds the frontal close-up of Image 1, screen light on her wet skin, and barely moves. A rover driver on the last shift of a fifteen-year mission talks to her machine on another world as she parks it for good. Spoken lines: She: \"Okay, old girl. Last hill.\" She watches. \"Ninety days, they gave you. Fifteen years.\" A small proud laugh. \"Park facing east. No. East. There.\" She breathes out. \"You'll get the sunrise.\" Her finger hovers. \"I'm switching your heater off now.\" Her eyes shine. \"Good girl.\" Award-level screen acting, completely believable: small and unforced, the thought arriving in the eyes before each line, breath catching, voices low and natural with real pauses, nothing theatrical. Shot on RED V-RAPTOR with a Laowa Argus spherical lens, wide aperture, shallow depth of field: the eyes stay precisely focused, lights far behind become large soft round highlights, pores and wet skin texture stay visible, restrained handheld breathing with focus following small head movements. Each line is spoken once, clearly, in the order written, by the person named; the last word comes a few seconds before the end and the scene finishes in silence on a living face. Photoreal live action. Native production sound and the spoken voices only, no music. No captions, no subtitles, no titles, no added text; the camera and lens describe the image only. End on a lit frame that is still in motion.",
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "Midjourney V9 首帧 → 25 秒一镜到底科幻片告别独白演技实测（含完整英文提示词）",
+   "title_zh": "Midjourney V9 首帧 → 25 秒一镜到底科幻片告别独白演技实测（含完整英文提示词）",
+   "title_en": "25s Unbroken Sci-Fi Feature-Film Acting Monologue: Rover Driver Saying Goodbye (MJ V9 + Prompt)",
+   "original_url": "https://x.com/maxescu/status/2135099680971514178",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135099680971514178-video.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135099680971514178-preview.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135099680971514178-preview.webp",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "a5c3af411d",
+   "added_at": "2026-12-22",
+   "keys": [
+    "fp:9bb5337e92e729c1",
+    "t:d2f045be5149ac7e",
+    "x:2135175466285957329"
+   ],
+   "mode": "full",
+   "prompt": "《雪泊江南》 Snowfall over Jiangnan\n统一提示词（每段均需添加）\n16:9横屏，真人实景摄影质感，东方美学，写实电影感，中国江南古镇雪夜。三段共30秒，每段10秒，内含4个2.5秒镜头，镜头之间硬切，不用淡入淡出转场。\n三段是同一座江南古镇、同一场雪、同一夜晚。粉墙黛瓦的明清民居、单孔石拱桥、临河木质长廊、乌篷船、青石河埠、枯柳、旧木窗与沿河纸灯笼保持一致，建筑尺度真实，空间关系合理。\n整体为月白、青灰、墨色与暖黄灯光的低饱和配色。雪花持续飘落，落在屋瓦、桥栏、船篷和石板路上；河面平静，倒影被细雪和微波轻轻打碎。无人物正脸特写，无现代建筑，无霓虹灯，无文字，无水印。\n第一段（0–10秒）｜入夜水巷\n0–2.5秒（硬切）｜雪落屋瓦\n高机位俯拍层层叠叠的江南屋顶，黛瓦覆雪，粉墙在月光下泛着冷白。雪花从画面上方持续落下，远处水巷里只有几点暖黄灯火，镜头缓慢向前推进。\n2.5–5秒（硬切）｜桥洞灯影\n低机位贴近河面，单孔石拱桥横跨水巷，桥洞下倒映着一盏纸灯笼的暖光。乌篷船静泊在桥边，船篷积雪，缆绳垂入水中，镜头缓慢横移。\n5–7.5秒（硬切）｜长廊无人\n临河木质长廊纵深构图，柱子与栏杆向远处延伸，廊下挂着几盏纸灯笼，地面有薄雪和湿润反光。无行人，只有雪花飘进长廊，镜头平稳前推。\n7.5–10秒（硬切）｜旧酒肆\n旧酒肆临水而建，木窗半掩，窗内透出暖黄灯光，屋檐垂着冰凌与积雪。门前青石板路被雪覆盖，一串浅浅的脚印延伸到河埠，镜头缓慢拉远。\n第二段（10–20秒）｜雪夜细节\n0–2.5秒（硬切）｜枯柳垂雪\n枯柳枝条垂向河面，枝上挂着薄雪与细小冰晶，背景是虚化的粉墙黛瓦与暖灯。雪花在枝条间飘落，镜头轻微上摇。\n2.5–5秒（硬切）｜河埠石阶\n青石河埠逐级没入深青色河水，石阶边缘凝结薄冰，系船的石桩上覆着雪。乌篷船船头轻轻晃动，水面泛起细小涟漪，镜头缓慢下压。\n5–7.5秒（硬切）｜纸灯笼\n纸灯笼近景，暖光透过微湿的纸面，灯笼表面有融雪水珠，背景水巷虚化成青灰色块。雪花落在灯笼顶部，镜头保持静止，只让雪动。\n7.5–10秒（硬切）｜窗内暖光\n旧木窗特写，窗纸透出暖黄光，窗棂上积雪，玻璃上有雾气与融雪痕迹。窗内隐约有桌椅剪影，无人物正脸，镜头缓慢横移。\n第三段（20–30秒）｜千山暮雪\n0–2.5秒（硬切）｜远山雪夜\n远景，江南古镇屋顶群与远处青山同框，山体被夜雪覆盖，月光冷白，镇上灯火稀疏。雪势渐密，镜头缓慢推进。\n2.5–5秒（硬切）｜船泊旧时光\n乌篷船全景静泊河心，船篷覆雪，船尾挂着一盏小灯，倒影在墨色河面上拉长。两岸粉墙黛瓦与长廊倒映水中，镜头缓慢环绕半圈。\n5–7.5秒（硬切）｜河埠残荷\n俯斜近景，青石河埠逐级没入深青色河水，石阶边缘凝结薄冰，几根枯荷从水面斜斜伸出，一片卷曲褐色残荷承托着薄雪。水下两三尾暗红色锦鲤缓慢游过，色彩低调自然，无发光效果，雪花触水即融，镜头缓慢拉远。\n7.5–10秒（硬切）｜满城风雪\n电影级大全景，从石拱桥上方略高机位望向整条江南水巷。前景覆雪石栏，中景静泊的乌篷船、临水长廊与零星暖灯，远景层层叠叠的粉墙黛瓦延伸至茫茫雪夜深处。\n河面如墨，灯影如金，漫天白雪在不同景深中持续飘落。镜头平稳缓慢后撤，逐渐显露更广阔的古镇屋顶与蜿蜒水道。\n钟声余韵已经消失，只剩下河水轻拍石岸与细微落雪声。最后画面停在雪夜水巷与远山之间，静谧收尾。",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@chinagt1",
+    "url": "https://x.com/chinagt1"
+   },
+   "title": "雪泊江南：水乡雪夜分镜，30秒横屏",
+   "title_zh": "雪泊江南：水乡雪夜分镜，30秒横屏",
+   "title_en": "Snowfall over Jiangnan — water town storyboard, 30s landscape",
+   "original_url": "https://x.com/chinagt1/status/2135175466285957329",
+   "video_url": null,
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2135175384996188160/img/NxuicaqptZhSMQ83.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2135175384996188160/img/NxuicaqptZhSMQ83.jpg",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "aade9c4e0b",
+   "added_at": "2026-12-22",
+   "keys": [
+    "t:c4e603708e2cc18f",
+    "x:2134964476890009992"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "红叶鸟居夕阳原创日系动画剑术对决动作镜头",
+   "title_zh": "红叶鸟居夕阳原创日系动画剑术对决动作镜头",
+   "title_en": "Autumn Shrine Sword-Duel Original Japanese Anime Action Cut",
+   "original_url": "https://x.com/levelma100/status/2134964476890009992",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134964476890009992-video.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134964476890009992-preview.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134964476890009992-preview.webp",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "b53b2213da",
+   "added_at": "2026-12-22",
+   "keys": [
+    "fp:bc4aa8ed49427f1e",
+    "t:45daf45a0284468d",
+    "x:2135168943186690195"
+   ],
+   "mode": "full",
+   "prompt": "クリスマスの東京。イルミネーションが輝く夜の街を、彼女と二人で歩いている。\n\n彼氏が自分のスマートフォンで、何気なく彼女を撮影している一人称視点の動画。\n\n彼女は少し前を歩きながら、ふと振り返り、自然な笑顔でカメラに話しかける。\n\nスマートフォン特有の夜間撮影のノイズ、暗部のざらつき、イルミネーションに反応する自動露出のわずかな揺れ、オートフォーカスの一瞬の迷いを再現する。\n\n歩くたびに生じる自然な手ブレ。彼女が突然動いたとき、カメラは半拍遅れて追いかける。\n\n肌の質感は自然に。過度な美肌補正、人工的な照明、完璧すぎる構図、映画のようなカメラワークは避ける。\n\n冬の街の環境音、足音、行き交う人々の声。\n\n恋人同士の何気ない思い出が、スマホのカメラロールに残っているような映像。\n\n縦型9:16、12秒、ノーカット、ワンテイク。",
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "纯文生 12 秒东京晴空塔圣诞夜第一视角散步（刻意写入噪点与半拍跟焦 + 完整日文提示词）",
+   "title_zh": "纯文生 12 秒东京晴空塔圣诞夜第一视角散步（刻意写入噪点与半拍跟焦 + 完整日文提示词）",
+   "title_en": "12s Pure T2V Tokyo Christmas Night POV Walk with Intentional Camera Flaws (Full JP Prompt)",
+   "original_url": "https://x.com/Preda2005/status/2135168943186690195",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135168943186690195-video.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135168943186690195-preview.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135168943186690195-preview.webp",
+   "category": "角色 / 一致性",
+   "also_in": []
+  },
+  {
+   "id": "ba70b88596",
+   "added_at": "2026-12-22",
+   "keys": [
+    "t:c2cc040641a0e9d9",
+    "x:2135170303877951834"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "10 秒首尔光化门像素风无缝循环动画（首尾帧锁定一次成功）",
+   "title_zh": "10 秒首尔光化门像素风无缝循环动画（首尾帧锁定一次成功）",
+   "title_en": "10s Seamless Pixel-Art Loop of Gwanghwamun Gate in Seoul (First & Last Frame Locked)",
+   "original_url": "https://x.com/Great_JK_/status/2135170303877951834",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135170303877951834-video.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135170303877951834-preview.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135170303877951834-preview.webp",
+   "category": "动漫 / 风格化",
+   "also_in": []
+  },
+  {
+   "id": "c475ebe7a2",
+   "added_at": "2026-12-22",
+   "keys": [
+    "t:1a892d751e3e5802",
+    "x:2134891617249292529"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "同模型提示词去 AI 味对比：传统“8K 电影光效”vs“主动造瑕疵”实测（同台词）",
+   "title_zh": "同模型提示词去 AI 味对比：传统“8K 电影光效”vs“主动造瑕疵”实测（同台词）",
+   "title_en": "Prompt Formula A/B Test: \"8K Cinematic Perfection\" vs \"Intentional Imperfection\" in Muse Video 2",
+   "original_url": "https://x.com/DDJCXX/status/2134891617249292529",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134891617249292529-video.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134891617249292529-preview.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134891617249292529-preview.webp",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "db8700d72b",
+   "added_at": "2026-12-22",
+   "keys": [
+    "fp:75e8d20aba637c72",
+    "t:4a087c6dc376cefe",
+    "x:2135147774312096090"
+   ],
+   "mode": "full",
+   "prompt": "The prompt (Muse Video 2.0, 30s, 9:16): 30 seconds, luxury perfume commercial, vertical, black studio with one warm light, extreme slow motion, realistic. 0-10s: opens on a glass perfume bottle falling in slow motion and shattering on black stone, the liquid bursting into thousands of golden droplets. 10-20s: the droplets rise and swirl upward, forming a glowing spiral of light around a second intact bottle rising from below. 20-30s: close-up of the intact bottle standing in golden mist, droplets settling like stars, final frame holds on the bottle. No text, no logo, no watermark.",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@0hearl",
+    "url": "https://x.com/0hearl"
+   },
+   "title": "香水瓶碎裂与金色液滴：奢侈品广告，30秒竖屏",
+   "title_zh": "香水瓶碎裂与金色液滴：奢侈品广告，30秒竖屏",
+   "title_en": "Perfume bottle shatter and golden droplets — luxury ad, 30s vertical",
+   "original_url": "https://x.com/0hearl/status/2135147774312096090",
+   "video_url": null,
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2134943985533632512/img/mfC2TkT5WPGrgAl8.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2134943985533632512/img/mfC2TkT5WPGrgAl8.jpg",
+   "category": "广告 / 商业",
+   "also_in": []
+  },
+  {
+   "id": "e861272388",
+   "added_at": "2026-12-22",
+   "keys": [
+    "t:0908899b576e06fb",
+    "x:2135156895992164700"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "单角色设定图穿越四个奇幻世界实测（360° 环拍、真实物理与原生音效）",
+   "title_zh": "单角色设定图穿越四个奇幻世界实测（360° 环拍、真实物理与原生音效）",
+   "title_en": "One Original Character Dropped Into Four Surreal Worlds (360° Spin, Physics & Sound)",
+   "original_url": "https://x.com/adam_balazy/status/2135156895992164700",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135156895992164700-video.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135156895992164700-preview.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135156895992164700-preview.webp",
+   "category": "角色 / 一致性",
+   "also_in": []
+  },
+  {
+   "id": "efacdda422",
+   "added_at": "2026-12-22",
+   "keys": [
+    "fp:7df1e429b04bb01d",
+    "t:4dd482f066cc87eb",
+    "x:2135139468046942236"
+   ],
+   "mode": "full",
+   "prompt": "Japanese woman, same person as reference images, speaking Japanese naturally with perfect lip-sync to the exact lines below. The spoken audio must be the exact Japanese lines provided — do not change, add, or translate any words. Vertical 9:16, 10 seconds, photorealistic, indoor apartment at night, warm tungsten lamp light, shallow depth of field, background slightly blurred. She is seated facing camera, medium close-up, soft smile, looking directly at camera. Natural skin texture, subtle eye blinks, gentle head tilt, small hand gestures near chest, realistic mouth movement matching Japanese phonemes. Camera: static tripod shot, eye level, no zoom, no camera movement. Audio: clear female Japanese voice, soft, warm, conversational, natural pauses, faint room tone, no music, no sound effects. Lip-sync accuracy is the top priority: mouth shapes must match each Japanese syllable, especially the vowels a/i/u/e/o and the lip closure for m/p/b sounds. She speaks exactly these lines, in order, with the timing below:\n\n0.0–2.5s: 「こんばんは。今日もお疲れさまでした。」\n2.5–6.0s: 「AIで動画を作るの、最初は難しかったけど、だんだん楽しくなってきました。」\n6.0–10.0s: 「明日も、また新しい動画を作りますね。おやすみなさい。」\n\nNegative prompt: no English speech, no extra words, no subtitles burned into the video, no text overlay, no watermark, no distorted hands, no extra fingers, no face change, no identity drift, no plastic skin, no over-smoothing, no cartoon style.",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@daiusami",
+    "url": "https://x.com/daiusami"
+   },
+   "title": "日语对话口型测试：逐字台词锁定，10秒竖屏",
+   "title_zh": "日语对话口型测试：逐字台词锁定，10秒竖屏",
+   "title_en": "Japanese dialogue lip-sync test — exact lines, 10s vertical",
+   "original_url": "https://x.com/daiusami/status/2135139468046942236",
+   "video_url": null,
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2135138649176145920/img/Pu_1UZK14CL_Smg2.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2135138649176145920/img/Pu_1UZK14CL_Smg2.jpg",
+   "category": "广告 / 商业",
    "also_in": []
   }
  ]
