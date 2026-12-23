@@ -1,8 +1,8 @@
 {
  "name": "awesome-muse-video-2-prompts",
  "model": "Meta Muse Video 2",
- "updated_at": "2026-12-22",
- "count": 1530,
+ "updated_at": "2026-12-23",
+ "count": 1546,
  "sources": [
   {
    "id": "beatapi",
@@ -86,7 +86,7 @@
    "link-only": 0
   },
   "mofa": {
-   "full": 97,
+   "full": 112,
    "link-only": 0
   },
   "freebeatfit": {
@@ -94,7 +94,7 @@
    "link-only": 0
   },
   "joguray": {
-   "full": 28,
+   "full": 29,
    "link-only": 0
   }
  },
@@ -51350,6 +51350,523 @@
    "duration": null,
    "ratio": null,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2135138649176145920/img/Pu_1UZK14CL_Smg2.jpg",
+   "category": "广告 / 商业",
+   "also_in": []
+  },
+  {
+   "id": "02695414fb",
+   "added_at": "2026-12-23",
+   "keys": [
+    "t:19b7afb9a539add2",
+    "x:2135401476092461519"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "30 秒 15 镜头文生视频压力测试（六模型盲测 Muse Video 2 实片）",
+   "title_zh": "30 秒 15 镜头文生视频压力测试（六模型盲测 Muse Video 2 实片）",
+   "title_en": "15-Shot 30s Text-to-Video Stress Test (6-Model Benchmark Cut)",
+   "original_url": "https://x.com/ViralOps_/status/2135401476092461519",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/viralops_-461519.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/viralops_-461519.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/viralops_-461519.webp",
+   "category": "音乐 / MV",
+   "also_in": []
+  },
+  {
+   "id": "1b08087e61",
+   "added_at": "2026-12-23",
+   "keys": [
+    "fp:471603aa1fd68701",
+    "t:e097310ed8536b65",
+    "x:2135555093613420673"
+   ],
+   "mode": "full",
+   "prompt": "【生成规格】\n\n总时长10.00秒，横屏16:9，1280×720，24fps，共240帧。\n\n一次性生成完整10秒写实真人自拍视频，正常速度，一镜到底，不切镜、不转场、不循环、不慢动作。\n\n全程不说话，无对白，无口型演唱，无背景音乐。\n\n【人物锁定】\n\n严格使用@图片1作为第一帧及人物定妆参考，使用@图片2作为面部特写参考。\n\n两张参考图是同一位24岁的中国成年女性，全程保持同一张脸。\n\n人物五官、脸型、眉形、眼型、鼻型、唇形、发型、发色和妆容完全按照参考图。\n\n黑茶色蓬松微卷长发，自然中分，额前留有几缕轻薄碎发。\n\n深棕色杏眼，睫毛自然纤长，眼神清澈，画面左侧眼尾下方保留一颗小巧的深色泪痣。\n\n自然清透淡妆，肤色白皙，脸颊带有浅浅的蜜桃粉色，嘴唇是水润的玫瑰豆沙粉。\n\n保留真实皮肤毛孔、鼻翼阴影、细小绒毛和自然的皮肤光泽。\n\n穿着参考图中的奶油浅黄色方领针织上衣，面料柔软，细密纵向罗纹清楚。\n\n佩戴小巧金色圆环耳饰和纤细金色钻石吊坠项链。\n\n全程保持人物、服装和首饰一致。\n\n【场景与光线】\n\n傍晚黄金时刻，一辆停在林荫街道旁的汽车内部。\n\n人物坐在汽车后排靠窗位置。\n\n画面左侧是半开的车窗，窗外可以看见绿色树叶、浅色建筑和透过树梢洒下来的金色阳光。\n\n画面右侧为深色真皮座椅和头枕。\n\n夕阳从画面左侧斜后方照进车内，照亮人物一侧的长发、脸颊边缘、肩膀和锁骨。\n\n黑茶色头发在阳光下呈现细腻的琥珀金色反光。\n\n面部正面受到车窗自然散射光照亮，眼睛里保留清晰柔和的自然反光。\n\n微风从半开的车窗吹进来，轻轻拨动脸颊旁的碎发。\n\n窗外树叶轻轻摇晃，细碎光影在头发和肩膀上缓慢移动。\n\n车辆始终停稳，背景不发生整体移动。\n\n【自拍机位】\n\n真实iPhone前置摄像头自拍视频。\n\n人物本人单手横向握持手机，镜头位于眼睛高度，距离约一臂。\n\n画面右下方能够看见一部分向镜头延伸的浅黄色针织衣袖和自拍手臂。\n\n拿手机的手掌、手指和手机本身始终在画面之外。\n\n人物位于画面中央稍微偏右，近距离胸口以上取景。\n\n画面左侧保留车窗、阳光和树木，右侧保留深色座椅。\n\n镜头只有呼吸和手腕造成的轻微不规则晃动。\n\n禁止第三人称视角、镜头主动推拉、数字变焦和运镜转场。\n\n【第一阶段｜0—2秒】\n安静直视镜头\n\n第一帧严格延续@图片1。\n\n她靠坐在汽车后排，肩膀放松，微微歪着头，眼睛安静地看向手机镜头。\n\n嘴唇自然闭合，嘴角平直，神情清冷又有一点慵懒。\n\n微风吹起画面左侧的几根碎发，发丝轻轻擦过脸颊。\n\n她自然缓慢地眨一次眼睛。\n\n重新睁眼以后继续看着镜头，表情保持平静。\n\n【第二阶段｜2—4秒】\n轻轻把头发别到耳后\n\n画面左侧空着的手缓慢抬起。\n\n手指自然弯曲，指腹轻轻接触太阳穴附近的碎发。\n\n沿着脸颊外侧，将一小束头发轻轻拨到耳后。\n\n金色圆环耳饰从头发后面露出来，在夕阳下闪过一个细小亮点。\n\n手指不要经过眼睛和嘴唇。\n\n她的目光始终停留在镜头附近，嘴唇保持自然闭合。\n\n完成拨发后，手缓慢沿耳侧放下，离开画面下缘。\n\n【第三阶段｜4—6秒】\n转头看向窗外\n\n承接刚刚拨完头发的姿势。\n\n她先移动眼睛，看向画面左侧的车窗。\n\n随后头部自然转向窗外约25度，保留四分之三侧脸。\n\n阳光落在她的鼻梁、睫毛和侧脸轮廓上。\n\n她因为阳光稍微眯起眼睛，睫毛在眼下投出细小的阴影。\n\n长发随着转头轻轻滑过锁骨和衣领。\n\n约5秒时保持望向窗外的姿势，眼睛自然放松。\n\n此处视频继续，不结束、不定格、不重新开始。\n\n【第四阶段｜6—8秒】\n突然回眸看镜头\n\n她看着窗外停留一小会儿。\n\n先将目光从窗外移回手机镜头，随后头部慢慢转回正面。\n\n眼睛先于头部完成回望。\n\n发丝由于惯性在脸侧轻轻摆动，几缕金色反光的碎发落在眉尾附近。\n\n她微微收起下巴，头顶向画面右侧轻轻倾斜。\n\n保持安静的眼神交流，像突然注意到自己在屏幕里的样子。\n\n嘴角开始出现非常浅的笑意。\n\n【第五阶段｜8—10秒】\n靠近一点，忍不住笑起来\n\n她轻轻弯曲持机手臂，让手机自然靠近脸部一点。\n\n脸在画面里的比例逐渐增大，保持五官自然透视。\n\n一侧嘴角先悄悄上扬，另一侧随后跟上。\n\n眼睛自然变得柔和，脸颊轻轻抬起，出现一个温柔、克制、带一点害羞的闭口微笑。\n\n不露牙，不大笑，不夸张卖萌。\n\n约9秒时，她轻轻偏头靠近自己的肩膀，眼睛依然直视镜头。\n\n夕阳照亮她脸侧的碎发，金色耳环和项链产生柔和反光。\n\n最后半秒自然眨一下眼睛，重新睁开后带着浅浅的笑意看向镜头。\n\n10秒直接结束。\n\n保持发丝仍然轻轻飘动，保留自然呼吸和手持微晃，不定格，不淡出。\n\n【声音】\n\n全程无背景音乐、无对白、无说话、无口型演唱、无笑声。\n\n只保留非常轻微的自然呼吸、衣料摩擦、窗外树叶声和远处模糊的城市环境底噪。\n\n【真实画质要求】\n\n真实手机原相机录像质感，清晰但不过度锐化，轻微手机压缩感。\n\n自然肤色，真实毛孔，细小皮肤纹理，眼睛湿润反光，发丝层次清楚。\n\n阳光部分允许轻微高光溢出，暗部保留细微颗粒。\n\n人物脸部保持清晰，背景自然轻微虚化。\n\n避免影楼写真感、过度精修感和AI塑料质感。\n\n【负面提示词】\n\n换脸、五官漂移、脸型改变、眼睛变大、瞳孔变形、泪痣消失、痣点移动、发型改变、发色变化、头发穿过眼睛。\n\n网红滤镜脸、磨皮过度、塑料皮肤、蜡像感、浓妆、夸张美颜、过度锐化、过度曝光。\n\n说话、唱歌、对口型、张大嘴、露齿大笑、夸张表情、频繁眨眼、反复歪头、刻意卖萌。\n\n第三只手、多余手臂、手指畸形、手指粘连、手机入镜、镜中自拍、其他人物、汽车行驶、背景突然移动。\n\n衣服变形、首饰消失、光线闪烁、镜头剧烈晃动、自动推拉、数字变焦、切镜、转场、循环播放、慢动作、字幕、文字、水印、平台UI。\n\n【最终确认】\n\n总时长10秒，横屏16:9，1280×720，24fps，共240帧。\n\n开场安静看镜头。\n第3秒轻轻拨头发。\n第5秒看向窗外。\n第7秒自然回眸。\n第9秒靠近镜头浅笑。\n第10秒保持温柔对视结束。\n\n全程不说话，无背景音乐。\n\n最高优先级为人脸一致性、自然眼神、真实发丝、手机自拍质感以及最后两秒自然浮现的笑容。",
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "夕阳车窗微风回眸：10 秒写实手机自拍一镜到底",
+   "title_zh": "夕阳车窗微风回眸：10 秒写实手机自拍一镜到底",
+   "title_en": "Golden-Hour Car Window Portrait — 10s Natural Selfie One-Take",
+   "original_url": "https://x.com/mzixioxio155612/status/2135555093613420673",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/mzixioxio155612-420673.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/mzixioxio155612-420673.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/mzixioxio155612-420673.webp",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "25120054e1",
+   "added_at": "2026-12-23",
+   "keys": [
+    "fp:dcf24cf228c2deb4",
+    "t:00d6caa19475f24c",
+    "x:2135542733708386813"
+   ],
+   "mode": "full",
+   "prompt": "提示词（Muse 文生视频，10 秒 9:16）： 23岁年轻美女，慵懒低盘发垂落几缕碎发、天鹅颈、温柔气质、眼眸有光，淡妆，穿黑色短款皮夹克内搭白T恤和直筒牛仔裤，酷飒又好看。场景：春天开满淡粉色樱花的公园林荫小道，阳光透过花瓣洒下斑驳光影。全程 1 倍速实时，手机随手拍质感+自然柔光+哑光皮肤微噪点，负面：网红脸、塑料皮肤、慢动作、变脸。",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@ke_yi85889",
+    "url": "https://x.com/ke_yi85889"
+   },
+   "title": "樱花小道漫步：皮夹克美女，手机随手拍质感，10秒竖屏",
+   "title_zh": "樱花小道漫步：皮夹克美女，手机随手拍质感，10秒竖屏",
+   "title_en": "Cherry-blossom path walk — leather jacket, phone-shot realism, 10s vertical",
+   "original_url": "https://x.com/ke_yi85889/status/2135542733708386813",
+   "video_url": null,
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2135542635226148864/img/PziOW-KfqhACJgJs.jpg?name=orig",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2135542635226148864/img/PziOW-KfqhACJgJs.jpg?name=orig",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "2922247540",
+   "added_at": "2026-12-23",
+   "keys": [
+    "t:32cc217c529af810",
+    "x:2135372969086267393"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "40 秒 3D 烘焙房追逐动画：胖橘猫主厨捉老鼠",
+   "title_zh": "40 秒 3D 烘焙房追逐动画：胖橘猫主厨捉老鼠",
+   "title_en": "40s 3D Animated Bakery Chase — Chubby Orange Cat vs Mouse",
+   "original_url": "https://x.com/songguoxiansen/status/2135372969086267393",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/songguoxiansen-267393.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/songguoxiansen-267393.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/songguoxiansen-267393.webp",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "398c42632f",
+   "added_at": "2026-12-23",
+   "keys": [
+    "t:d9772711660e5c20",
+    "x:2135498179949056155"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "电竞椅倒立 10 秒一镜到底（单角色表 R2V）",
+   "title_zh": "电竞椅倒立 10 秒一镜到底（单角色表 R2V）",
+   "title_en": "Gaming-Chair Handstand One-Take (Single Character Sheet R2V)",
+   "original_url": "https://x.com/PrasittimayT/status/2135498179949056155",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/prasittimayt-056155.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/prasittimayt-056155.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/prasittimayt-056155.webp",
+   "category": "角色 / 一致性",
+   "also_in": []
+  },
+  {
+   "id": "39b9eec91c",
+   "added_at": "2026-12-23",
+   "keys": [
+    "t:517e3c777d3ba8f1",
+    "x:2135509633800491285"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "90 年代仓库锐舞电音 DJ 现场（原生同步音画）",
+   "title_zh": "90 年代仓库锐舞电音 DJ 现场（原生同步音画）",
+   "title_en": "90s Warehouse Rave Cyber-DJ Set with Native Club Audio",
+   "original_url": "https://x.com/munetaka_saisei/status/2135509633800491285",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/munetaka_saisei-491285.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/munetaka_saisei-491285.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/munetaka_saisei-491285.webp",
+   "category": "音乐 / MV",
+   "also_in": []
+  },
+  {
+   "id": "4c29589c4b",
+   "added_at": "2026-12-23",
+   "keys": [
+    "fp:dcc036a07165ceef",
+    "t:48cf0f36f7d18d54",
+    "x:2135373281494769728"
+   ],
+   "mode": "full",
+   "prompt": "10-second ultra-photorealistic cinematic commercial (16:9)\nTreatment\nAbsolute black void. Matte-black surface. Black nitrile gloves only. Warm, high-contrast cinematic lighting that makes every oil sheen, steam filament, and crust blister feel deliberate. No faces, no bodies, no grids, no captions until the final lockup. Every transition is cut on the downbeat of an aggressive Italian fashion-house track (deep bass, culinary ASMR hits, 150 BPM).\nExact chronological shot sequence\n0.0–1.2s — Dough launches through a controlled flour cloud, spinning in slow-to-fast speed ramp. Low tracking angle. Lands cleanly on the matte-black table.\n1.2–2.6s — Overhead. Gloved hand draws a perfect spiral of tomato sauce. Continuous, precise motion.\n2.6–3.8s — Mozzarella shower. Extreme macro of the falling shreds catching light.\n3.8–5.2s — Salami slices drop and rotate onto the pizza with a controlled speed ramp. Macro reveals fat marbling and oil.\n5.2–6.2s — Final arrangement of toppings. Clean, surgical hand movements.\n6.2–7.0s — Pizza slides into the dark oven. Hard cut on the beat.\n7.0–8.0s — Accelerated bake: cheese bubbles and crust leopard-spots under warm light.\n8.0–8.6s — Reveal. Steam rises in cinematic sheets.\n8.6–9.2s — Circular blade cuts. Extreme macro of the crust fracture and airy interior.\n9.2–10.0s — Slice lifts with dramatic mozzarella stretch. Extreme salami texture macro. Hard cut to the hero frame.\nEnd lockup:\nThe commercial now closes on the cinematic hero of the finished salami pizza with the final text hierarchy:\nSLICE THE OBSESSION.\nHOT. CHEESY. CRISPY.\nHeis Pizza",
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "黑底微距披萨商业广告大片（Heis Pizza）",
+   "title_zh": "黑底微距披萨商业广告大片（Heis Pizza）",
+   "title_en": "Heis Pizza — Dark-Studio Macro Food Commercial",
+   "original_url": "https://x.com/rovvmut_/status/2135373281494769728",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/rovvmut_-769728.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/rovvmut_-769728.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/rovvmut_-769728.webp",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "53d8369285",
+   "added_at": "2026-12-23",
+   "keys": [
+    "fp:5cb5056dd9e4ff5b",
+    "t:0aa98f2d61417812",
+    "x:2135438650653495364"
+   ],
+   "mode": "full",
+   "prompt": "=== VIDEO & REFERENCE CONSISTENCY ===\n\nVertical 9:16 ultra-realistic iPhone front-camera video, 13.19 seconds, 24 FPS. Authentic TikTok-style outfit transition video recorded in a bedroom using a stationary smartphone.\n\nUse the attached image as the exact starting frame and visual reference. Preserve the woman's facial identity, facial proportions, skin tone, natural skin texture, body shape, long dark wavy hair and accessories throughout the entire video.\n\nShe initially wears a fitted white short-sleeved top and dark charcoal athletic shorts while holding a mustard-yellow sleeveless crop top. Only the white top changes during the outfit transition. Everything else remains completely consistent.\n\n=== ACTION & NATURAL MOVEMENT ===\n\n0–3s: She stands facing the stationary camera, holding the mustard-yellow crop top by one shoulder strap with her raised hand on the right side of the frame. Her other hand rests casually across her lower torso. She alternates between looking at the camera and glancing upward toward the garment, making small, playful smiles and subtle head tilts. The yellow fabric hangs loosely and gently rotates with her wrist movements.\n\n3–5s: She lowers the yellow top and grabs it with both hands, unfolding it naturally before holding it up by its shoulder straps in front of her chest. She briefly displays the garment toward the camera with a soft, confident smile. The fabric folds, stretches and settles realistically between her fingers.\n\n5–6.5s: She takes a small step toward the camera while gathering the yellow top against her torso with one hand. Her face becomes larger within the frame. She makes a subtle playful pout and raises her free hand toward the camera, with her palm facing directly toward the lens and her fingers naturally extended.\n\n6.5–7.5s: She moves her open palm directly toward the phone until it completely covers the camera lens. The hand becomes progressively larger and naturally out of focus as it approaches. Visible palm lines, realistic skin texture and natural finger proportions. Perform a single invisible hard cut while the entire lens is fully covered.\n\n7.5–9s: She withdraws her hand from the lens, revealing herself wearing the exact same mustard-yellow sleeveless crop top she was previously holding. The white top is now completely replaced. Her shorts, hairstyle, jewelry, facial identity and surrounding environment remain unchanged. She briefly lowers her eyelids, makes a subtle pout and steps backward into her original position.\n\n9–11s: She places both hands on her hips, elbows pointing naturally outward, and casually displays the new outfit. She subtly shifts her body weight between her legs while maintaining relaxed eye contact and a confident expression.\n\n11–12s: Keeping one hand on her hip, she raises the other hand toward her temple and gently brushes a section of hair away from her face. She tilts her head slightly, briefly closes her eyes and forms a soft, spontaneous smile.\n\n12–13.19s: She returns both hands to her hips, straightens her head and makes a relaxed, satisfied smile. Her shoulders and hair continue making subtle natural movements. The recording ends abruptly while she is still posing.\n\n=== HAND-COVER OUTFIT TRANSITION ===\n\nThe outfit change must occur exclusively while the palm completely obstructs the camera lens. Before the obstruction, she wears the white short-sleeved top and physically holds the yellow garment. After the obstruction, she wears the yellow sleeveless crop top and no longer holds any garment.\n\nThe yellow top must retain the exact same mustard-yellow color, fabric texture, neckline, shoulder straps and design shown before the transition.\n\nNo visible clothing transformation, magical morphing, dissolving fabric, digital transition effects or artificial flashes. The transition must look like two authentic smartphone recordings seamlessly joined through a traditional hand-cover TikTok transition.\n\n=== CAMERA REALISM ===\n\nAuthentic stationary iPhone front-camera recording, positioned on a stable surface at approximately waist-to-chest height.\n\nMaintain the same camera position, viewing angle, focal length and background composition throughout both sequences. Frame the woman from the top of her head to her upper thighs, with substantial empty space above her and the bedroom ceiling visible.\n\nThe subject changes size within the frame exclusively by physically approaching or stepping away from the camera.\n\nInclude realistic smartphone autofocus behavior as her palm approaches the lens, brief natural exposure changes during complete lens obstruction and subtle motion blur during faster hand movements.\n\nNo artificial zoom, camera tracking, cinematic movement, camera shake or professional stabilization.\n\n=== HUMAN REALISM & PHYSICS ===\n\nNatural irregular blinking, subtle eye movements, realistic lip compression, tiny eyebrow adjustments and smooth, slightly asymmetrical facial expressions. Every gesture feels casual, spontaneous and unplanned.\n\nHer long dark wavy hair reacts naturally to gravity, head tilts, hand movements and changes in posture. Individual strands move independently with realistic weight, momentum and delayed secondary motion.\n\nThe yellow garment behaves like real lightweight, stretchy fabric. It naturally folds, twists, hangs and unfolds according to gravity and the movement of her hands. Her fingers maintain believable physical contact with the fabric without clipping or deformation.\n\nAfter the outfit change, the yellow top fits naturally against her torso, maintaining realistic fabric tension and subtle folds as she moves.\n\nInclude small weight transfers, relaxed shoulders, natural breathing movements and subtle posture adjustments. No robotic movements or exaggerated model-like posing.\n\n=== ENVIRONMENT, LIGHTING & IMAGE QUALITY ===\n\nPreserve the exact bright residential bedroom environment from the reference image, including off-white walls, high ceiling with visible structural beams, recessed ceiling lights, rectangular ventilation grille, mirrored surfaces, light-colored furniture, wooden flooring and the partially visible bed on the right side of the frame.\n\nSoft natural daylight illuminates her face and body from the front, creating gentle shadows and realistic highlights across her skin and hair.\n\nMaintain identical lighting direction, color temperature, background geometry and object placement before and after the outfit transition.\n\nAuthentic iPhone front-camera image quality with mild digital compression, realistic smartphone sharpening, subtle noise and occasional motion softness.\n\nPreserve visible pores, natural skin imperfections and realistic hair texture. No beauty filters, skin smoothing, artificial background blur, cinematic color grading or professional studio lighting.\n\n=== AUDIO LAYER (COMPLETELY SILENT) ===\n\nGenerate the entire video with no audio. No dialogue, singing, intentional lip-syncing, footsteps, breathing, fabric rustling, phone handling sounds, environmental sounds or background music.\n\nHer occasional lip pursing, subtle mouth movements and spontaneous smiles remain completely silent and naturally connected to her facial expressions.\n\nMusic will be added separately in post-production.\n\n=== STRICT CONSISTENCY & NEGATIVE CONSTRAINTS ===\n\nNo facial identity drift, face morphing, body deformation, changing body proportions, inconsistent hair length, disappearing accessories, unnatural fingers, distorted hands, floating fabric, robotic expressions, repetitive movements, background warping or flickering textures.\n\nOnly one invisible hard cut while the palm completely covers the camera lens. No additional cuts, artificial transitions, slow motion, speed ramps, captions, text, watermarks or overlays.\n\nThe final result must look indistinguishable from an authentic 13-second iPhone TikTok outfit transition video of the exact woman in the attached reference image, casually displaying a mustard-yellow crop top, covering the camera with her palm, revealing herself wearing the garment and naturally posing in front of the camera.",
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "手掌遮镜一镜换装（13 秒手机实拍质感）",
+   "title_zh": "手掌遮镜一镜换装（13 秒手机实拍质感）",
+   "title_en": "Hand-Cover Bedroom Outfit Transition (13s iPhone Realism)",
+   "original_url": "https://x.com/chrisonss/status/2135438650653495364",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/chrisonss-495364.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/chrisonss-495364.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/chrisonss-495364.webp",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "54c84467a5",
+   "added_at": "2026-12-23",
+   "keys": [
+    "t:ee0124bd1781638f",
+    "x:2135328792633626811"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "四模型同场景对比：HappyWan / Seedance 2.6 / MAGI-2 / Muse Video 2",
+   "title_zh": "四模型同场景对比：HappyWan / Seedance 2.6 / MAGI-2 / Muse Video 2",
+   "title_en": "HappyWan vs Seedance 2.6 vs MAGI-2 vs Muse Video 2 (3D Character Chase)",
+   "original_url": "https://x.com/ZentrixHQ/status/2135328792633626811",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/zentrixhq-626811.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/zentrixhq-626811.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/zentrixhq-626811.webp",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "5b31008a72",
+   "added_at": "2026-12-23",
+   "keys": [
+    "t:8b50625123ed60c5",
+    "x:2135521112935292964"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "真人实拍 vs Muse Video 2（$0.88）：美妆开箱真假盲测",
+   "title_zh": "真人实拍 vs Muse Video 2（$0.88）：美妆开箱真假盲测",
+   "title_en": "Real Creator vs Muse Video 2 ($0.88) — Beauty Box Unboxing A/B Test",
+   "original_url": "https://x.com/kinzarra/status/2135521112935292964",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/kinzarra-292964.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/kinzarra-292964.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/kinzarra-292964.webp",
+   "category": "提示词工程",
+   "also_in": []
+  },
+  {
+   "id": "7898879e36",
+   "added_at": "2026-12-23",
+   "keys": [
+    "t:b1a3bc662b61fa3a",
+    "x:2135551638106669424"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "四模型机甲近战动作盲测（Kling 4.5 / HappyWan / Seedance 2.6 / Muse Video 2）",
+   "title_zh": "四模型机甲近战动作盲测（Kling 4.5 / HappyWan / Seedance 2.6 / Muse Video 2）",
+   "title_en": "4-Model AI Mech Combat Benchmark (Kling 4.5 / HappyWan / Seedance 2.6 / Muse Video 2)",
+   "original_url": "https://x.com/AI_Video_Arena/status/2135551638106669424",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/ai_video_arena-669424.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/ai_video_arena-669424.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/ai_video_arena-669424.webp",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "8b882fd109",
+   "added_at": "2026-12-23",
+   "keys": [
+    "t:dba153621cde526d",
+    "x:2135540220397498407"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "单次 30 秒日语口播与灰猫分镜演示（自带剪辑与声画）",
+   "title_zh": "单次 30 秒日语口播与灰猫分镜演示（自带剪辑与声画）",
+   "title_en": "Single-Pass 30s Multi-Cut Presenter & Kitten Explainer in Japanese",
+   "original_url": "https://x.com/FalconG_J/status/2135540220397498407",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/falcong_j-498407.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/falcong_j-498407.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/falcong_j-498407.webp",
+   "category": "对话 / 音效",
+   "also_in": []
+  },
+  {
+   "id": "9fab2bc303",
+   "added_at": "2026-12-23",
+   "keys": [
+    "t:3c6818ad690c72c8",
+    "x:2135234979768779041"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "《LAST IGNITION》63 秒科幻日食短片",
+   "title_zh": "《LAST IGNITION》63 秒科幻日食短片",
+   "title_en": "LAST IGNITION — 63s Sci-Fi Solar Eclipse Short Film",
+   "original_url": "https://x.com/JohnnyWang8802/status/2135234979768779041",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/johnnywang8802-779041.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/johnnywang8802-779041.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/johnnywang8802-779041.webp",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "ac1d6d6f91",
+   "added_at": "2026-12-23",
+   "keys": [
+    "t:84b97f6ab256ff5e",
+    "x:2135539844185194906"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "单张咖啡馆参考图驱动 12 种电影运镜见本帐",
+   "title_zh": "单张咖啡馆参考图驱动 12 种电影运镜见本帐",
+   "title_en": "12 Camera Movements Cheat Sheet from One Café Reference Image",
+   "original_url": "https://x.com/onomatoai/status/2135539844185194906",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/onomatoai-194906.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/onomatoai-194906.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/onomatoai-194906.webp",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "e482f8972d",
+   "added_at": "2026-12-23",
+   "keys": [
+    "t:2e35fcb66f05376d",
+    "x:2135481256309629399"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "Muse Video 2（$1.44）对比 Seedance 2.5（$2.88）：AI UGC 试吃实测",
+   "title_zh": "Muse Video 2（$1.44）对比 Seedance 2.5（$2.88）：AI UGC 试吃实测",
+   "title_en": "Muse Video 2 ($1.44) vs Seedance 2.5 ($2.88) — AI UGC Taste Test",
+   "original_url": "https://x.com/adswithcami/status/2135481256309629399",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/adswithcami-629399.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/adswithcami-629399.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/adswithcami-629399.webp",
+   "category": "UGC / 生活",
+   "also_in": []
+  },
+  {
+   "id": "fdb5c5db34",
+   "added_at": "2026-12-23",
+   "keys": [
+    "fp:f71e2047ff207f8f",
+    "t:858cf938242eb6ac",
+    "x:2135291775841624364"
+   ],
+   "mode": "full",
+   "prompt": "Use the supplied still as the precise opening frame: an extreme close-up of a young ancient-Chinese woman in a snowy pine forest — jet-black hair combed up with a gold filigree hairpin with a dangling pearl tassel and a white jade pin, wearing a Ming dynasty crimson stand-collar brocade gown with white fur trim, one hand gently touching her cheek, looking into the camera, soft cold backlight through snow-covered pines.\nOne single continuous 11-second shot, 4:3, no cuts. 0–2s: hold the close-up, she blinks slowly, faint cold breath, snowflakes drifting. 2–6s: the camera orbits around her at a smooth constant speed, a full 360 degrees; she turns slowly with it — profile, then the back of her head: black bun, gold hairpin and pearl tassel swaying, stand collar and brocade back visible, the snowy forest rotating behind her. 6–9s: on her other side, a soft gust blows loose hair strands and the pearl tassel across her face; strong backlight flares through the flying hair. 9–11s: the orbit completes to the front; she tilts her head slightly toward the camera with a faint quiet smile, settling into a close-up near the opening composition — the final frame stays alive with falling snow, never frozen.\nFace, hairstyle, hairpins and Ming dynasty costume identical from every angle. Realistic hair physics. No text, no subtitles, no music.",
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "雪松明制古风女子 360° 环绕一镜到底",
+   "title_zh": "雪松明制古风女子 360° 环绕一镜到底",
+   "title_en": "Ming Dynasty Snowy Pine Forest — 360° Continuous Orbit One-Take",
+   "original_url": "https://x.com/heiwwwwww/status/2135291775841624364",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/heiwwwwww-624364.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/heiwwwwww-624364.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/heiwwwwww-624364.webp",
    "category": "广告 / 商业",
    "also_in": []
   }
