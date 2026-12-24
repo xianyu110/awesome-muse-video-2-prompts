@@ -1,8 +1,8 @@
 {
  "name": "awesome-muse-video-2-prompts",
  "model": "Meta Muse Video 2",
- "updated_at": "2026-12-23",
- "count": 1546,
+ "updated_at": "2026-12-24",
+ "count": 1559,
  "sources": [
   {
    "id": "beatapi",
@@ -86,7 +86,7 @@
    "link-only": 0
   },
   "mofa": {
-   "full": 112,
+   "full": 125,
    "link-only": 0
   },
   "freebeatfit": {
@@ -51868,6 +51868,425 @@
    "ratio": null,
    "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/heiwwwwww-624364.webp",
    "category": "广告 / 商业",
+   "also_in": []
+  },
+  {
+   "id": "075bda5eb6",
+   "added_at": "2026-12-24",
+   "keys": [
+    "fp:9e33b6508f9909b6",
+    "t:b31a34020cad0970",
+    "x:2135865930135777384"
+   ],
+   "mode": "full",
+   "prompt": "[Image 1] is a frame from a feature film. Make the 25-second scene it belongs to, beginning on the exact frame of Image 1 and keeping its people, place, light and colour. A multi-shot scene with hard cuts, about 6 shots of different sizes and angles: his close-up, her close-up, her hand on his shoulder, the silent officers watching behind them. A confrontation in front of the whole room, voices kept low. Great screen acting: thought visible in eyes, breath and hands before any word, lines that sound overheard, not written. Shot on ARRICAM LT with Cooke S4/i lenses, Kodak VISION3 500T film look: fine organic grain, gentle highlight roll-off, detailed shadows, visible texture in skin, cloth and wet surfaces, sharp eyes, natural motion blur. You decide what happens next; let it escalate and land on a strong moment. Photoreal live action with real weight and physics. Native production sound and spoken dialogue. No captions, no titles, no added text; the camera and lens describe the image only. End on a lit frame that is still in motion.",
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "Midjourney V9 → Muse Video 2：6 镜头科幻军官室对峙短片",
+   "title_zh": "Midjourney V9 → Muse Video 2：6 镜头科幻军官室对峙短片",
+   "title_en": "MJ V9 → Muse Video 2: 6-Shot Sci-Fi Room Confrontation (ARRICAM 500T)",
+   "original_url": "https://x.com/maxescu/status/2135865930135777384",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/maxescu-777384.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/maxescu-777384.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/maxescu-777384.webp",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "0a284d4260",
+   "added_at": "2026-12-24",
+   "keys": [
+    "t:a3594dd88a87db58",
+    "x:2135879642053816776"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "单次 30 秒生成 13 套高定时装杂志感混剪大片",
+   "title_zh": "单次 30 秒生成 13 套高定时装杂志感混剪大片",
+   "title_en": "13 Couture Looks in One 30-Second Editorial Fashion Film",
+   "original_url": "https://x.com/deliushca/status/2135879642053816776",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/deliushca-816776.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/deliushca-816776.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/deliushca-816776.webp",
+   "category": "音乐 / MV",
+   "also_in": []
+  },
+  {
+   "id": "1269d89a97",
+   "added_at": "2026-12-24",
+   "keys": [
+    "t:2f371b4081973409",
+    "x:2135893215438114868"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "单张头像驱动 13 秒原创动漫 OP（画面与配乐同出）",
+   "title_zh": "单张头像驱动 13 秒原创动漫 OP（画面与配乐同出）",
+   "title_en": "Single-Icon Anime Opening Sequence with Native Music (13s)",
+   "original_url": "https://x.com/onomatoai/status/2135893215438114868",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/onomatoai-114868.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/onomatoai-114868.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/onomatoai-114868.webp",
+   "category": "动漫 / 风格化",
+   "also_in": []
+  },
+  {
+   "id": "13239a7719",
+   "added_at": "2026-12-24",
+   "keys": [
+    "t:248236ecd25a171f",
+    "x:2135905903409070286"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "YouTube 骑士 vs X 剑士：30 秒原创日漫动作对决",
+   "title_zh": "YouTube 骑士 vs X 剑士：30 秒原创日漫动作对决",
+   "title_en": "YouTube Knight vs X Swordsman — 30s Original Anime Arena Battle",
+   "original_url": "https://x.com/firus04/status/2135905903409070286",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/firus04-070286.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/firus04-070286.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/firus04-070286.webp",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "34dd583653",
+   "added_at": "2026-12-24",
+   "keys": [
+    "t:eda15dc657868cc6",
+    "x:2135743865818898616"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "毛绒精灵小镇漫游：章鱼烧摊与夜间小屋弹唱（30 秒）",
+   "title_zh": "毛绒精灵小镇漫游：章鱼烧摊与夜间小屋弹唱（30 秒）",
+   "title_en": "Fluffy Village Walk — Takoyaki Stall & Cottage Ukulele Night (30s)",
+   "original_url": "https://x.com/michoco96o8/status/2135743865818898616",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/michoco96o8-898616.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/michoco96o8-898616.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/michoco96o8-898616.webp",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "40fb09393a",
+   "added_at": "2026-12-24",
+   "keys": [
+    "t:223af4572374b96d",
+    "x:2135664406143135836"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "Muse Video 2 对比 Seedance 2.6：地铁站台情绪演技同提示词实测",
+   "title_zh": "Muse Video 2 对比 Seedance 2.6：地铁站台情绪演技同提示词实测",
+   "title_en": "Muse Video 2 vs Seedance 2.6 — Subway Platform Emotional Acting Comparison",
+   "original_url": "https://x.com/VibeEverything/status/2135664406143135836",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/vibeeverything-135836.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/vibeeverything-135836.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/vibeeverything-135836.webp",
+   "category": "对话 / 音效",
+   "also_in": []
+  },
+  {
+   "id": "540c2b717d",
+   "added_at": "2026-12-24",
+   "keys": [
+    "t:e49c04212de2ffe8",
+    "x:2135679785024254016"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "毛绒萌宠忙碌早间日常：冰水洗脸与出门拿包（16 秒）",
+   "title_zh": "毛绒萌宠忙碌早间日常：冰水洗脸与出门拿包（16 秒）",
+   "title_en": "Fluffy Mascot Morning Routine — Ice-Water Wash & Heading Out (16s)",
+   "original_url": "https://x.com/wagachanmini/status/2135679785024254016",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/wagachanmini-254016.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/wagachanmini-254016.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/wagachanmini-254016.webp",
+   "category": "UGC / 生活",
+   "also_in": []
+  },
+  {
+   "id": "5efcf1779a",
+   "added_at": "2026-12-24",
+   "keys": [
+    "fp:c857141a1e83652e",
+    "t:c3ac095849847f96",
+    "x:2135663948833685577"
+   ],
+   "mode": "full",
+   "prompt": "Image 1 is a frame from a feature film. Make the 25-second scene it belongs to, beginning on the exact frame of Image 1 and keeping its people, place, light and colour. One single continuous shot with no cuts: locked on his face, a very slow push-in. He speaks to someone just beside the lens: controlled, cold, frightening, then one crack of feeling. Great screen acting: thought visible in eyes, breath and hands before any word, lines that sound overheard, not written. Shot on RED V-RAPTOR with a Laowa Argus spherical lens, wide aperture, shallow depth of field: the eyes stay precisely focused, lights far behind become large soft round highlights, gentle side light keeps pores and wet skin texture, restrained handheld breathing with focus following small head movements. You decide what happens next; let it escalate and land on a strong moment. Photoreal live action with real weight and physics. Native production sound and spoken dialogue. No captions, no titles, no added text; the camera and lens describe the image only. End on a lit frame that is still in motion.",
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "Midjourney V9 → Muse Video 2：25 秒电影级独白一镜到底（Tesseract 调色）",
+   "title_zh": "Midjourney V9 → Muse Video 2：25 秒电影级独白一镜到底（Tesseract 调色）",
+   "title_en": "MJ V9 → Muse Video 2: 25s Single-Take Feature-Film Acting Monologue",
+   "original_url": "https://x.com/maxescu/status/2135663948833685577",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/maxescu-685577.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/maxescu-685577.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/maxescu-685577.webp",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "9c26695e66",
+   "added_at": "2026-12-24",
+   "keys": [
+    "fp:ae4c82ec0ee9d8f9",
+    "t:fab95bcdff72f4df",
+    "x:2135767402390433915"
+   ],
+   "mode": "full",
+   "prompt": "Use your imagination and show me what happens next",
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "九字开放提示词直出 30 秒三镜头落日海泳实拍",
+   "title_zh": "九字开放提示词直出 30 秒三镜头落日海泳实拍",
+   "title_en": "3-Shot Sunset Ocean Swim from a 9-Word Open Prompt (30s)",
+   "original_url": "https://x.com/KChap75151/status/2135767402390433915",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/kchap75151-433915.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/kchap75151-433915.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/kchap75151-433915.webp",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "d27ebcc634",
+   "added_at": "2026-12-24",
+   "keys": [
+    "t:0e146595ecd8569e",
+    "x:2135752308646695042"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "25 秒原生音画 UGC 口播实测（眼膜护肤自然微表情）",
+   "title_zh": "25 秒原生音画 UGC 口播实测（眼膜护肤自然微表情）",
+   "title_en": "25s Natural UGC Talking-Head Ad — Eye-Patch Skincare Monologue",
+   "original_url": "https://x.com/spwfeijen/status/2135752308646695042",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/spwfeijen-695042.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/spwfeijen-695042.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/spwfeijen-695042.webp",
+   "category": "UGC / 生活",
+   "also_in": []
+  },
+  {
+   "id": "e3f4e2e7d0",
+   "added_at": "2026-12-24",
+   "keys": [
+    "t:a077284fe7af37b3",
+    "x:2135686963403354185"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "赛博机械蜘蛛腿毛绒崽的一天：早安出门到夜里充电入睡（24 秒）",
+   "title_zh": "赛博机械蜘蛛腿毛绒崽的一天：早安出门到夜里充电入睡（24 秒）",
+   "title_en": "Cyber-Spider Plush Daily Loop — Morning Commute to Night Charging (24s)",
+   "original_url": "https://x.com/PeopoLyncher/status/2135686963403354185",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/peopolyncher-354185.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/peopolyncher-354185.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/peopolyncher-354185.webp",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "ea41c23dfb",
+   "added_at": "2026-12-24",
+   "keys": [
+    "t:fcd433a9292dc3af",
+    "x:2135865535741206626"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "圣诞夜真正需要的礼物：60 秒治愈系毛绒公仔动画短片",
+   "title_zh": "圣诞夜真正需要的礼物：60 秒治愈系毛绒公仔动画短片",
+   "title_en": "What Really Matters on Christmas Eve — 60s Cozy Plush Short Film",
+   "original_url": "https://x.com/Feo_ozz/status/2135865535741206626",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/feo_ozz-206626.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/feo_ozz-206626.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/feo_ozz-206626.webp",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "eafe6deea8",
+   "added_at": "2026-12-24",
+   "keys": [
+    "t:5eb3560355dffbe3",
+    "x:2135897735664693407"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "圣诞壁炉毛绒公仔热舞与送礼短片（12 秒竖屏）",
+   "title_zh": "圣诞壁炉毛绒公仔热舞与送礼短片（12 秒竖屏）",
+   "title_en": "Christmas Fireplace Plush Dance & Gift Reveal (12s Vertical)",
+   "original_url": "https://x.com/vliver0sane/status/2135897735664693407",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/vliver0sane-693407.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/vliver0sane-693407.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/vliver0sane-693407.webp",
+   "category": "角色 / 一致性",
    "also_in": []
   }
  ]
