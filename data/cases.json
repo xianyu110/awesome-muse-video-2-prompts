@@ -1,8 +1,8 @@
 {
  "name": "awesome-muse-video-2-prompts",
  "model": "Meta Muse Video 2",
- "updated_at": "2026-12-24",
- "count": 1559,
+ "updated_at": "2026-12-25",
+ "count": 1575,
  "sources": [
   {
    "id": "beatapi",
@@ -86,7 +86,7 @@
    "link-only": 0
   },
   "mofa": {
-   "full": 125,
+   "full": 141,
    "link-only": 0
   },
   "freebeatfit": {
@@ -52287,6 +52287,523 @@
    "ratio": null,
    "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/vliver0sane-693407.webp",
    "category": "角色 / 一致性",
+   "also_in": []
+  },
+  {
+   "id": "1657b8c4cb",
+   "added_at": "2026-12-25",
+   "keys": [
+    "t:078765537882bc18",
+    "x:2136252583555817787"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "单提示词 30 秒零剪辑好莱坞级 VFX：风暴航母旁升起的北欧霜巨人",
+   "title_zh": "单提示词 30 秒零剪辑好莱坞级 VFX：风暴航母旁升起的北欧霜巨人",
+   "title_en": "Norse Frost Giant Rising Beside Stormy Aircraft Carrier (30s Single Prompt)",
+   "original_url": "https://x.com/QuietEmbermind/status/2136252583555817787",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/quietembermind-817787.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/quietembermind-817787.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/quietembermind-817787.webp",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "1f0b1092cf",
+   "added_at": "2026-12-25",
+   "keys": [
+    "t:b2e7ed8e204db88d",
+    "x:2136073654903488716"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "四模型绕口令口型压力盲测（Kling 4.5 / HappyWan / Seedance 2.6 / Muse Video 2）",
+   "title_zh": "四模型绕口令口型压力盲测（Kling 4.5 / HappyWan / Seedance 2.6 / Muse Video 2）",
+   "title_en": "4-Model Hardest Tongue-Twister Stress Test (Kling 4.5 / HappyWan / Seedance 2.6 / Muse Video 2)",
+   "original_url": "https://x.com/AI_Video_Arena/status/2136073654903488716",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/ai_video_arena-488716.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/ai_video_arena-488716.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/ai_video_arena-488716.webp",
+   "category": "角色 / 一致性",
+   "also_in": []
+  },
+  {
+   "id": "23d9690ed4",
+   "added_at": "2026-12-25",
+   "keys": [
+    "fp:2308aac40a035211",
+    "t:bee8dd06a0342092",
+    "x:2136264152087924904"
+   ],
+   "mode": "full",
+   "prompt": "Character name: CHANGE_ME_NAME\nCatchphrase: \"CHANGE_ME_CATCHPHRASE\"\n\nGenerate a 20-second video: a Japanese hand-drawn anime idol gacha SSR cutscene, one continuous clip with continuous music, no stitching.\n\nUse the attached image ONLY as an identity reference, not as a style reference. Preserve the character's identity exactly: same face, hairstyle, hair color, eye color, outfit design, colors, and accessories. Do NOT copy the rendering style of the attached image. Redraw the character completely as Japanese hand-drawn TV anime: bold clean outlines, flat cel shading with two-tone shadows, saturated colors, expressive facial animation, animated on twos with snappy key poses. If the attached image looks painterly, semi-realistic, or 3D, ignore that look entirely and convert the character into flat 2D anime.\n\nPreserve every asymmetrical detail exactly as shown in the attached image, including mismatched earrings, a glove worn on only one hand, one-sided hair ornaments, scars, markings, or accessories worn on a specific side. Never duplicate a one-sided accessory, move it to the opposite side, or add extra accessories.\n\nThe outfit remains complete and modest. The camera never goes below the waist. Hand-drawn 2D anime only: no 3D look, no slow motion, and no continuous strobing.\n\nThe character is in constant large movement. Every action winds up in the opposite direction, bursts into a colored arc, overshoots, then brakes hard. Translucent colored afterimages crash back into the character like dominoes. Hair, clothing, ribbons, and accessories lag behind like a comet tail, while glowing light trails remain hanging in the air. The character never stands still swaying or merely waves.\n\nVoice: the character remains silent until the very end, with no laugh or giggle before or during the line. At the end, the character says the catchphrase defined at the top exactly once, in a clear, playful voice that fits the character and the language of the line. No repeated line, echo, other dialogue, singing, or narration.\n\nOriginal fast idol rock plays throughout, with hard stops on the beat and whooshes synchronized to the movements. The music softens only during the signature.\n\nTiming:\n0-3s: A blue meteor screams past the camera. The camera grabs its tail and dives with it through three cloud rings exploding blue, then gold. The light dies down to a tiny red core during a brief fake-out silence, then rainbow light bursts out.\n\n3-6s: The cloud sea splits above a huge nighttime concert, revealing an ocean of glowsticks below like an inverted galaxy. The camera falls beside the rainbow meteor. It smashes into center stage, the stage dents like a trampoline and rebounds, a shockwave rolls through the glowsticks, and a rainbow pillar shoots upward.\n\n6-9s: Light spins like a top up the pillar while the camera spirals in the opposite direction. The character is revealed spreading both arms wide, surrounded by a full ring of light formed by their hair, clothing, and ribbons. They dive toward the stage, land lightly on one toe, and their afterimages crash back into them.\n\n9-12.5s: The character charges across the stage while the camera chases and whip-pans to catch up. One linked combo without stopping: a spinning turn opens into glowing light discs, they throw their microphone high, spin twice, then catch it behind their back without looking. The microphone draws a huge ring of light through the air.\n\n12.5-15s: The character leaps from the edge of the stage, twists in the air, and lunges straight toward the camera. The camera retreats as one open palm fills most of the frame, revealing their face between their fingers. Hard stop, playful wink, completely silent.\n\n15-17.5s: One final huge arc turn ends in a dramatic kabuki freeze pose. A golden SSR stamp slams in above the character. Every light trail flies back to their fingertip, twists into a glowing pen, and they write the character name defined at the top as a signature, in flowing, readable, connected handwriting with a small doodle. The signature does not cover their face. The SSR stamp and signature remain clearly visible until the end.\n\n17.5-20s: The character turns toward the audience and throws both arms wide open in a big welcoming pose, palms open, with a joyful smile. Holding that pose, they say the catchphrase defined at the top, then freeze smiling while the SSR stamp and signature remain visible. No shushing gesture and never put a finger to their lips. The only on-screen text is \"SSR\" and the character's signature. No subtitles.",
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "20 秒手绘日漫 SSR 偶像抽卡演出动画（可复用英文完整提示词模板）",
+   "title_zh": "20 秒手绘日漫 SSR 偶像抽卡演出动画（可复用英文完整提示词模板）",
+   "title_en": "20s Hand-Drawn 2D Anime SSR Idol Gacha Cutscene (Reusable Prompt Template)",
+   "original_url": "https://x.com/hashiryureturns/status/2136264152087924904",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/hashiryureturns-924904.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/hashiryureturns-924904.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/hashiryureturns-924904.webp",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "38190c96f7",
+   "added_at": "2026-12-25",
+   "keys": [
+    "t:603c94f6c63c7a7f",
+    "x:2136197002346263020"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "NeRF 核心作者实测剥橘子：Muse Video 2（54.6 秒 / $0.80）对比 Codex + Blender（8.4 小时 / $315）",
+   "title_zh": "NeRF 核心作者实测剥橘子：Muse Video 2（54.6 秒 / $0.80）对比 Codex + Blender（8.4 小时 / $315）",
+   "title_en": "Muse Video 2 (54.6s, $0.80) vs Codex + Blender Cycles (8h24m, $315) — Peeling an Orange",
+   "original_url": "https://x.com/BenMildenhall/status/2136197002346263020",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/benmildenhall-263020.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/benmildenhall-263020.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/benmildenhall-263020.webp",
+   "category": "提示词工程",
+   "also_in": []
+  },
+  {
+   "id": "3cebcd222c",
+   "added_at": "2026-12-25",
+   "keys": [
+    "t:9e200e08e02fcd59",
+    "x:2136273519411654739"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "单张罐装图直出 30 秒日式柚子苏打水 TVC 广告（YUZU 01）",
+   "title_zh": "单张罐装图直出 30 秒日式柚子苏打水 TVC 广告（YUZU 01）",
+   "title_en": "YUZU 01 — 30s Fictional Japanese Sparkling Yuzu Commercial from 1 Can Image",
+   "original_url": "https://x.com/syashinlab/status/2136273519411654739",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/syashinlab-654739.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/syashinlab-654739.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/syashinlab-654739.webp",
+   "category": "广告 / 商业",
+   "also_in": []
+  },
+  {
+   "id": "6f70003eca",
+   "added_at": "2026-12-25",
+   "keys": [
+    "t:c18f311a768d21f6",
+    "x:2136248017422565560"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "单张立绘驱动 15 秒武田风日漫拔刀动作短片",
+   "title_zh": "单张立绘驱动 15 秒武田风日漫拔刀动作短片",
+   "title_en": "Takeda Samurai Katana Slash — 15s 2D Anime Action from One Illustration",
+   "original_url": "https://x.com/xSpring_Lightx/status/2136248017422565560",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/xspring_lightx-565560.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/xspring_lightx-565560.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/xspring_lightx-565560.webp",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "795761a23f",
+   "added_at": "2026-12-25",
+   "keys": [
+    "t:ce7e237ce4899ad0",
+    "x:2136158681352089960"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "Claude Opus 5.6 + Muse Video 2 MCP 全程导演：90 秒真实事件公益短片",
+   "title_zh": "Claude Opus 5.6 + Muse Video 2 MCP 全程导演：90 秒真实事件公益短片",
+   "title_en": "90s True-Story PSA Short Film Directed via Claude Opus 5.6 + Muse Video 2 MCP",
+   "original_url": "https://x.com/ozansihay/status/2136158681352089960",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/ozansihay-089960.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/ozansihay-089960.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/ozansihay-089960.webp",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "7cfeec75bd",
+   "added_at": "2026-12-25",
+   "keys": [
+    "t:b7a842891d23106e",
+    "x:2136196531946684738"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "56 秒美剧《办公室》风圣诞伪纪录片（Astra 6.3 + MCP 执导）",
+   "title_zh": "56 秒美剧《办公室》风圣诞伪纪录片（Astra 6.3 + MCP 执导）",
+   "title_en": "56s Office Christmas Mockumentary Directed by Astra 6.3 + Muse Video 2 MCP",
+   "original_url": "https://x.com/KenTheRogers/status/2136196531946684738",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/kentherogers-684738.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/kentherogers-684738.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/kentherogers-684738.webp",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "9170b700e9",
+   "added_at": "2026-12-25",
+   "keys": [
+    "t:78fdc0b8b99432d0",
+    "x:2136219266743488557"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "30 秒高海拔雪山刀锋山脊第一人称攀登 POV",
+   "title_zh": "30 秒高海拔雪山刀锋山脊第一人称攀登 POV",
+   "title_en": "30s First-Person Himalayan Alpine Ridge Mountaineering POV",
+   "original_url": "https://x.com/bentdotai/status/2136219266743488557",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/bentdotai-488557.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/bentdotai-488557.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/bentdotai-488557.webp",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "a0d84ab105",
+   "added_at": "2026-12-25",
+   "keys": [
+    "t:ec893440465f53c3",
+    "x:2136197678543355995"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "三模型 15 秒同屏脚本纪律实测：Wan 3.0 vs Kling 4.0 vs Muse Video 2",
+   "title_zh": "三模型 15 秒同屏脚本纪律实测：Wan 3.0 vs Kling 4.0 vs Muse Video 2",
+   "title_en": "Same 15s Ad Script Side-by-Side: Wan 3.0 vs Kling 4.0 vs Muse Video 2",
+   "original_url": "https://x.com/LeoGabrielny/status/2136197678543355995",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/leogabrielny-355995.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/leogabrielny-355995.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/leogabrielny-355995.webp",
+   "category": "UGC / 生活",
+   "also_in": []
+  },
+  {
+   "id": "aa57e52737",
+   "added_at": "2026-12-25",
+   "keys": [
+    "t:1dfc5e52fcd869a2",
+    "x:2136258008044761433"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "15 秒五色和服极速换装光效音乐 MV",
+   "title_zh": "15 秒五色和服极速换装光效音乐 MV",
+   "title_en": "5-Color Kimono Quick-Change VFX Music Video (15s Vertical)",
+   "original_url": "https://x.com/jizomae/status/2136258008044761433",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/jizomae-761433.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/jizomae-761433.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/jizomae-761433.webp",
+   "category": "音乐 / MV",
+   "also_in": []
+  },
+  {
+   "id": "ad55f99ddf",
+   "added_at": "2026-12-25",
+   "keys": [
+    "t:53929f18c338db27",
+    "x:2136051783927840798"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "Midjourney V9 → Muse Video 2：25 秒电影级老年女性独白特写",
+   "title_zh": "Midjourney V9 → Muse Video 2：25 秒电影级老年女性独白特写",
+   "title_en": "Midjourney V9 → Muse Video 2: 25s Dramatic Close-Up Monologue",
+   "original_url": "https://x.com/ai_artworkgen/status/2136051783927840798",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/ai_artworkgen-840798.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/ai_artworkgen-840798.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/ai_artworkgen-840798.webp",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "b705c783c0",
+   "added_at": "2026-12-25",
+   "keys": [
+    "fp:f2075c5c907ef304",
+    "t:a503fcdcfa908b96",
+    "x:2136179119675093230"
+   ],
+   "mode": "full",
+   "prompt": "=== VIDEO & REFERENCE CONSISTENCY ===\n\nVertical 9:16 ultra-realistic iPhone front-camera video, 12.13 seconds, 30 FPS, single continuous take. Use the attached image as the exact starting frame and visual reference. Preserve the woman's facial identity, facial proportions, skin tone, natural skin texture, body shape, voluminous dark curly hair and all accessories throughout the entire video.\n\nMaintain the fitted white short-sleeved crop top, loose low-rise black wide-leg pants, black footwear, narrow black sunglasses, large black textured shoulder bag and delicate jewelry. Do not redesign, beautify or modify her appearance.\n\nThe video must look like a spontaneous, confident TikTok outfit check recorded at home using an ordinary smartphone.\n\n=== ACTION & NATURAL MOVEMENT ===\n\n0–1s: She begins close to the stationary camera, looking toward the lens through her narrow black sunglasses. Her lips are slightly pursed, her expression relaxed and confident, and her voluminous curly hair falls naturally around her face and shoulders. She makes a subtle head adjustment before beginning to move backward.\n\n1–2s: She takes several small steps backward, gradually revealing her white crop top, exposed midriff and black pants. Her arms remain relaxed beside her body, and the large black shoulder bag rests naturally against her side.\n\n2–3s: She smoothly rotates her body through a side profile until her back faces the camera. During the rotation, she briefly looks toward the lens over her shoulder. Her curly hair and shoulder bag follow the movement with realistic delayed inertia.\n\n3–4.5s: With her back facing the camera, she casually walks toward the far end of the room. Her arms swing naturally beside her body, her hips shift subtly with each step, and her loose black pants move realistically around her legs. The shoulder bag gently bounces against her side.\n\n4.5–5.5s: She slows down and smoothly turns around to face the camera again. Her hair swings outward briefly before settling naturally around her shoulders. She finishes the turn with a relaxed, confident posture.\n\n5.5–7s: She briefly stands at the far end of the room, displaying her full outfit. She makes a small weight adjustment, lowers her gaze momentarily and begins walking directly toward the camera.\n\n7–9s: She continues walking forward with a natural, confident stride, alternating her gaze between the floor and the camera. Her arms swing loosely, her shoulders remain relaxed, and her hair bounces gently with each step. The wide-leg pants naturally fold and sway around her legs.\n\n9–10.5s: As she approaches the camera, she briefly brings one hand toward her waistband while the other adjusts or holds the shoulder bag strap. She makes a subtle playful facial expression, slightly tilts her head and continues moving closer.\n\n10.5–11s: Now close to the camera, she subtly angles her torso sideways, with one hand near the bag strap. Her expression remains composed and effortlessly confident.\n\n11–12.13s: She performs a quick, spontaneous body rotation, turning her shoulders and torso away from the camera while looking back over her shoulder. The momentum causes her thick curly hair to sweep dramatically outward before naturally falling back. The black shoulder bag swings with realistic weight and inertia. The video ends abruptly while she is still completing the movement.\n\n=== CAMERA REALISM ===\n\nAuthentic stationary iPhone front-camera recording, positioned on a stable surface at approximately waist-to-chest height, with a slightly upward-facing perspective.\n\nThe camera remains completely stationary throughout the entire recording. The subject changes size within the frame exclusively by physically walking away from and toward the camera, never through digital zoom.\n\nThe framing naturally transitions from a close-up portrait to a full-body outfit view and back to a close-up as she moves through the room.\n\nMaintain realistic smartphone wide-angle perspective, subtle lens distortion, imperfect framing, minor autofocus adjustments and natural motion blur during faster body rotations.\n\nNo cinematic camera movements, artificial zoom, tracking shots, exaggerated camera shake or professional stabilization.\n\n=== HUMAN REALISM & PHYSICS ===\n\nNatural subtle facial expressions, realistic lip compression, tiny head adjustments, relaxed shoulders and spontaneous posture changes. Every movement must feel casual, confident and unplanned, never robotic or excessively rehearsed.\n\nHer walking motion includes realistic foot placement, natural weight transfers, independent shoulder movements, subtle hip oscillations and relaxed arm swings.\n\nHer voluminous curly hair is a major realism priority. Individual curls react independently to gravity, footsteps, head movements and body rotations, maintaining their natural texture, thickness and shape.\n\nDuring the final rapid turn, her hair continues moving after her shoulders rotate, creating physically accurate secondary motion with realistic weight, momentum and delayed settling.\n\nThe large black shoulder bag maintains its original shape and material, swinging naturally with each step and rotation. Its strap remains physically connected to her shoulder without clipping or floating.\n\nThe fitted white crop top maintains realistic fabric tension, while the loose black pants naturally fold, sway and move around her legs.\n\n=== ENVIRONMENT, LIGHTING & IMAGE QUALITY ===\n\nPreserve the exact residential interior from the reference image, including the off-white ceiling, recessed ceiling lights, white kitchen cabinets and drawers on the left, dark wooden flooring, open doorway leading into a darker hallway and partially visible furniture with light-colored blankets on the right.\n\nMaintain identical background geometry, furniture placement and room proportions throughout the entire recording.\n\nBright natural daylight illuminates the subject from the direction of the camera, creating realistic highlights across her skin, white top and dark curly hair. The background hallway remains noticeably darker, producing authentic smartphone dynamic range.\n\nInclude subtle automatic exposure adjustments as she approaches and moves away from the camera, realistic reflections on her sunglasses, mild digital compression, natural smartphone sharpening and occasional motion softness.\n\nPreserve visible skin pores, natural imperfections and realistic hair texture. No beauty filters, skin smoothing, artificial background blur, cinematic color grading or professional studio lighting.\n\n=== AUDIO LAYER (COMPLETELY SILENT) ===\n\nGenerate the entire video with no audio. No dialogue, singing, intentional lip-syncing, footsteps, breathing, clothing rustle, bag friction, environmental sounds or background music.\n\nHer occasional lip pursing, subtle mouth opening and facial expressions remain completely silent and spontaneous. Do not generate artificial speaking or singing movements.\n\nMusic will be added separately in post-production.\n\n=== STRICT CONSISTENCY & NEGATIVE CONSTRAINTS ===\n\nNo facial identity drift, face morphing, body deformation, changing body proportions, changing clothes, disappearing sunglasses, disappearing accessories, unnatural fingers, distorted hands, floating hair, rigid curls, unnatural walking, robotic movements, background warping or flickering textures.\n\nThe camera must remain completely stationary throughout the entire recording. No cuts, transitions, slow motion, speed ramps, captions, text, watermarks or overlays.\n\nThe final result must look indistinguishable from a genuine, unedited 12-second iPhone TikTok outfit check of the exact woman in the attached reference image, casually walking away from the camera, turning around, confidently walking back toward it and finishing with a spontaneous body rotation and natural hair flip.",
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "12 秒固定机位手机穿搭走秀一镜到底（完整结构化提示词）",
+   "title_zh": "12 秒固定机位手机穿搭走秀一镜到底（完整结构化提示词）",
+   "title_en": "12s Stationary iPhone Outfit Walk — Single Continuous Take Realism",
+   "original_url": "https://x.com/chrisonss/status/2136179119675093230",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/chrisonss-093230.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/chrisonss-093230.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/chrisonss-093230.webp",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "bce84e0291",
+   "added_at": "2026-12-25",
+   "keys": [
+    "fp:1de0738ae4335150",
+    "t:78af7e4be7afee06",
+    "x:2136266693672607893"
+   ],
+   "mode": "full",
+   "prompt": "冬の夜、毛布とランプのある木の机。開いた古い本のページが静かに波打ち、本物の海に変わる。手のひらサイズのクジラが水面から跳ね、しぶきがランプの光にきらめく。カメラは斜め上からゆっくり寄る。実写風、浅いピント。波音と紙のめくれる音のみ、セリフなし、BGMなし。",
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "冬夜书页化海、掌心小鲸鱼跃出水面（8 秒，含日文原文提示词）",
+   "title_zh": "冬夜书页化海、掌心小鲸鱼跃出水面（8 秒，含日文原文提示词）",
+   "title_en": "Open Book Turns Into Ocean With Leaping Miniature Whale (8s)",
+   "original_url": "https://x.com/kiiibrah/status/2136266693672607893",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/kiiibrah-607893.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/kiiibrah-607893.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/kiiibrah-607893.webp",
+   "category": "对话 / 音效",
+   "also_in": []
+  },
+  {
+   "id": "da741eb07b",
+   "added_at": "2026-12-25",
+   "keys": [
+    "fp:fd5bb4439c4b23fa",
+    "t:4c88821234c1baa5",
+    "x:2136243265020240352"
+   ],
+   "mode": "full",
+   "prompt": "@Image1 is the first frame: a screenshot of an X profile page. Keep the page layout, every piece of text and every card exactly as shown for the whole video. The character in the round profile icon is the only character who leaves its place. Keep the character exactly as it appears in the icon: the same face, the same rendering style (a photo stays photoreal live action, an illustration stays that illustration style) and its natural body proportions. Never a chibi, doll or simplified cartoon version. Always facing the camera or in profile, never showing its back.\n\nOne continuous 15-second take, no cuts. The camera is locked off and straight-on for the whole video and never moves or zooms. The page never scrolls, slides or pans in any direction: every part of the profile page stays in its exact position on screen, like a wall behind the character.\n\nFor the first four seconds, the escape from the icon. The page is still for a moment. Then the picture inside the round icon comes alive: the character blinks, turns its eyes to the viewer and smiles. It leans forward and takes hold of the rim of the circle. Its head and shoulders push out past the edge of the icon, casting a soft shadow on the page, and the inside of the icon is revealed as a deep little room with warm light. Still as small as the icon, it climbs over the rim, hangs for an instant, and drops down to land in the lower middle of the screen with a small bounce.\n\nA red Santa hat drops onto its head and the character claps once. At the clap, decorations burst out all at once: stockings on the tab bar, candy canes on the button, snow on top of every button and card, fir garlands with red bows along the left and right edges, warm fairy lights along the bottom of the header banner.\n\nRight away the character bends down, puts both hands on a small snowball on the ground and quickly rolls it straight toward the viewer. The ball turns over and over on the snowy ground, picking up snow and growing with every turn, and the character grows larger on screen as it comes closer. It stops close to the camera, seen from the waist up, lifts a second, smaller snowball on top to make a snowman, and places a little gold star on its head.\n\nAt that moment the page behind turns into a Christmas evening: the white background becomes deep twilight blue, a small Christmas tree lights up from bottom to top beside the snowman, large fluffy snowflakes fall and big soft golden bokeh lights float in the air. Large gold handwritten text \"Merry Christmas\" writes itself across the upper middle of the screen and sparkles. The character, close to the camera with its face large and clear, hugs the snowman, smiles at the viewer and waves.\n\nThe gold star on the snowman begins to glow, brighter and brighter, until soft white-gold light fills the whole screen. The light slowly fades to show the untouched profile page from the first frame, the character back inside its icon.\n\nSound: lively music box and glockenspiel Christmas melody that swells when the lights turn on, a soft pop as the character leaves the icon, one clap, small pops as decorations appear, the soft crunch of a rolling snowball, a rising twinkle, a warm shimmering chime as the star glows. No speech.\n\nLook: warm, cozy high-end Christmas commercial, warm glowing lights against deep blue, red, white and gold, fluffy snow, gentle bloom and sparkle. No phone, no finger touching the screen, no watermark, no other text, no extra accessories.",
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "破次元：角色从 X 头像圆框爬出来堆雪人送圣诞祝福（15 秒，含原文提示词）",
+   "title_zh": "破次元：角色从 X 头像圆框爬出来堆雪人送圣诞祝福（15 秒，含原文提示词）",
+   "title_en": "Character Climbs Out of X Profile Avatar to Build a Snowman (15s)",
+   "original_url": "https://x.com/mirai_ai2050/status/2136243265020240352",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/mirai_ai2050-240352.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/mirai_ai2050-240352.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/mirai_ai2050-240352.webp",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "f979289048",
+   "added_at": "2026-12-25",
+   "keys": [
+    "fp:2944e185c8903eb4",
+    "t:d7de1054536c6a8e",
+    "x:2136175459440218284"
+   ],
+   "mode": "full",
+   "prompt": "@higgsfield 1/3 Comedia navideña realista, 30 s, vertical 9:16, 11 planos con cortes secos. Cámara en mano, textura de cine de 35 mm. Usa mis referencias de cara y voz. Sala de interrogatorio, luz dura sobre la mesa. Yo a la izquierda, Santa a la derecha y un elfo serio al fondo.\n\n@higgsfield 2/3 Santa azota una carpeta roja y pregunta en español mexicano «Hoy es veinticuatro. ¿Te portaste bien?». Trago saliva. «Sí». Pasa la página. «Tres de mayo. Dijiste “ya voy en camino”». Primer plano de mi cara. Santa, fuera de cuadro, añade «Seguías en la regadera».\n\n@higgsfield 3/3 Golpeo la mesa y grito «¡Todos lo hacen!». El elfo niega con la cabeza. Santa cambia mi galleta por carbón y sale. Intento tomar la leche y el elfo me quita el vaso. Todos actúan con absoluta seriedad. Cuerdas de suspenso, diálogo al frente y un último pizzicato.",
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "圣诞老人审讯室：30 秒 11 镜头墨西哥西语圣诞喜剧（含三段原文提示词）",
+   "title_zh": "圣诞老人审讯室：30 秒 11 镜头墨西哥西语圣诞喜剧（含三段原文提示词）",
+   "title_en": "Santa's Interrogation Room — 30s 11-Shot Spanish Christmas Comedy",
+   "original_url": "https://x.com/janmexico/status/2136175459440218284",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/janmexico-218284.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/janmexico-218284.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/janmexico-218284.webp",
+   "category": "电影 / 剧情",
    "also_in": []
   }
  ]

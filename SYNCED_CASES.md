@@ -1,11 +1,11 @@
 # 自动同步案例库（Meta Muse Video 2）
 
 > 本页由 GitHub Actions 从多个公开上游仓库每日自动合并生成，按提示词去重并保留作者与来源署名。
-> 共 **1559** 条案例，最后同步：**2026-12-24**。结构化数据见 `data/cases.json`。
+> 共 **1575** 条案例，最后同步：**2026-12-25**。结构化数据见 `data/cases.json`。
 
 ## 案例目录
 
-### UGC / 生活（46）
+### UGC / 生活（47）
 
 - [夜晚卧室沙发近景](https://x.com/HarriesSteele/status/2105950707300048974) — @HarriesSteele · 来源 `apimodels`
 - [A desk lamp changes a dim selfie](https://x.com/Ciri_ai/status/2133901183425380462) · 来源 `cheercheung`
@@ -53,6 +53,7 @@
 - [Muse Video 2（$1.44）对比 Seedance 2.5（$2.88）：AI UGC 试吃实测](https://x.com/adswithcami/status/2135481256309629399) · 来源 `mofa`
 - [毛绒萌宠忙碌早间日常：冰水洗脸与出门拿包（16 秒）](https://x.com/wagachanmini/status/2135679785024254016) · 来源 `mofa`
 - [25 秒原生音画 UGC 口播实测（眼膜护肤自然微表情）](https://x.com/spwfeijen/status/2135752308646695042) · 来源 `mofa`
+- [三模型 15 秒同屏脚本纪律实测：Wan 3.0 vs Kling 4.0 vs Muse Video 2](https://x.com/LeoGabrielny/status/2136197678543355995) · 来源 `mofa`
 
 ### 其他案例（507）
 
@@ -564,7 +565,7 @@
 - [一句话复刻视频——给外星人换个样式](https://x.com/Gooda6ii/status/2134858112511119665) — @Gooda6ii · 来源 `joguray`
 - [单提示词 30 秒阿根廷社区球赛赛后手持采访实拍感直出](https://x.com/CaveCoder/status/2135030259766444092) · 来源 `mofa`
 
-### 动作 / 武打（228）
+### 动作 / 武打（235）
 
 - [登顶盲测第一视频模型社区实测反馈](https://x.com/bobolv235824/status/2133364050167763329) — @bobolv235824 · 来源 `beatapi`
 - [南方乡村细雨田野](https://x.com/yangleiocx3/status/2106341712100532723) — @yangleiocx3 · 来源 `apimodels`
@@ -794,6 +795,13 @@
 - [Midjourney V9 → Muse Video 2：6 镜头科幻军官室对峙短片](https://x.com/maxescu/status/2135865930135777384) · 来源 `mofa`
 - [YouTube 骑士 vs X 剑士：30 秒原创日漫动作对决](https://x.com/firus04/status/2135905903409070286) · 来源 `mofa`
 - [Midjourney V9 → Muse Video 2：25 秒电影级独白一镜到底（Tesseract 调色）](https://x.com/maxescu/status/2135663948833685577) · 来源 `mofa`
+- [单提示词 30 秒零剪辑好莱坞级 VFX：风暴航母旁升起的北欧霜巨人](https://x.com/QuietEmbermind/status/2136252583555817787) · 来源 `mofa`
+- [20 秒手绘日漫 SSR 偶像抽卡演出动画（可复用英文完整提示词模板）](https://x.com/hashiryureturns/status/2136264152087924904) · 来源 `mofa`
+- [单张立绘驱动 15 秒武田风日漫拔刀动作短片](https://x.com/xSpring_Lightx/status/2136248017422565560) · 来源 `mofa`
+- [56 秒美剧《办公室》风圣诞伪纪录片（Astra 6.3 + MCP 执导）](https://x.com/KenTheRogers/status/2136196531946684738) · 来源 `mofa`
+- [30 秒高海拔雪山刀锋山脊第一人称攀登 POV](https://x.com/bentdotai/status/2136219266743488557) · 来源 `mofa`
+- [12 秒固定机位手机穿搭走秀一镜到底（完整结构化提示词）](https://x.com/chrisonss/status/2136179119675093230) · 来源 `mofa`
+- [破次元：角色从 X 头像圆框爬出来堆雪人送圣诞祝福（15 秒，含原文提示词）](https://x.com/mirai_ai2050/status/2136243265020240352) · 来源 `mofa`
 
 ### 动漫 / 风格化（34）
 
@@ -832,7 +840,7 @@
 - [10 秒首尔光化门像素风无缝循环动画（首尾帧锁定一次成功）](https://x.com/Great_JK_/status/2135170303877951834) · 来源 `mofa`
 - [单张头像驱动 13 秒原创动漫 OP（画面与配乐同出）](https://x.com/onomatoai/status/2135893215438114868) · 来源 `mofa`
 
-### 对话 / 音效（29）
+### 对话 / 音效（30）
 
 - [落日混凝土台阶低机位滑板腾跃（9:16文生视频）](https://plykit.ai/muse-video-2/prompts?case=MV2-11) — Plykit Lab · 来源 `plykitai`
 - [Deadpan director and actor trade lines at a casting table](https://github.com/freebeatfit/awesome-muse-video-2-prompts/blob/main/data/prompts.json) — Freebeat original · 来源 `freebeatfit`
@@ -863,8 +871,9 @@
 - [15 秒男士高定 Lookbook 动态杂志排版大片（HEIS / 05 SPORT / 08 TAILORING + 完整提示词）](https://x.com/rovvmut_/status/2135012923999506702) · 来源 `mofa`
 - [单次 30 秒日语口播与灰猫分镜演示（自带剪辑与声画）](https://x.com/FalconG_J/status/2135540220397498407) · 来源 `mofa`
 - [Muse Video 2 对比 Seedance 2.6：地铁站台情绪演技同提示词实测](https://x.com/VibeEverything/status/2135664406143135836) · 来源 `mofa`
+- [冬夜书页化海、掌心小鲸鱼跃出水面（8 秒，含日文原文提示词）](https://x.com/kiiibrah/status/2136266693672607893) · 来源 `mofa`
 
-### 广告 / 商业（85）
+### 广告 / 商业（86）
 
 - [30 秒短视频与高质图像管线的行业影响](https://x.com/xminipopo/status/2133353365388349457) — @xminipopo · 来源 `beatapi`
 - [A production line for tiny green characters](https://x.com/TlanoAI/status/2133856572963221893) · 来源 `cheercheung`
@@ -951,8 +960,9 @@
 - [香水瓶碎裂与金色液滴：奢侈品广告，30秒竖屏](https://x.com/0hearl/status/2135147774312096090) — @0hearl · 来源 `joguray`
 - [日语对话口型测试：逐字台词锁定，10秒竖屏](https://x.com/daiusami/status/2135139468046942236) — @daiusami · 来源 `joguray`
 - [雪松明制古风女子 360° 环绕一镜到底](https://x.com/heiwwwwww/status/2135291775841624364) · 来源 `mofa`
+- [单张罐装图直出 30 秒日式柚子苏打水 TVC 广告（YUZU 01）](https://x.com/syashinlab/status/2136273519411654739) · 来源 `mofa`
 
-### 提示词工程（14）
+### 提示词工程（15）
 
 - [Arena.ai 图像榜头部排名与低成本表现](https://x.com/arena/status/2133339114162512208) — @arena · 来源 `beatapi`
 - [同提示词代际对比：Muse 内置初代模型 vs Muse Video 2（夜景海风人像）](https://x.com/MeME2P00/status/2134172396798292375) · 来源 `mofa`
@@ -968,6 +978,7 @@
 - [10 秒极简风衣 T 台走秀一镜直出（纯文生视频）](https://x.com/Salmaaboukarr/status/2133661659725959263) · 来源 `cheercheung`
 - [A countertop test in three views](https://x.com/Ciri_ai/status/2133900001931903084) · 来源 `cheercheung`
 - [真人实拍 vs Muse Video 2（$0.88）：美妆开箱真假盲测](https://x.com/kinzarra/status/2135521112935292964) · 来源 `mofa`
+- [NeRF 核心作者实测剥橘子：Muse Video 2（54.6 秒 / $0.80）对比 Codex + Blender（8.4 小时 / $315）](https://x.com/BenMildenhall/status/2136197002346263020) · 来源 `mofa`
 
 ### 特效 / 实验（3）
 
@@ -975,7 +986,7 @@
 - [Muse Video 2 特效参考动画 vs GPT-6.3 Astra 实时 GLSL 着色器同屏对比](https://x.com/kevin_t_ngo/status/2133664950212342063) · 来源 `cheercheung`
 - [From a magic burst to a game effect](https://x.com/kevin_t_ngo/status/2133594565752021034) · 来源 `cheercheung`
 
-### 电影 / 剧情（428）
+### 电影 / 剧情（431）
 
 - [A pancake meets a ceiling fan](https://x.com/zentalksai/status/2133338183329050829) · 来源 `cheercheung`
 - [翡翠洞窟·发光锦鲤泉](https://x.com/hanagekkou/status/2115708607497138599) — @hanagekkou · 来源 `apimodels`
@@ -1405,6 +1416,9 @@
 - [九字开放提示词直出 30 秒三镜头落日海泳实拍](https://x.com/KChap75151/status/2135767402390433915) · 来源 `mofa`
 - [赛博机械蜘蛛腿毛绒崽的一天：早安出门到夜里充电入睡（24 秒）](https://x.com/PeopoLyncher/status/2135686963403354185) · 来源 `mofa`
 - [圣诞夜真正需要的礼物：60 秒治愈系毛绒公仔动画短片](https://x.com/Feo_ozz/status/2135865535741206626) · 来源 `mofa`
+- [Claude Opus 5.6 + Muse Video 2 MCP 全程导演：90 秒真实事件公益短片](https://x.com/ozansihay/status/2136158681352089960) · 来源 `mofa`
+- [Midjourney V9 → Muse Video 2：25 秒电影级老年女性独白特写](https://x.com/ai_artworkgen/status/2136051783927840798) · 来源 `mofa`
+- [圣诞老人审讯室：30 秒 11 镜头墨西哥西语圣诞喜剧（含三段原文提示词）](https://x.com/janmexico/status/2136175459440218284) · 来源 `mofa`
 
 ### 短剧 / 连续叙事（6）
 
@@ -1436,7 +1450,7 @@
 - [Black wings give way to sunlight](https://x.com/k1rallik/status/2133373425095721356) · 来源 `cheercheung`
 - [One green chair across the seasons](https://x.com/PUNPUNinuhime/status/2133374068724576605) · 来源 `cheercheung`
 
-### 角色 / 一致性（84）
+### 角色 / 一致性（85）
 
 - [地下停车场·冷光](https://x.com/beizhi606/status/2115743677985542411) — @beizhi606 · 来源 `apimodels`
 - [Two takes from one character drawing](https://x.com/SaltyPie_ai/status/2133471629871354244) · 来源 `cheercheung`
@@ -1522,8 +1536,9 @@
 - [单角色设定图穿越四个奇幻世界实测（360° 环拍、真实物理与原生音效）](https://x.com/adam_balazy/status/2135156895992164700) · 来源 `mofa`
 - [电竞椅倒立 10 秒一镜到底（单角色表 R2V）](https://x.com/PrasittimayT/status/2135498179949056155) · 来源 `mofa`
 - [圣诞壁炉毛绒公仔热舞与送礼短片（12 秒竖屏）](https://x.com/vliver0sane/status/2135897735664693407) · 来源 `mofa`
+- [四模型绕口令口型压力盲测（Kling 4.5 / HappyWan / Seedance 2.6 / Muse Video 2）](https://x.com/AI_Video_Arena/status/2136073654903488716) · 来源 `mofa`
 
-### 音乐 / MV（77）
+### 音乐 / MV（78）
 
 - [A dance in a narrow hallway](https://x.com/simonecanciello/status/2133949401366208833) · 来源 `cheercheung`
 - [A photograph at a black-tie dinner](https://x.com/gizakdag/status/2133947817009762691) · 来源 `cheercheung`
@@ -1602,6 +1617,7 @@
 - [30 秒 15 镜头文生视频压力测试（六模型盲测 Muse Video 2 实片）](https://x.com/ViralOps_/status/2135401476092461519) · 来源 `mofa`
 - [90 年代仓库锐舞电音 DJ 现场（原生同步音画）](https://x.com/munetaka_saisei/status/2135509633800491285) · 来源 `mofa`
 - [单次 30 秒生成 13 套高定时装杂志感混剪大片](https://x.com/deliushca/status/2135879642053816776) · 来源 `mofa`
+- [15 秒五色和服极速换装光效音乐 MV](https://x.com/jizomae/status/2136258008044761433) · 来源 `mofa`
 
 ## 来源统计
 
@@ -1610,7 +1626,7 @@
 | [cheercheung](https://github.com/cheercheung/awesome-muse-video-2-demos) | MIT | 787 | 0 |
 | [apimodels](https://github.com/apimodels/muse-video-2-prompts) | MIT | 319 | 0 |
 | [beatapi](https://github.com/BeatAPI/awesome-muse-video-2-prompts) | MIT | 210 | 0 |
-| [mofa](https://github.com/mofa-si/awesome-muse-video-2-videos) | MIT | 125 | 0 |
+| [mofa](https://github.com/mofa-si/awesome-muse-video-2-videos) | MIT | 141 | 0 |
 | [freebeatfit](https://github.com/freebeatfit/awesome-muse-video-2-prompts) | MIT | 56 | 0 |
 | [plykitai](https://github.com/plykitai/awesome-muse-video-2-prompts) | MIT | 33 | 0 |
 | [joguray](https://github.com/joguray821/muse-video-prompts-hub) | MIT | 29 | 0 |
