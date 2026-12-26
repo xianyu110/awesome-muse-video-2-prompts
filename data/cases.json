@@ -1,8 +1,8 @@
 {
  "name": "awesome-muse-video-2-prompts",
  "model": "Meta Muse Video 2",
- "updated_at": "2026-12-25",
- "count": 1575,
+ "updated_at": "2026-12-26",
+ "count": 1589,
  "sources": [
   {
    "id": "beatapi",
@@ -86,7 +86,7 @@
    "link-only": 0
   },
   "mofa": {
-   "full": 141,
+   "full": 155,
    "link-only": 0
   },
   "freebeatfit": {
@@ -52804,6 +52804,458 @@
    "ratio": null,
    "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/janmexico-218284.webp",
    "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "0bb7cc4c90",
+   "added_at": "2026-12-26",
+   "keys": [
+    "t:f0d83ad9c47fb945",
+    "x:2136426948343558526"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "单张照片驱动角色飞越海港、美术馆与草丘并无缝换装",
+   "title_zh": "单张照片驱动角色飞越海港、美术馆与草丘并无缝换装",
+   "title_en": "Single-Photo Character Flying Across Worlds & Changing Outfits",
+   "original_url": "https://x.com/yihui_indie/status/2136426948343558526",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/yihui_indie-558526.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/yihui_indie-558526.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/yihui_indie-558526.webp",
+   "category": "角色 / 一致性",
+   "also_in": []
+  },
+  {
+   "id": "1a729590eb",
+   "added_at": "2026-12-26",
+   "keys": [
+    "t:e027064f0ac97825",
+    "x:2136530143153967514"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "Midjourney + Muse Video 2：30 秒无剪辑烛光情绪独白特写",
+   "title_zh": "Midjourney + Muse Video 2：30 秒无剪辑烛光情绪独白特写",
+   "title_en": "Midjourney + Muse Video 2 — 30s No-Cut Candlelight Emotional Monologue",
+   "original_url": "https://x.com/Irvan_Br/status/2136530143153967514",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/irvan_br-967514.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/irvan_br-967514.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/irvan_br-967514.webp",
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "1e8332d424",
+   "added_at": "2026-12-26",
+   "keys": [
+    "fp:863548ba960df630",
+    "t:1bd44a5138c5f097",
+    "x:2136641002169635138"
+   ],
+   "mode": "full",
+   "prompt": "9:16 Vertical | 13 Seconds | 30fps | 1080×1920\n\nOne character only. Match Image 1 exactly: face, eyelids, pupils, iris color, hair, anatomy, build, outfit, markings, accessories and visual style. No text, plot or dance.\n\nVISUAL STYLE\n1970s spy title sequence, 35mm color noir. Fine moving film grain. Hard slit lighting, angular black cel shadows, vivid scarlet, warm ivory, antique gold. Optical mattes. Offset prints are solid faceless silhouettes behind the same pose.\n\nWild camera, quiet amusement. Eyes lead, hair and fabric lag. Feet planted until kick. 14mm lens exaggerates shoulders, hands and shoes. Sharp pupils, stable identity. Extreme foreground parallax, rapid camera moves with clean stops.\n\nVERTICAL RULES\nNative 9:16 composition, not cropped landscape. Use vertical depth, dramatic close-ups and full-height silhouettes. Keep head and feet visible in full-body shots. Preserve facial proportions and accessories. Deliberate off-center framing.\n\nTIMELINE\n\n0–1.36s | EYE REVEAL\nWarm ivory. Extreme close-up of one half-lidded eye in slit light, enormous shoulder hiding the lips. Nose points left. Eyes dart sideways toward camera FIRST. Whip around shoulder and stop on the gaze. Hint of a smirk. Oxblood silhouette slides left behind head.\n\n1.36–2.27s | FULL FIGURE\nHARD CUT to scarlet. Locked full-body vertical shot. Character on right, back turned, chin over shoulder. Figure fills 85% frame height, both feet and head fully visible. Long black shadow stretches diagonally left across floor.\n\n2.27–3.18s | SHADOW CHASE\nSkim down shadow to shoe, rocket upward along back, bank around shoulder into tight left profile. Shadows compress into a diagonal slit.\n\n3.18–4.55s | GRAPHIC SPLIT\nSlit opens on black into TWO simultaneous windows, thin black divider. Left 40%: black bust silhouette with red offset on ivory. Right 60%: enormous open eye, black lithograph on ivory, fine halftone. At 3.86 both ivory fields snap crimson, including skin. Preserve original iris. At 4.32 dive into pupil.\n\n4.55–6.36s | FACE REVEAL\nMatch same eye in full color. Rip back while rolling around pupil, reveal far eye, lips and shoulder. Stop on tight three-quarter face, turned 30° left. Chin dips, eyes look up under low lids, one brow lifts, then one lip corner curls. Ivory falls into diagonal black. Gold offset slides left behind hair. Punch into a sliver of teeth.\n\n6.36–7.50s | RED SILHOUETTE\nHard cut to true LEFT profile sliding in from right against black. Hair, accessories, clothing and shoulder become ONE solid dark wine-red silhouette, no internal detail. Ivory face and fingers, fine ink lines, sly smile, original iris hue. At 6.60 background snaps brighter crimson. Gold silhouette offset 3% left peeks past nose, lips and chin. Fingertips glide from chin up cheek to ear, curling individually as head dips.\n\n7.50–8.00s | RESTORE\nHold framing, hand on cheek. Restore original hair and costume colors and detail. Keep crimson background and gold offset. Soft blink.\n\n8.00–9.55s | HAND TRANSITION\nWarm ivory. Hand swings past lens, huge relaxed fingers fill right and bottom. One sharp eye visible through gap on left. Camera vaults over knuckles to near-frontal close-up from above. Smile eases, eyes drop FIRST. Whip down forearm to floor.\n\n9.55–11.36s | KICK\nFull-body black silhouette on ivory, head and both feet visible. Invert drawing for exactly two frames, restore color. Sweep 90° at ankle height, keeping head and feet in frame. Shadows become ceiling beams. Character looks down, shifts weight, then kicks ONCE straight at lens at 11.05s. Sole fills frame only at impact.\n\n11.36–13.00s | FINAL POV\nLens POV tips backward and bounces once. Tilted plaster ceiling. At 12.05s character leans in from upper right, slit light across eyes looking down. Head tilts, sly smile returns. Ceiling remains visible on left until final frame.\n\nAUDIO\nKeep separate music intact. Otherwise 132 BPM instrumental big-band swing: two brass stabs, rising trumpet hook. At 3.83s nimble bluesy tenor sax over soft bass and ride. Snare fill at 6.36s, tutti at 6.73s. Hook returns at 8.45s. Brass hit with kick at 11.36s, soft impact thud underneath. Continuous music to final frame, no gaps, ducking or speed-up.\n\nNEGATIVE\nNo landscape framing, extra characters, face morphing, identity drift, extra limbs or fingers, unintended outfit changes, random camera shake, cropped head or feet, subtitles, logos, text or watermarks.",
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "70 年代 35mm 间谍片头风格色块剪影短片（绯红/象牙白/古铜金）",
+   "title_zh": "70 年代 35mm 间谍片头风格色块剪影短片（绯红/象牙白/古铜金）",
+   "title_en": "1970s 35mm Spy-Title Graphic-Cut Video (Scarlet, Ivory & Gold)",
+   "original_url": "https://x.com/AyccAI/status/2136641002169635138",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/ayccai-635138.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/ayccai-635138.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/ayccai-635138.webp",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "2021d872b0",
+   "added_at": "2026-12-26",
+   "keys": [
+    "t:e5b753f660a39ee8",
+    "x:2136349476696539202"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "HappyWan vs Muse Video 2：30 秒圣诞金毛幼犬横向对比",
+   "title_zh": "HappyWan vs Muse Video 2：30 秒圣诞金毛幼犬横向对比",
+   "title_en": "HappyWan vs Muse Video 2 — 30s Christmas Golden Retriever Comparison",
+   "original_url": "https://x.com/iamahmedfaraz66/status/2136349476696539202",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/iamahmedfaraz66-539202.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/iamahmedfaraz66-539202.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/iamahmedfaraz66-539202.webp",
+   "category": "提示词工程",
+   "also_in": []
+  },
+  {
+   "id": "3107de8b53",
+   "added_at": "2026-12-26",
+   "keys": [
+    "t:2ca7b40c71e3fd19",
+    "x:2136435540346208582"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "复刻 90 年代《风起云涌》泥潭闯关电视综艺",
+   "title_zh": "复刻 90 年代《风起云涌》泥潭闯关电视综艺",
+   "title_en": "1990s TV Obstacle-Course Game Show Recreation",
+   "original_url": "https://x.com/techhalla/status/2136435540346208582",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/techhalla-208582.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/techhalla-208582.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/techhalla-208582.webp",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "55754188b4",
+   "added_at": "2026-12-26",
+   "keys": [
+    "fp:b9372b0d43f36cab",
+    "t:948bc727b51937ff",
+    "x:2136368852347064382"
+   ],
+   "mode": "full",
+   "prompt": "30s ultra-realistic cinematic Kyoto Japan travel film. Exact shots: 1. Aerial sunrise over traditional temples 2. Cherry blossom petals floating in a river 3. Close-up of ancient wooden architecture 4. Narrow street tracking through lantern-lit alleys 5. Traditional Japanese tea ceremony detail 6. Wide cinematic shot of Mount Fuji 7. Final epic drone pullback over Kyoto. Consistent geography, smooth camera motion, NatGeo style, 4K HDR, rich natural colors, hard cuts, breathtaking atmosphere.",
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "30 秒京都电影感旅行短片：晨曦古寺、灯笼小巷与富士山",
+   "title_zh": "30 秒京都电影感旅行短片：晨曦古寺、灯笼小巷与富士山",
+   "title_en": "30s Cinematic Kyoto Travel Film — Temples, Lanterns & Mt. Fuji",
+   "original_url": "https://x.com/MrDasCreates/status/2136368852347064382",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/mrdascreates-064382.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/mrdascreates-064382.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/mrdascreates-064382.webp",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "6d67b83713",
+   "added_at": "2026-12-26",
+   "keys": [
+    "t:5942b228afecab6f",
+    "x:2136550088340058381"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "20 秒第一人称老虎视角潜伏与草原追逐羚羊一镜到底",
+   "title_zh": "20 秒第一人称老虎视角潜伏与草原追逐羚羊一镜到底",
+   "title_en": "20s First-Person Tiger POV Stalking & Chasing a Gazelle",
+   "original_url": "https://x.com/trathpai/status/2136550088340058381",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/trathpai-058381.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/trathpai-058381.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/trathpai-058381.webp",
+   "category": "对话 / 音效",
+   "also_in": []
+  },
+  {
+   "id": "83b9eb30d5",
+   "added_at": "2026-12-26",
+   "keys": [
+    "t:95d4559a0901a757",
+    "x:2136613296409080284"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "猫咪切三文鱼波奇饭：Kling 4.5 (1080p) vs Muse Video 2 (720p)",
+   "title_zh": "猫咪切三文鱼波奇饭：Kling 4.5 (1080p) vs Muse Video 2 (720p)",
+   "title_en": "Cat Making a Salmon Poké Bowl — Kling 4.5 (1080p) vs Muse Video 2 (720p)",
+   "original_url": "https://x.com/ItsAIAndy/status/2136613296409080284",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/itsaiandy-080284.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/itsaiandy-080284.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/itsaiandy-080284.webp",
+   "category": "对话 / 音效",
+   "also_in": []
+  },
+  {
+   "id": "8bb53d673a",
+   "added_at": "2026-12-26",
+   "keys": [
+    "fp:2c18be5cbb07dd5e",
+    "t:1b7fe00624012d2c",
+    "x:2136553661933470128"
+   ],
+   "mode": "full",
+   "prompt": "Hyper-real, unhinged high-fashion music video, filmed as if playing on a 1990s CRT television. One single continuous, violently kinetic camera take of one Chinese young-adult female model. The same woman, same face and same long wet-look black hair from first frame to last.\n\nCRT LOOK, HEAVY AND VISIBLE ON EVERY FRAME: the picture bulges like curved tube glass with rounded black corners and a dark edge vignette. Thick horizontal scanlines cross her skin, dress and the background. Visible RGB shadow-mask dots, interlacing flicker, red/blue fringing on every edge, and highlights that smear into glowing phosphor bloom in the current color. On each beat drop the picture rolls vertically once and snaps back, and the glow surges. Film grain, lens flares and light leaks on top.\n\nCOLOR RULE: the room, neon, haze and phosphor glow always match her outfit exactly. Outfit and room change color together in the same instant, on the drop. Only one color world at a time until the final shatter.\n\nSETTING: abstract industrial studio void, 90s graffiti glitching on concrete walls, shattered glass and fabric scraps floating around her and bursting outward on every drop. Hard rim lights and crushed shadows pulse with the kicks.\n\nMODEL: bold 90s makeup, strong liner, glossy lips, slight sweat sheen. Aggressive, cocky, hypnotic eye contact, visible breathing, high body tension. Fabric clings, flares and whips with motion blur on the hems. Heels and jewelry match each outfit.\n\nCAMERA: feral and always moving, locked on her, with handheld micro-shake. Every outfit change happens inside a camera move, so the shot never breaks.\n\n0-3s PINK: hot-pink mini bodycon dress, thin straps, side slit. The camera pushes in from the floor at an extreme low angle as she holds a low squat, snaps up into a sharp hip-pop with arms overhead, then spins into a forward lean. It tilts up fast into her face.\n\nDROP, 3-6s VIOLET: violet satin mini slip dress with lace trim. A comic-book halftone and risograph print slams over the picture, bent by the curved glass, with a thick white cut-out outline around her body. She peels the sticker-like outline off her arm. Head thrown back, hands running down her body, she freezes in side profile with one leg extended. The camera orbits violently into a hard dutch angle, then whips to her profile.\n\nDROP, 6-9s BLUE: electric-blue mini skirt with an open cropped blazer over a camisole, in a fully electric-blue room. Sketchy hand-drawn outlines flicker around her and peel away. Fast footwork, shoulder pops, one spin, then a hands-on-hips power stance, chin raised. The camera races around her heels at ground level, then rockets up to look steeply down on her.\n\nDROP, 9-12s GREEN: acid-green metallic mini dress, deep neckline, open back, in a fully acid-green room. Red and blue ghost copies of her split off and snap back. She drops to her knees and rises in one fluid motion with a torso roll and sharp hair flips, staring into the lens. The camera pushes in while rolling sideways, then pulls back to her full body.\n\nDROP, 12-15s RED: the screen shatters into five large jagged glass shards that fill the frame. Four shards each hold a frozen image of her earlier looks: one pink, one violet, one blue, one green. The fifth, in the center, is red and alive. The camera plunges into it as she pushes through the glass in a scarlet red mini dress with a high slit, striding forward over a wet, mirror-like floor full of red reflections. She hits an explosive pose, arms wide, one knee raised. The camera charges low at her, whips once around her and tightens into an extreme close-up of her eyes locked on the lens, red scanlines pulsing across her face.\n\nSOUND: 170 BPM instrumental 90s boom-bap beat, dusty drums, heavy kicks, cracking snares, deep bass, with four massive drops at 3, 6, 9 and 12 seconds. Glass shatter on the last drop. No vocals.\n\nOne unbroken shot. No cuts. Everything pulses harder on every drop. The camera never stops.",
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "90 年代 CRT 复古高定 VFX 音乐短片（5 段卡点变色）",
+   "title_zh": "90 年代 CRT 复古高定 VFX 音乐短片（5 段卡点变色）",
+   "title_en": "1990s CRT High-Fashion VFX Music Video (5 Color Drops)",
+   "original_url": "https://x.com/celsi_art/status/2136553661933470128",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/celsi_art-470128.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/celsi_art-470128.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/celsi_art-470128.webp",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "934f5cb4bd",
+   "added_at": "2026-12-26",
+   "keys": [
+    "fp:2d6ade4e49149ea9",
+    "t:89116fa8294c6091",
+    "x:2136496391237026256"
+   ],
+   "mode": "full",
+   "prompt": "VOICE & DELIVERY\n\nGenerate a calm, warm, slightly husky morning voice with relaxed confidence and a playful edge. Sound like someone filming a selfie story in her kitchen with a coffee in hand.\n\nSPEECH REALISM\n\nUse loose pacing, spontaneous pitch changes, a quick laugh before the point, sentences that restart halfway and natural emphasis on the words she actually cares about.\n\nHUMAN IMPERFECTIONS\n\nInclude a sip before speaking, a small swallow, soft inhales, a faint sniff from the cold morning air and natural breathing between phrases. Keep the imperfections, never change the script.\n\nIPHONE MICROPHONE\n\nSimulate a front camera held at arm's length with slight wobble. Include mild auto gain, proximity changes as she brings the mug up, kitchen reflections and small volume dips when she looks away.\n\nENVIRONMENTAL SFX\n\nGenerate kitchen room tone, a distant fridge hum, mug tapping on the counter, sweater fabric rubbing, hair moving on knit and soft phone handling, synced to every movement.\n\nFACIAL SYNC\n\nMatch lip shapes and jaw to each word, with morning-soft eyes, real blinks, a smirk that lands a beat before the joke and steam rising in front of the face.\n\nNEGATIVES\n\nNo robotic cadence, influencer-ad tone, studio light or audio, beauty filter skin, background music or subtitles.",
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "清晨厨房咖啡自拍口播：拟真 iPhone 麦克风与环境音提示词",
+   "title_zh": "清晨厨房咖啡自拍口播：拟真 iPhone 麦克风与环境音提示词",
+   "title_en": "Morning Kitchen Coffee Selfie — Realistic iPhone Mic & SFX Prompt",
+   "original_url": "https://x.com/kumo0x/status/2136496391237026256",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/kumo0x-026256.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/kumo0x-026256.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/kumo0x-026256.webp",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "ac5d939a98",
+   "added_at": "2026-12-26",
+   "keys": [
+    "t:880765cd1befc639",
+    "x:2136616655967133820"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "戴鹿角发箍毛绒角色对着复古麦唱圣诞歌",
+   "title_zh": "戴鹿角发箍毛绒角色对着复古麦唱圣诞歌",
+   "title_en": "Reindeer-Antler Plush Singing a Cheerful Christmas Song",
+   "original_url": "https://x.com/michoco96o8/status/2136616655967133820",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/michoco96o8-133820.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/michoco96o8-133820.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/michoco96o8-133820.webp",
+   "category": "角色 / 一致性",
+   "also_in": []
+  },
+  {
+   "id": "b38656f2f2",
+   "added_at": "2026-12-26",
+   "keys": [
+    "t:8eb0d0567249f777",
+    "x:2136525564202684815"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "戴有线耳机的 AI 博主自拍口播 UGC",
+   "title_zh": "戴有线耳机的 AI 博主自拍口播 UGC",
+   "title_en": "Wired-Earbud AI Influencer Selfie Talking-Head UGC",
+   "original_url": "https://x.com/simonecanciello/status/2136525564202684815",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/simonecanciello-684815.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/simonecanciello-684815.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/simonecanciello-684815.webp",
+   "category": "广告 / 商业",
+   "also_in": []
+  },
+  {
+   "id": "c427d9d4eb",
+   "added_at": "2026-12-26",
+   "keys": [
+    "t:e98e76f585a177bb",
+    "x:2136295464677109938"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "毛绒吉祥物畅想 2027 年愿望清单 30 秒微故事",
+   "title_zh": "毛绒吉祥物畅想 2027 年愿望清单 30 秒微故事",
+   "title_en": "Plush Mascot Imagining Its 2027 Dreams — 30s Mini Story",
+   "original_url": "https://x.com/karou2rikon/status/2136295464677109938",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/karou2rikon-109938.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/karou2rikon-109938.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/karou2rikon-109938.webp",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "f5254699be",
+   "added_at": "2026-12-26",
+   "keys": [
+    "t:d18abdf4a40e9a5a",
+    "x:2136643212920168731"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "单张设定三面图一镜生成 10 秒鱼眼无缝循环机甲虎娘舞蹈",
+   "title_zh": "单张设定三面图一镜生成 10 秒鱼眼无缝循环机甲虎娘舞蹈",
+   "title_en": "10s Seamless Fisheye-Loop Anime Mecha-Tiger Dance (1 Turnaround Sheet)",
+   "original_url": "https://x.com/tetumemo/status/2136643212920168731",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/tetumemo-168731.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/tetumemo-168731.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/tetumemo-168731.webp",
+   "category": "动漫 / 风格化",
    "also_in": []
   }
  ]
