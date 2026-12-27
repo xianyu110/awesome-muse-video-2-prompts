@@ -1,6 +1,6 @@
 {
  "added": 14,
- "total": 1589,
+ "total": 1603,
  "sources": {
   "beatapi": {
    "status": "ok",
@@ -24,7 +24,7 @@
   },
   "mofa": {
    "status": "ok",
-   "parsed": 183,
+   "parsed": 197,
    "mode": "full"
   },
   "joguray": {
