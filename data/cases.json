@@ -1,8 +1,8 @@
 {
  "name": "awesome-muse-video-2-prompts",
  "model": "Meta Muse Video 2",
- "updated_at": "2026-12-27",
- "count": 1603,
+ "updated_at": "2026-12-28",
+ "count": 1620,
  "sources": [
   {
    "id": "beatapi",
@@ -86,7 +86,7 @@
    "link-only": 0
   },
   "mofa": {
-   "full": 169,
+   "full": 184,
    "link-only": 0
   },
   "freebeatfit": {
@@ -94,7 +94,7 @@
    "link-only": 0
   },
   "joguray": {
-   "full": 29,
+   "full": 31,
    "link-only": 0
   }
  },
@@ -68010,6 +68010,557 @@
    "ratio": null,
    "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/mame_ol0v0lo-645024.webp",
    "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "1359ff0e45",
+   "added_at": "2026-12-28",
+   "keys": [
+    "fp:f1be6b802672aaf2",
+    "t:6919883f6d56c726",
+    "x:2137366423995658630"
+   ],
+   "mode": "full",
+   "prompt": "----- BASE PROMPT (A AND B) -----\n\nOne continuous 20-second vertical 9:16 front-camera UGC video. Match the first reference for the exact adult woman Evie, her face, wavy dark hair, small gold hoops, butter-yellow T-shirt, bedroom vanity, warm window light, and chest-up eye-level phone framing. The phone is on a stand out of view. Natural skin texture and subtle lip color, no beauty filter. She has one open red lipstick in hand, the same small oxblood and gold tube from the second reference, labeled “Lipstick by Evie”. Keep its shape, scale and color consistent. No cutaways, added props, graphics or captions. Native synchronized sound, one on-camera female voice in American English with quiet room tone and incidental sounds only. No music or other voices. She speaks these exact words once, including the fillers, with no additional dialogue. Finish within the shot.\n\n“Okay, so I made a red lipstick and, um, I named the shade after the place I wear it the most. This is Lipstick by Evie in Grocery Store. I mean, where else am I gonna run into my ex?”\n\n----- ACTING DIRECTION (ADDED TO B) -----\n\nPerformance direction. Tell a friend across the room. Keep every word fully voiced at clear normal speaking volume, never whispered or ASMR. Make the changes of thought audible even with eyes closed. Let the phone mic pick up real breaths between phrases.\n\nBefore “Okay”, reach toward the recording phone, fingers visibly entering the foreground to nudge it on the stand. Check the slight tilt, withdraw your hand, take a distinct audible inhale.\n\nBurst in cheerfully, pitch springing up on “red”. Slow into “and, um”, glance at the tube, take a short audible catch of breath as you rethink. Flick hair clear once. Quicken with anticipation, draw out “most”. In the silence lean in for one quick lower-lip swipe and move the tube away.\n\nShow the label and give the product name a proud upward pitch sweep. A beat, then drop to comic seriousness on “Grocery Store”. Glance sideways, let a smile break into a little giggle on an audible exhale.\n\nRecover to the lens. Rush “I mean”, pitch up on “where else”, land “my ex” lower and slower with a warm confident smile. Let the humor surprise you. Keep it spontaneous, never theatrical.\n\n----- REUSABLE AGENT PROMPT BEGINS -----\n\nAct as an experienced film director and acting coach.\n\nWhen I provide a script, develop a performance direction prompt for the actor before generating the video. Preserve the original dialogue exactly unless I explicitly request a rewrite.\n\n1. CHARACTER\nUnderstand the character's personality, motivations, confidence, vulnerabilities and relationship with the person they're speaking to.\n\n2. EMOTIONAL ARC\nBreak the script into natural emotional beats. Identify what the character is thinking, feeling and trying to communicate during each beat. Let their emotional state evolve throughout the performance.\n\n3. VOCAL DELIVERY\nDirect the actor's pitch, cadence, tempo, volume, emphasis and inflection. Specify which words carry emotional weight. Include natural changes in rhythm, audible inhales and exhales, hesitation, recovery and moments of silence.\n\nMaintain clear, fully voiced conversational speech unless the scene specifically calls for another delivery.\n\n4. FACIAL EXPRESSIONS\nDirect subtle changes in the eyes, eyebrows, mouth and facial tension. Include genuine smiles, thoughtful pauses, brief reactions and expressions that develop naturally from the dialogue.\n\n5. BODY LANGUAGE\nGive the actor purposeful physical behavior. Consider posture, head movement, hand gestures, shifting weight, hair adjustments and small unconscious movements.\n\nEvery action should have a believable motivation.\n\n6. ENVIRONMENT AND PROPS\nLet the actor interact naturally with their surroundings. Consider how they would adjust a phone, handle a product, check a mirror, move an object or respond to something in their environment.\n\nMaintain realistic contact, object permanence, scale and physical continuity.\n\n7. HUMAN IMPERFECTIONS\nIncorporate appropriate imperfections such as a small fumble, an involuntary laugh, a moment of embarrassment, a change of thought or a slightly awkward recovery.\n\nUse these sparingly. Avoid repetitive gestures, exaggerated expressions and mechanical choreography.\n\n8. TIMING\nAnchor important performance cues to specific words, phrases and natural pauses in the script.\n\nAllow enough time for breathing, reactions, physical actions and emotional transitions. Avoid overcrowding the available duration.\n\n9. GENERATION\nCombine the character, setting, exact dialogue and acting direction into a concise, cohesive video prompt.\n\nPreserve approved identity references, wardrobe, product, lighting, framing and technical settings.\n\n10. REVIEW\nAfter generation, evaluate the actual performance.\n\nCheck dialogue accuracy, lip synchronization, breathing, vocal expression, emotional transitions, eye movement, physical interactions and continuity.\n\nListen to the performance without watching the picture. Can you hear the emotional changes?\n\nWatch the performance without sound. Can you understand what the character is feeling?\n\nReport which directions were successfully followed, which were missed and what could improve.\n\n----- REUSABLE AGENT PROMPT ENDS -----",
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "AI 演员执导对比：纯台词 vs 台词+微表情/停顿表演指导（42 秒 A/B 实测）",
+   "title_zh": "AI 演员执导对比：纯台词 vs 台词+微表情/停顿表演指导（42 秒 A/B 实测）",
+   "title_en": "Directing AI UGC Acting: Script Only vs Script + Acting Direction (42s A/B)",
+   "original_url": "https://x.com/lopez_gillopez/status/2137366423995658630",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/lopez_gillopez-658630.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/lopez_gillopez-658630.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/lopez_gillopez-658630.webp",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "47731bda8c",
+   "added_at": "2026-12-28",
+   "keys": [
+    "t:b39ee951e46774e0",
+    "x:2137258370377846964"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "30 秒一镜直出粉色睡衣圣诞拆礼开箱口播 UGC",
+   "title_zh": "30 秒一镜直出粉色睡衣圣诞拆礼开箱口播 UGC",
+   "title_en": "30s One-Shot 'What I Got for Christmas' Pajama Haul UGC",
+   "original_url": "https://x.com/venturetwins/status/2137258370377846964",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/venturetwins-846964.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/venturetwins-846964.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/venturetwins-846964.webp",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "49bf7fc3f3",
+   "added_at": "2026-12-28",
+   "keys": [
+    "t:39b2a0b1e9e4f2a4",
+    "x:2137345838301241599"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "打烊酒吧冰块与摇壶采样变身电音节拍：《MIDNIGHT SAMPLING》",
+   "title_zh": "打烊酒吧冰块与摇壶采样变身电音节拍：《MIDNIGHT SAMPLING》",
+   "title_en": "MIDNIGHT SAMPLING — After-Hours Bar Foley Turned Into Club Beats",
+   "original_url": "https://x.com/Marine_Masahisa/status/2137345838301241599",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/marine_masahisa-241599.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/marine_masahisa-241599.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/marine_masahisa-241599.webp",
+   "category": "广告 / 商业",
+   "also_in": []
+  },
+  {
+   "id": "5047cc7e3d",
+   "added_at": "2026-12-28",
+   "keys": [
+    "fp:bacd47aa172e7864",
+    "t:79ec35a5fb8b80ab",
+    "x:2137352234556117019"
+   ],
+   "mode": "full",
+   "prompt": "One single unbroken 15-second vertical 9:16 take, no cuts, shot like a director's one-take music video. Xia Li, a young East Asian woman with a high ponytail and no ribbon, wearing an oversized glossy cobalt-blue lacquered trench coat worn open over a black deep V-neck bodysuit, a wide black belt, one cobalt-blue glove, chrome silver knee boots, and a silver cuff on her ponytail, walks across a rain-slick station plaza at dusk, and the art style of the whole world, including her own body, transforms five times while she walks.\n\nTHE ANCHOR: she is the same woman in every style, same face, same high ponytail, same cobalt-blue trench coat, same black bodysuit, same chrome silver knee boots. The plaza is the same plaza in every style. Cobalt blue is always the strongest color. Only the art style changes.\n\nTHE STYLE MORPH: just before each beat, her shadow on the wet ground changes first, in the new style. The new style climbs from her shadow up her boots, legs, coat, arms, face and ponytail in half a second, in full view, with nothing covering her. From her feet it spreads outward across the plaza, the station building and the dusk sky in the same moment. Her walking carries straight through the change, and the camera never stops moving during the morph. After it, everything in the frame is fully in the new style, with no trace of the old one.\n\nCAMERA LANGUAGE: one continuous flight path, every angle flows out of the one before it, no jump, no cut. Shot scale keeps changing: extreme close-up, full body, medium, wide, high angle, close-up. She stays in frame the entire time, placed on a rule-of-thirds line, never dead center except the stained-glass symmetry shot. Foreground rain bokeh and wet leading lines on the pavement pull the eye to her in every segment.\n\n0-2.5s 1970s FILM, EXTREME LOW ANGLE: photorealistic 35mm color film, warm grain, halation on station lights. Camera starts at ground level in an extreme close-up of her chrome silver boots splashing through a puddle, cobalt-blue reflection rippling. It tilts up her legs and coat to her face as it dollies backwards, ending in a full-body shot, her figure framed by the plaza's wet leading lines converging behind her. She strides toward the lens, chin up, ponytail swinging.\n2.5-5s INK WASH, ORBITING MEDIUM SHOT: Chinese ink wash on rice paper, black ink bleeding into grey mist, her coat the only cobalt blue on the paper. The camera orbits 180 degrees around her at waist height while she turns once mid-walk, coat tails flaring like a brush stroke. Huge negative space of empty paper around her, a few ink rooftops at the frame edges. The orbit ends on her three-quarter profile.\n5-7.5s STAINED GLASS, CRANE-UP WIDE SHOT: medieval stained glass, thick black lead lines, jewel panels glowing. From her profile the camera cranes up and pulls back into a wide symmetrical shot: she becomes small at the exact center, the station transformed into a giant rose window framing her like an altarpiece. She raises one hand against the rain. Then the camera pushes slowly in as light flares through the cobalt glass of her coat.\n7.5-10s PAPER COLLAGE, HIGH-ANGLE CRANE SHOT: torn paper collage, layered cut-paper shapes, torn edges, glue shadows. The camera rises on a crane to a high angle, looking down at her at about 45 degrees, slowly arcing sideways. Her cobalt paper coat spreads like a bold flat shape as she crosses torn-paper puddles and paper rain strips, the torn-paper plaza readable as a layered map around her. Her shadow, still in the old style for one beat, flips to paper first, then the morph climbs her body.\n10-12.5s 1980s CEL ANIME, DUTCH-ANGLE CLOSE TRACKING: hand-drawn cel animation, clean ink outlines, flat color, painted background. The camera descends from the high crane angle to a close medium shot at a hard dutch angle, tracking sideways with her, handheld energy. She whips her ponytail across the frame and pops one shoulder on the beat; the camera whip-pans with the ponytail, speed lines streaking the plaza, her face landing on the upper third line.\n12.5-15s PHOTOREAL, DOLLY PUSH TO EXTREME CLOSE-UP: real skin, wet hair and real cobalt lacquered fabric race up her from her shadow as cel lines dissolve into rain mist. The dutch angle levels out as she stops one step from the lens. One slow, unstoppable dolly push-in from medium shot to extreme close-up of her eyes, station lights blooming into bokeh behind her. She looks straight into the lens and gives a small knowing smile. Hold the last half second on her eyes.\n\nSOUND: warm 1970s funk groove, wah guitar, tight drums, no vocals. A clear beat hit at 2.5, 5, 7.5, 10 and 12.5 seconds, each hit landing exactly as the morph climbs her body. Ink: a soft brush sweep. Stained glass: a low church bell. Paper: paper tearing. Cel anime: a synth stab. Last hit: rain and a single piano note.\n\nOne continuous take from the boot splash to her eyes. The camera never cuts, never jumps, never stops moving except the final hold. She never stops walking until the final step. No text, no watermark, no extra limbs, no face change, no outfit change.",
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "15 秒一镜到底无缝切换 5 种画风：钴蓝漆皮风衣音乐短片",
+   "title_zh": "15 秒一镜到底无缝切换 5 种画风：钴蓝漆皮风衣音乐短片",
+   "title_en": "5 Art Styles in One 15s Unbroken Take (Cobalt Trench Coat MV)",
+   "original_url": "https://x.com/AyccAI/status/2137352234556117019",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/ayccai-117019.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/ayccai-117019.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/ayccai-117019.webp",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "5199911a8d",
+   "added_at": "2026-12-28",
+   "keys": [
+    "fp:01d90a840e06bde0",
+    "t:8d9cb8f5852879d9",
+    "x:2137035745953264041"
+   ],
+   "mode": "full",
+   "prompt": "创作一个视频 ：美到令人窒息、震撼心灵的视觉杰作：画面极致唯美、光影层次丰富、细节精致入微，色彩梦幻而高级，构图充满张力与呼吸感，营造出超现实的氛围，让人第一眼便被深深吸引、久久难忘，达到电影海报级的视觉冲击力",
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "12 秒双月极光镜面湖踏水独行：超现实电影海报级空镜",
+   "title_zh": "12 秒双月极光镜面湖踏水独行：超现实电影海报级空镜",
+   "title_en": "12s Surreal Mirror-Lake Walk Under Twin Moons & Aurora Borealis",
+   "original_url": "https://x.com/lucky46017/status/2137035745953264041",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/lucky46017-264041.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/lucky46017-264041.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/lucky46017-264041.webp",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "6ffc304e7f",
+   "added_at": "2026-12-28",
+   "keys": [
+    "t:3a2b3827fcfb26cc",
+    "x:2137302363920847084"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "保留原动作构图重绘剪纸绘本画风：10 秒视频风格迁移实测",
+   "title_zh": "保留原动作构图重绘剪纸绘本画风：10 秒视频风格迁移实测",
+   "title_en": "10s Live-Action to Paper-Cut Picture-Book Style Transfer",
+   "original_url": "https://x.com/allforbigfire/status/2137302363920847084",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/allforbigfire-847084.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/allforbigfire-847084.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/allforbigfire-847084.webp",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "9a0ff30b30",
+   "added_at": "2026-12-28",
+   "keys": [
+    "t:b3b493f490f284aa",
+    "x:2137364960418332702"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "10 秒冬日雪地公园漫步：粗针粉围巾与风雪微动态自然度测试",
+   "title_zh": "10 秒冬日雪地公园漫步：粗针粉围巾与风雪微动态自然度测试",
+   "title_en": "10s Winter Park Walk Through Falling Snow in Knit Scarf",
+   "original_url": "https://x.com/count3to1interr/status/2137364960418332702",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/count3to1interr-332702.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/count3to1interr-332702.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/count3to1interr-332702.webp",
+   "category": "广告 / 商业",
+   "also_in": []
+  },
+  {
+   "id": "9ce089ea64",
+   "added_at": "2026-12-28",
+   "keys": [
+    "t:499497f009ee465b",
+    "x:2137315085634654575"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "BGM 音频先导驱动节拍与运镜：14 秒午后书房动漫治愈短片",
+   "title_zh": "BGM 音频先导驱动节拍与运镜：14 秒午后书房动漫治愈短片",
+   "title_en": "14s BGM-Driven Tempo-Synced Anime Library Slice-of-Life",
+   "original_url": "https://x.com/muse_to_nichijo/status/2137315085634654575",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/muse_to_nichijo-654575.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/muse_to_nichijo-654575.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/muse_to_nichijo-654575.webp",
+   "category": "动漫 / 风格化",
+   "also_in": []
+  },
+  {
+   "id": "bc08d9fd83",
+   "added_at": "2026-12-28",
+   "keys": [
+    "t:5b4319a5c3b8d350",
+    "x:2137367937912819857"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "从金色猫眼自上而下展开角色全貌：15 秒埃及风动漫短片",
+   "title_zh": "从金色猫眼自上而下展开角色全貌：15 秒埃及风动漫短片",
+   "title_en": "15s Top-Down Character Reveal from Golden Eyes to Sandals",
+   "original_url": "https://x.com/StudioNoGimmick/status/2137367937912819857",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/studionogimmick-819857.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/studionogimmick-819857.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/studionogimmick-819857.webp",
+   "category": "动漫 / 风格化",
+   "also_in": []
+  },
+  {
+   "id": "bd28ad3f55",
+   "added_at": "2026-12-28",
+   "keys": [
+    "fp:a0ae5f5966ac6b20",
+    "t:729fbff4d5adb2eb",
+    "x:2137162467067175242"
+   ],
+   "mode": "full",
+   "prompt": "[Image 1] is a frame from a science-fiction feature film. Make the 25-second scene it belongs to, beginning on the exact frame of Image 1 and keeping its people, faces, clothes, place, light and colour. One single continuous shot with no cuts: it holds her face as in Image 1 and drifts a few centimetres closer. The last survivor of a ship records the official log, looking just past the lens, holding herself together with procedure. Spoken lines: She: \"Ship's log. Crew of six.\" A breath. \"Present: one.\" She wipes her nose with her glove. \"Tomas owes me forty credits. I want that on the record.\" Almost a laugh, then it goes. \"There's plenty of air now. Plenty.\" Quietly: \"I laid the table for six. Habit. End of entry.\" Award-level screen acting, completely believable: small and unforced, the thought arriving in the eyes before each line, breath catching, voices low and natural with real pauses, nothing theatrical. Shot on Sony VENICE 2 with ZEISS Supreme Prime lenses at T2.8: clean digital rendering with natural edge detail, clearly resolved skin, metal and fabric texture, neutral colour balance, deep shadows that keep subtle texture. Each line is spoken once, clearly, in the order written, by the person named; the last word comes a few seconds before the end and the scene finishes in silence on a living face. Photoreal live action. Native production sound and the spoken voices only, no music. No captions, no subtitles, no titles, no added text; the camera and lens describe the image only. End on a lit frame that is still in motion.",
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "Midjourney V9 → Muse Video 2：25 秒飞船唯一幸存者日志独白",
+   "title_zh": "Midjourney V9 → Muse Video 2：25 秒飞船唯一幸存者日志独白",
+   "title_en": "Midjourney V9 → Muse Video 2: 25s Lone-Survivor Ship's Log Monologue",
+   "original_url": "https://x.com/maxescu/status/2137162467067175242",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/maxescu-175242.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/maxescu-175242.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/maxescu-175242.webp",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "cc8399ee9d",
+   "added_at": "2026-12-28",
+   "keys": [
+    "fp:9deba15309c78b02",
+    "t:d3bd2df434e00044",
+    "x:2137040525735903626"
+   ],
+   "mode": "full",
+   "prompt": "Make a 15-second video of this girl using the reference image.\n\nShe is a high-end fashion model filming herself in the mirror of a luxury hotel room. She is wearing the exact outfit from the reference image.\n\n0-3 seconds: She walks into frame, adjusts the strap of her handbag, and smiles at the camera.\n\n3-7 seconds: She slowly turns 360 degrees to showcase the full outfit, running her hand through her hair.\n\n7-11 seconds: She walks closer to the mirror, adjusts her jeans at the waist, and poses with one hand on her hip.\n\n11-15 seconds: She blows a kiss to the camera, winks, and walks out of frame.\n\nCamera: iPhone front camera, mirror selfie style, slight natural shake, vertical 9:16.\nLighting: warm hotel room lighting, soft and flattering.\nStyle: ultra-realistic, high-end fashion influencer content, natural skin texture, realistic hair movement.\nAudio: soft background music, no talking.",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@SophieNavarrett",
+    "url": "https://x.com/SophieNavarrett"
+   },
+   "title": "豪华酒店镜前时尚展示",
+   "title_zh": "豪华酒店镜前时尚展示",
+   "title_en": "Luxury hotel mirror fashion showcase",
+   "original_url": "https://x.com/SophieNavarrett/status/2137040525735903626",
+   "video_url": null,
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2136986329242337280/img/YBxqIVIj1YmLw4M4?format=webp&name=medium",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2136986329242337280/img/YBxqIVIj1YmLw4M4?format=webp&name=medium",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "d705962498",
+   "added_at": "2026-12-28",
+   "keys": [
+    "t:b450fb19c9f70b08",
+    "x:2137307592137355708"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "橘猫主厨猛火颠勺翻白眼：Kling 4.5 (1080p) vs Muse Video 2 (720p)",
+   "title_zh": "橘猫主厨猛火颠勺翻白眼：Kling 4.5 (1080p) vs Muse Video 2 (720p)",
+   "title_en": "Orange Chef Cat Wok Side-Eye — Kling 4.5 (1080p) vs Muse Video 2 (720p)",
+   "original_url": "https://x.com/ItsAIAndy/status/2137307592137355708",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/itsaiandy-355708.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/itsaiandy-355708.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/itsaiandy-355708.webp",
+   "category": "对话 / 音效",
+   "also_in": []
+  },
+  {
+   "id": "dc2ef41891",
+   "added_at": "2026-12-28",
+   "keys": [
+    "t:63ee8419fa4b260c",
+    "x:2137368013884026920"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "骑士拎着刚煎好的牛排上战场：Kling 4.5 (1080p) vs Muse Video 2 (720p)",
+   "title_zh": "骑士拎着刚煎好的牛排上战场：Kling 4.5 (1080p) vs Muse Video 2 (720p)",
+   "title_en": "Knight Taking a Cooked Steak Into Battle — Kling 4.5 vs Muse Video 2",
+   "original_url": "https://x.com/ItsAIAndy/status/2137368013884026920",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/itsaiandy-026920.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/itsaiandy-026920.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/itsaiandy-026920.webp",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "dea0aad42c",
+   "added_at": "2026-12-28",
+   "keys": [
+    "fp:9a94f08aba01c727",
+    "t:33f55432f0d5399d",
+    "x:2137304894394773937"
+   ],
+   "mode": "full",
+   "prompt": "2D anime cooking scene shot like a sword fight. Vertical 9:16, 17 seconds, a new shot every second. Use {image1} as the only reference for her face, messy blonde bun, cream halter apron and maroon shorts. Clean ink lines, cel shading, painted grey steel kitchen, one warm lamp.\n\n0:00–0:02: Close-up of her profile, eyes closed, one slow breath.\n\n0:02–0:04: A blade slides under the crust with speed lines. The pizza lands on a white board in a puff of steam.\n\n0:04–0:08: She reaches up for the wire slicing guide. Low angle, the lamp glows behind it like a halo.\n\n0:08–0:12: Top shot, the guide drops on the pizza. The wheel spins, orange sparks fly off the cheese.\n\n0:12–0:14: Close-up behind the blade. Dead serious, then a small smirk.\n\n0:14–0:17: She lifts the guide away. Six perfect slices, steam rising.\n\nAudio: metal ringing, crust cracking, kitchen hum, no dialogue.",
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "把切披萨拍成剑戟动作番：单张角色表驱动 17 秒日漫厨房短片",
+   "title_zh": "把切披萨拍成剑戟动作番：单张角色表驱动 17 秒日漫厨房短片",
+   "title_en": "2D Anime Pizza-Slicing Action Shot Like a Sword Fight (17s R2V)",
+   "original_url": "https://x.com/kumo0x/status/2137304894394773937",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/kumo0x-773937.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/kumo0x-773937.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/kumo0x-773937.webp",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "e11237688b",
+   "added_at": "2026-12-28",
+   "keys": [
+    "t:9c8a56fb6bbb7c65",
+    "x:2137335230692544924"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "45 秒荒漠履带母车垂直弹射隐身战机：影院级重低音点火实测",
+   "title_zh": "45 秒荒漠履带母车垂直弹射隐身战机：影院级重低音点火实测",
+   "title_en": "45s Desert Mobile Crawler Launching Vertical-Takeoff Stealth Fighter",
+   "original_url": "https://x.com/old_pgmrs_will/status/2137335230692544924",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/old_pgmrs_will-544924.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/old_pgmrs_will-544924.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/old_pgmrs_will-544924.webp",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "efa2bee10c",
+   "added_at": "2026-12-28",
+   "keys": [
+    "t:45a44187e8fc65b3",
+    "x:2137347833204469894"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "45 秒隐身战机低空穿峡谷破音障汇入三机晚霞编队",
+   "title_zh": "45 秒隐身战机低空穿峡谷破音障汇入三机晚霞编队",
+   "title_en": "45s Stealth Fighter Canyon Run & Three-Ship Sunset Cloud Formation",
+   "original_url": "https://x.com/old_pgmrs_will/status/2137347833204469894",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/old_pgmrs_will-469894.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/old_pgmrs_will-469894.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/old_pgmrs_will-469894.webp",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "fd3cf02772",
+   "added_at": "2026-12-28",
+   "keys": [
+    "fp:781b63556e667f2a",
+    "t:0100ca2f2a5750ce",
+    "x:2136122522491814223"
+   ],
+   "mode": "full",
+   "prompt": "VOICE & DELIVERY\n\nGenerate a soft, sleepy, late-night voice with light vocal fry, a lazy smile in the tone and a slow conversational rhythm. Sound like someone lying in bed talking to a friend on FaceTime at 1am.\n\nSPEECH REALISM\n\nUse uneven pacing, small laughs mid-sentence, trailing endings, connected speech and relaxed vowel stretching. Drop the volume on private words and lift it on the punchline.\n\nEMOTION\n\nWarm, playful and slightly embarrassed, like she's confessing something she probably shouldn't say out loud. Never sound like a narrator, announcer or AI assistant.\n\nAUDIO\n\nClose-mic phone recording, quiet bedroom ambience, soft breaths between lines, no background music, no studio polish.",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@kumo0x",
+    "url": "https://x.com/kumo0x"
+   },
+   "title": "深夜困倦嗓音演绎",
+   "title_zh": "深夜困倦嗓音演绎",
+   "title_en": "Sleepy late-night voice delivery",
+   "original_url": "https://x.com/kumo0x/status/2136122522491814223",
+   "video_url": null,
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2136122444551118848/img/OQhCj3pQp8v8Hj9k?format=webp&name=medium",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2136122444551118848/img/OQhCj3pQp8v8Hj9k?format=webp&name=medium",
+   "category": "对话 / 音效",
    "also_in": []
   }
  ]
