@@ -1,8 +1,8 @@
 {
  "name": "awesome-muse-video-2-prompts",
  "model": "Meta Muse Video 2",
- "updated_at": "2026-12-28",
- "count": 1620,
+ "updated_at": "2026-12-29",
+ "count": 1652,
  "sources": [
   {
    "id": "beatapi",
@@ -70,7 +70,7 @@
  ],
  "source_counts": {
   "cheercheung": {
-   "full": 787,
+   "full": 806,
    "link-only": 0
   },
   "beatapi": {
@@ -86,7 +86,7 @@
    "link-only": 0
   },
   "mofa": {
-   "full": 184,
+   "full": 197,
    "link-only": 0
   },
   "freebeatfit": {
@@ -35152,7 +35152,9 @@
    "keys": [
     "fp:a2be1b07d7eb5df3",
     "t:6cf7ddf539b2ab2f",
-    "x:2134042669425004865"
+    "t:f957c429abaf2ba9",
+    "x:2134042669425004865",
+    "x:2134214504166924667"
    ],
    "mode": "full",
    "prompt": "Vertical 9:16 handheld-style static smartphone video, 15 seconds, single continuous unbroken shot. The subject is the exact young woman shown in {image1}, strictly preserving her facial structure, eyes, nose, lips, skin tone, hair color, hairstyle, bangs, body proportions, and any defining features from {image1} across every frame with complete identity consistency.\n\nCAMERA & LIGHTING: Locked-off front-facing smartphone camera placed slightly below eye level, tilted subtly upward. Natural, authentic smartphone camera quality with soft diffused daylight coming from an off-camera window on the left side of the frame, creating gentle, flattering illumination across her face and shoulders and soft shadows on the right. Clean everyday mobile video texture, natural micro-grain, realistic skin texture, no cinematic color grading or artificial studio glow.\n\nCONTINUOUS MOTION & ACTION TIMELINE:\n\n- 0s to 1.5s: Opens in a chest close-up as she leans slightly forward toward the lens, head subtly tilted left, holding relaxed, direct eye contact with softly parted lips. She then smoothly straightens up and steps one pace back into a centered waist-up medium shot.\n\n- 1.5s to 2.5s: She stands squarely facing the camera at waist-up framing, arms relaxed at her sides, chin level, calm confident gaze locked on the lens.\n\n- 2.5s to 5.0s: She raises both hands symmetrically to her jawline, hooks her fingers gently under the sides of her hair to push it back behind her shoulders, then lifts both hands slightly to smooth the top and sides of her hair neatly down around her face before lowering both arms naturally back to her sides\n\n- 5.0s to 7.0s: She slowly leans and steps back toward the camera into a closer chest-up shot, gently tilting her head toward the right side of the frame while keeping soft, composed eye contact with the lens\n\n- 7.0s to 10.5s: She briefly lowers her eyelids as she lifts the hand on the right side of the frame up to the top of her head, slowly gliding her fingers back through the side of her hair while turning her face and gaze upward and off-camera to the upper left in a natural, candid pause. At 9 seconds she smoothly brings her eyes back down to lock onto the camera while her hand finishes brushing through her hair and lowers out of frame.\n\n- 10.5s to 12.5s: Remaining in a close chest-up framing, she makes a subtle natural shoulder sway and flashes a very faint, effortless closed-mouth smile, then straightens her head upright facing the camera directly\n\n- 12.5s to 14.0s: She holds steady, poised direct eye contact with the lens, lips slightly parted, showing subtle natural breathing and a relaxed blink\n\n- 14.0s to 15.0s: She gracefully raises her hand from the lower right of the frame and lightly rests the tip of her index finger against her lower lip, maintaining a cool, direct stare into the camera until the clip ends.\n\nPERFORMANCE & PHYSICS: Fluid, natural human micro-movements, realistic hair inertia and strand flow when touched, organic finger articulation, natural eye blinks, and subtle chest breathing. Generate the entire video with no audio. No dialogue, singing, lip-syncing\n\nAudio: subtle room tone,atmospheric reverb and light clothing movement",
@@ -35177,7 +35179,12 @@
    "ratio": null,
    "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134042669425004865-preview.webp",
    "category": "动作 / 武打",
-   "also_in": [],
+   "also_in": [
+    {
+     "source": "cheercheung",
+     "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json"
+    }
+   ],
    "title_i18n": {
     "en": "15-second fixed phone position single reference image R2V face lock and subtle gesture timeline (with original prompt)",
     "zh": "15 秒固定手机机位单参考图 R2V 锁脸与细微手势时间轴（含原文提示词）",
@@ -59640,6 +59647,7 @@
    "keys": [
     "fp:025106672b8508a8",
     "t:7a53ee9c137a62d0",
+    "t:b868d8272ec0c07d",
     "x:2134276278115262501"
    ],
    "mode": "full",
@@ -59665,7 +59673,12 @@
    "ratio": "9:16",
    "image": null,
    "category": "动作 / 武打",
-   "also_in": [],
+   "also_in": [
+    {
+     "source": "cheercheung",
+     "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json"
+    }
+   ],
    "title_i18n": {
     "en": "15s Vertical Street Fun Challenge Comedy Short Video",
     "zh": "15 秒竖屏街头趣味挑战搞笑短视频",
@@ -61229,6 +61242,7 @@
    "added_at": "2026-12-21",
    "keys": [
     "fp:635a10c53bdfe928",
+    "t:2a5c5f6fe6f23bc6",
     "t:b21d101259c58519",
     "x:2134275755572084770"
    ],
@@ -61255,7 +61269,12 @@
    "ratio": "16:9",
    "image": null,
    "category": "动作 / 武打",
-   "also_in": [],
+   "also_in": [
+    {
+     "source": "cheercheung",
+     "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json"
+    }
+   ],
    "title_i18n": {
     "en": "Single-Take Direct Output Street Quick Date Comedy Social Short 30s",
     "zh": "单次直出街头快速约会搞笑社交短片 30 秒",
@@ -64078,8 +64097,10 @@
    "id": "f1b830cdda",
    "added_at": "2026-12-21",
    "keys": [
+    "fp:4cde3fae4c6d9328",
     "fp:d0befc72f0797f95",
     "fp:feb618406b4dd80e",
+    "t:15d3ae7842d3a269",
     "t:6d4005b980f75a7e",
     "t:72bb62b3486aa48a",
     "x:2134472889332089044"
@@ -64109,6 +64130,10 @@
    "category": "动作 / 武打",
    "also_in": [
     {
+     "source": "cheercheung",
+     "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json"
+    },
+    {
      "source": "mofa",
      "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json"
     }
@@ -64128,6 +64153,8 @@
    "added_at": "2026-12-21",
    "keys": [
     "fp:a1eeb3c61d78d7ce",
+    "fp:fac089ea21d3924f",
+    "t:1e2c823bcf4561da",
     "t:e91959722676fce5",
     "x:2134502568089018453"
    ],
@@ -64154,7 +64181,12 @@
    "ratio": "16:9",
    "image": null,
    "category": "电影 / 剧情",
-   "also_in": [],
+   "also_in": [
+    {
+     "source": "cheercheung",
+     "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json"
+    }
+   ],
    "title_i18n": {
     "en": "30s direct character output without glitches + natural Chinese accent dialogue test",
     "zh": "30 秒直出角色不崩 + 自然中文口音对白实测",
@@ -64713,6 +64745,7 @@
    "added_at": "2026-12-22",
    "keys": [
     "t:1a1d6abaedf8c78e",
+    "t:2d4698cf9cbc073c",
     "x:2135100712799604822"
    ],
    "mode": "full",
@@ -64738,7 +64771,12 @@
    "ratio": null,
    "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135100712799604822-preview.webp",
    "category": "电影 / 剧情",
-   "also_in": [],
+   "also_in": [
+    {
+     "source": "cheercheung",
+     "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json"
+    }
+   ],
    "title_i18n": {
     "en": "15s tennis court original animation with native Russian dialogue and lip-sync test",
     "zh": "15 秒网球场原创动画原生俄语对白与口型同步实测",
@@ -68561,6 +68599,1035 @@
    "ratio": null,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2136122444551118848/img/OQhCj3pQp8v8Hj9k?format=webp&name=medium",
    "category": "对话 / 音效",
+   "also_in": []
+  },
+  {
+   "id": "0dffb7f1e4",
+   "added_at": "2026-12-29",
+   "keys": [
+    "t:8763236d299746af",
+    "x:2135155097755631843"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/ccb117117"
+   },
+   "title": "Dialogue, a backflip and a wardrobe change",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/ccb117117/status/2135155097755631843",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "对话 / 音效",
+   "also_in": []
+  },
+  {
+   "id": "0e3585fa30",
+   "added_at": "2026-12-29",
+   "keys": [
+    "t:c988f18bd5e784a6",
+    "x:2137705170561904849"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "Muse Video 2 原片 vs 虚幻引擎 MetaHuman 表情重演横向对比（10 秒）",
+   "title_zh": "Muse Video 2 原片 vs 虚幻引擎 MetaHuman 表情重演横向对比（10 秒）",
+   "title_en": "Muse Video 2 Reference vs Unreal MetaHuman Facial Recreation (10s)",
+   "original_url": "https://x.com/grankovsky/status/2137705170561904849",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/grankovsky-904849.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/grankovsky-904849.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/grankovsky-904849.webp",
+   "category": "提示词工程",
+   "also_in": []
+  },
+  {
+   "id": "0e43101a6d",
+   "added_at": "2026-12-29",
+   "keys": [
+    "t:b7250b4060d22ba9",
+    "x:2137724664097239078"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "给毛绒小团子发零花钱独自去蛋糕店买草莓蛋糕 15 秒微故事",
+   "title_zh": "给毛绒小团子发零花钱独自去蛋糕店买草莓蛋糕 15 秒微故事",
+   "title_en": "15s Plush Mascot Cake-Shop Errand Short",
+   "original_url": "https://x.com/394u/status/2137724664097239078",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/394u-239078.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/394u-239078.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/394u-239078.webp",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "17d34caa61",
+   "added_at": "2026-12-29",
+   "keys": [
+    "t:0888b9e3117ef48b",
+    "x:2134897477522522499"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/Jimmy_kkj"
+   },
+   "title": "A kitchen song with a cup of tea",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/Jimmy_kkj/status/2134897477522522499",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "音乐 / MV",
+   "also_in": []
+  },
+  {
+   "id": "1aff75c39c",
+   "added_at": "2026-12-29",
+   "keys": [
+    "fp:1e2cb475fd645f60",
+    "t:17551e26425125b8",
+    "x:2137704371106599318"
+   ],
+   "mode": "full",
+   "prompt": "请使用 Muse Video 2 制作一部21秒的真人写实短片。\n\n主题：「亡妻回忆录 · 海风来过」\n\n画面比例：16:9横屏\n视频时长：21秒\n帧率：24fps\n风格：日系青春电影、私人旅行录像、白月光回忆、旧数码相机质感。\n\n【参考素材】\n\n@Video1 作为全片的动作、机位、拍摄距离、剪辑节奏、\n环境声音以及音乐时间轴参考。\n\n@Image1 作为全片唯一的女主角参考。\n严格保持她的五官、脸型、轻薄刘海、黑色长发、\n白色细肩带棉裙以及笑起来时的神态一致。\n\n重新生成具有真实生命感的动态画面。\n参考图片仅用于确定人物外观和气质。\n\n【核心情绪】\n\n这是一段多年以后，从旧相机里重新翻出来的夏日录像。\n\n拍摄者是女生深爱的男朋友。\n整个视频采用男朋友第一人称视角。\n\n那一天，他们只是像往常一样去海边旅行。\n她不知道这些平凡的瞬间，\n会成为一个人余生最珍贵的回忆。\n\n女生是幸福的、鲜活的、自然的，\n偶尔调皮，偶尔害羞，笑起来眼睛弯弯的。\n\n她不知道这是一次告别。\n\n不要让她表现悲伤，不要哭泣，不要刻意煽情。\n所有的遗憾都来自观看这段录像的人。\n\n【画面色彩与摄影质感】\n\n2010年代小型数码相机拍摄的私人录像。\n\n日系清透的夏日空气感。\n低饱和度，冷灰蓝色的海面，\n浅杏色的天空，柔和的白色高光，\n自然微粉的肤色，深色的黑发。\n\n傍晚逆光，阳光穿过发丝，\n发梢形成淡淡的金色轮廓光。\n\n人物面部允许轻微欠曝，\n天空允许局部过曝。\n\n保留细微的数码颗粒、暗部噪点、\n轻微的运动模糊、自然的曝光变化，\n以及偶尔出现的自动对焦迟疑。\n\n画面有一种记忆经过时间冲刷后的朦胧感。\n\n避免过度磨皮、商业广告布光、\n过度锐化、浓重橙色滤镜和塑料皮肤。\n\n【摄影机运动】\n\n全程以恋人的第一人称视角拍摄。\n\n手持摄影，平视机位，\n摄影机距离女生约0.5米至3米。\n\n保留真实的呼吸感、步行晃动，\n摄影机偶尔跟不上女生的动作。\n\n女生突然靠近时允许脸部短暂出框。\n她转身时允许头发扫过镜头。\n摄影机偶尔对焦到远处的车灯，\n随后重新对焦到她的眼睛。\n\n摄影者始终在镜头后面，不出镜。\n\n避免机械式运镜、无人机视角、\n稳定器滑行和刻意设计的环绕镜头。\n\n【精确分镜时间轴】\n\n00.00–00.17秒\n\n用四帧闪过女生在海边回眸的明亮画面。\n海风吹动她的长发，笑容刚刚出现。\n\n随即硬切。\n\n00.17–07.92秒\n\n傍晚的海边铁路道口。\n\n整个段落采用一个连续的手持镜头。\n\n女生穿着白色吊带连衣裙，\n站在男朋友面前迎着海风清唱。\n\n她一边唱歌一边向镜头靠近，\n脸上带着自然的笑意。\n\n强烈的海风把头发吹到她的眼睛和嘴角，\n她忍不住笑了一下，抬手按住头发。\n\n她突然转身，\n长发短暂遮住整个镜头，\n拍摄者慢半拍才重新跟上她。\n\n她回过身来，侧着脸，\n双手拢在嘴边，迎着风唱完最后的拖音。\n\n这一段画面偏暗，蓝灰色暮光，\n背景有真实的行人、斑马线、汽车和远处车灯。\n\n嘴型、呼吸和演唱动作严格跟随参考视频的现场女声。\n\n07.92秒——全片最重要的情绪转折\n\n在原声从现场清唱切入正式伴奏的同一瞬间，\n画面突然硬切到更加明亮的海边。\n\n不要使用白闪、黑场或者渐变转场。\n\n让光线、颜色、声音空间同时发生变化。\n\n07.92–09.04秒\n\n女生站在明亮的海边道口，\n安静地看着镜头后面的恋人。\n\n海风从侧面吹过，\n几缕头发掠过她的脸颊。\n\n09.04–09.96秒\n\n她微微歪头，迎着风露出浅浅的笑容。\n\n一辆白色汽车从她身后经过，\n远处是海面和天空。\n\n09.96–11.67秒\n\n这是全片最重要的回眸镜头。\n\n拍摄者跟在她身后一步。\n\n她继续向前走，\n肩膀先转过来，\n然后眼睛寻找镜头后面的恋人。\n\n发现对方正在偷拍自己，\n她停顿半拍，忍不住开心地笑了起来。\n\n长发随着转身和海风自然扬起，\n阳光从发丝之间穿过。\n\n这一瞬间的眼神、笑容和回头角度\n高度接近 @Image1。\n\n在她笑得最灿烂的一瞬间切走。\n\n11.67–12.96秒\n\n女生独自站在海边栏杆前，\n背对镜头望着远处的大海。\n\n白裙轻轻摆动，长发随风飘扬，\n天空泛着很淡的粉色。\n\n12.96–14.25秒\n\n从行驶中的电车车窗向外拍摄。\n\n铁轨、沿海公路、远处的大海，\n近处物体快速掠过，海面缓慢移动。\n\n14.25–14.83秒\n\n极短的女生侧脸特写。\n\n风吹起发丝，她轻轻眯起眼睛。\n动作还没有结束就切走。\n\n14.83–15.75秒\n\n绿色与奶白色相间的复古电车\n从女生身后的铁路横向经过。\n\n女生站在安全的人行区域，\n背景电车带有真实的运动模糊。\n\n15.75–17.17秒\n\n镜头追随电车车尾，\n随着电车离开，重新露出明亮的大海。\n\n17.17–17.92秒\n\n女生抬起双手整理被风吹乱的头发，\n低头笑了一下。\n\n17.92–19.46秒\n\n她主动向镜头靠近，\n稍微歪着头，温柔地看着拍摄者。\n\n她的眼神里有熟悉、信任和爱意。\n摄影机因为她突然靠近而轻微晃动。\n\n19.46–21.00秒\n\n重新回到摄影者跟在女生身后的视角。\n\n夕阳、海风、白裙、经过的行人。\n\n女生似乎察觉到了身后的镜头，\n再次准备回头。\n\n这一次，她只转过来一半。\n\n在观众期待她再次露出笑容的时候，\n视频突然结束。\n\n【声音设计】\n\n严格使用 @Video1 中已经提供的完整原始音轨。\n\n前7.92秒保留真实的现场清唱、\n海风扑打麦克风的低频噪声、\n远处的汽车喇叭、车流和自然环境声。\n\n女生的口型、呼吸、表情变化与声音同步。\n\n第7.92秒，保留现场清唱切换到\n正式音乐伴奏的原始时间点。\n\n从这一刻开始，歌曲作为画外背景音乐，\n女生恢复自然的表情和动作，不再对口型。\n\n不要重新演唱歌曲。\n不要改变音乐旋律、音色、速度和节奏。\n不要增加旁白、对白、额外配乐和转场音效。\n\n【最终约束】\n\n保持同一位女主角、同一套服装、同一天的旅行。\n\n正常速度播放。\n真实物理运动，真实头发动态。\n自然的人体动作和面部微表情。\n\n禁止AI换脸感、人物五官漂移、\n僵硬笑容、夸张表演、过度慢动作、\nMV式摆拍、文字、字幕和装饰性特效。\n\n整部视频应该让人感觉，\n拍摄者曾经拥有过一个无比幸福的夏天。\n\nKeep @Video1's original audio unchanged.",
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "21 秒日系海滨电车平交道夏日回忆短片（保留原声写实脚本）",
+   "title_zh": "21 秒日系海滨电车平交道夏日回忆短片（保留原声写实脚本）",
+   "title_en": "21s Japanese Seaside Railway Crossing Summer Memory Short",
+   "original_url": "https://x.com/morningfznl1/status/2137704371106599318",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/morningfznl1-599318.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/morningfznl1-599318.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/morningfznl1-599318.webp",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "295775d31f",
+   "added_at": "2026-12-29",
+   "keys": [
+    "t:d9fa67c83e3f321b",
+    "x:2137488670584373290"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "10 秒白衣修士踏雪步向炽焰天门：Muse 生图+生视频直出仙侠空镜",
+   "title_zh": "10 秒白衣修士踏雪步向炽焰天门：Muse 生图+生视频直出仙侠空镜",
+   "title_en": "10s White-Robed Cultivator Approaching a Blazing Celestial Gate",
+   "original_url": "https://x.com/0xHeishu/status/2137488670584373290",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/0xheishu-373290.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/0xheishu-373290.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/0xheishu-373290.webp",
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "2b1b88ab53",
+   "added_at": "2026-12-29",
+   "keys": [
+    "t:fecbf741ebe97d2e",
+    "x:2137682641155752022"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "10 秒毛茸茸小白团子清晨公园做广播体操治愈动画",
+   "title_zh": "10 秒毛茸茸小白团子清晨公园做广播体操治愈动画",
+   "title_en": "10s Fluffy Puffball Mascot Doing Morning Park Radio Calisthenics",
+   "original_url": "https://x.com/allforbigfire/status/2137682641155752022",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/allforbigfire-752022.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/allforbigfire-752022.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/allforbigfire-752022.webp",
+   "category": "动漫 / 风格化",
+   "also_in": []
+  },
+  {
+   "id": "2c21c03e8b",
+   "added_at": "2026-12-29",
+   "keys": [
+    "t:2f074cb2bae4df6f",
+    "x:2137609785369411743"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "大炮敲钟叫不醒公主一包薯片却行：Kling 4.5 vs Muse Video 2",
+   "title_zh": "大炮敲钟叫不醒公主一包薯片却行：Kling 4.5 vs Muse Video 2",
+   "title_en": "Bells vs Bag of Chips to Wake a Princess — Kling 4.5 vs Muse Video 2",
+   "original_url": "https://x.com/ItsAIAndy/status/2137609785369411743",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/itsaiandy-411743.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/itsaiandy-411743.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/itsaiandy-411743.webp",
+   "category": "动漫 / 风格化",
+   "also_in": []
+  },
+  {
+   "id": "309fab95bf",
+   "added_at": "2026-12-29",
+   "keys": [
+    "fp:87747287e1707e87",
+    "t:f4557a38afe698e8",
+    "x:2137658865772892421"
+   ],
+   "mode": "full",
+   "prompt": "@Image1 shows who she is and the exact place. The first frame of the video looks almost exactly like it.\n\n@Image2 is a pose map: twenty simple line drawings in reading order, numbered 1 to 20, one for every half second of the video. They show her eyes, how open her mouth is, which way her head is turned and where her free hand is. Follow every one, in order, at its time. Never show the drawings, lines, numbers or white paper in the video.\n\nOne single unbroken shot. The phone never moves. Ordinary iPhone front camera video: soft daylight, slightly soft and compressed. Never crisp, glossy, slow, posed or cinematic.",
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "20 格编号简笔画动作图精准执导真人感自拍表演：10 秒一镜实测",
+   "title_zh": "20 格编号简笔画动作图精准执导真人感自拍表演：10 秒一镜实测",
+   "title_en": "20-Panel Numbered Stick-Figure Pose Map Directing Realistic Acting",
+   "original_url": "https://x.com/michaelaubry/status/2137658865772892421",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/michaelaubry-892421.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/michaelaubry-892421.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/michaelaubry-892421.webp",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "39da9b366a",
+   "added_at": "2026-12-29",
+   "keys": [
+    "t:81ddcfebd43ef7f9",
+    "x:2134868578281357492"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/erena0220"
+   },
+   "title": "A mascot walks into a title card",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/erena0220/status/2134868578281357492",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "广告 / 商业",
+   "also_in": []
+  },
+  {
+   "id": "4056960bc3",
+   "added_at": "2026-12-29",
+   "keys": [
+    "t:e79fc70c18e5913e",
+    "x:2134687928576270430"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/JooVoice"
+   },
+   "title": "A phone call across a desert language barrier",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/JooVoice/status/2134687928576270430",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "广告 / 商业",
+   "also_in": []
+  },
+  {
+   "id": "52b10bda05",
+   "added_at": "2026-12-29",
+   "keys": [
+    "t:48d30ad15cc57db8",
+    "x:2135103021529088376"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/ikiware13"
+   },
+   "title": "Jolly and an onion at the kitchen table",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/ikiware13/status/2135103021529088376",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "58a7b43ef1",
+   "added_at": "2026-12-29",
+   "keys": [
+    "t:bfb196bcebea5596",
+    "x:2137669984344064449"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "夜市大排档猫咪厨师把甜甜圈下炒锅：Kling 4.5 vs Muse Video 2",
+   "title_zh": "夜市大排档猫咪厨师把甜甜圈下炒锅：Kling 4.5 vs Muse Video 2",
+   "title_en": "Night-Market Chef Cats Plating a Doughnut — Kling 4.5 vs Muse Video 2",
+   "original_url": "https://x.com/ItsAIAndy/status/2137669984344064449",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/itsaiandy-064449.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/itsaiandy-064449.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/itsaiandy-064449.webp",
+   "category": "角色 / 一致性",
+   "also_in": []
+  },
+  {
+   "id": "5a9dc2523e",
+   "added_at": "2026-12-29",
+   "keys": [
+    "t:4f25a47b7bddcbce",
+    "x:2135113502771777741"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/ogzkblyhn"
+   },
+   "title": "I Ain’t Down, a cinematic music video",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/ogzkblyhn/status/2135113502771777741",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "63a3be6386",
+   "added_at": "2026-12-29",
+   "keys": [
+    "t:432e24b8389ff773",
+    "x:2137704820723318963"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "尾帧接续链式生成 20 秒 3D 铁匠铺动画：跨段人物零脸崩实测",
+   "title_zh": "尾帧接续链式生成 20 秒 3D 铁匠铺动画：跨段人物零脸崩实测",
+   "title_en": "20s Chained Last-Frame Blacksmith Forge Animation (Zero Face Drift)",
+   "original_url": "https://x.com/SSGREAPER_/status/2137704820723318963",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/ssgreaper-318963.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/ssgreaper-318963.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/ssgreaper-318963.webp",
+   "category": "动漫 / 风格化",
+   "also_in": []
+  },
+  {
+   "id": "662003270e",
+   "added_at": "2026-12-29",
+   "keys": [
+    "t:403a42f9f1a5d1c5",
+    "x:2135159405109027046"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/wagachanmini"
+   },
+   "title": "A morning wave with Jolly",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/wagachanmini/status/2135159405109027046",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "7847da7896",
+   "added_at": "2026-12-29",
+   "keys": [
+    "fp:68bafa6369dbd6f8",
+    "t:54392cea9d6f5688",
+    "x:2137658054800023860"
+   ],
+   "mode": "full",
+   "prompt": "Replace only the girl's identity in {video1} with the girl from {image1}. Keep the original framing, camera angle, pose, expressions, clothing, blanket, background, lighting, audio and timing exactly the same. Use {image1} only as the identity reference. No zooming out, reframing, extra movements or other changes.",
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "9 秒单句提示词视频角色替换：精准锁住原微表情与光影机位",
+   "title_zh": "9 秒单句提示词视频角色替换：精准锁住原微表情与光影机位",
+   "title_en": "9s Single-Prompt Video Identity Swap Keeping Exact Expressions",
+   "original_url": "https://x.com/MdHamid_10/status/2137658054800023860",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/mdhamid_10-023860.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/mdhamid_10-023860.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/mdhamid_10-023860.webp",
+   "category": "角色 / 一致性",
+   "also_in": []
+  },
+  {
+   "id": "87717ab84a",
+   "added_at": "2026-12-29",
+   "keys": [
+    "t:65f361a1ed5cc0c7",
+    "x:2135152109733708033"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/gogokazu"
+   },
+   "title": "A giant dog takes over the set",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/gogokazu/status/2135152109733708033",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "8dd6dba5e8",
+   "added_at": "2026-12-29",
+   "keys": [
+    "t:363c57e7b257c0c0",
+    "x:2134499235877793929"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/OriSilver"
+   },
+   "title": "A skincare routine at arm’s length",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/OriSilver/status/2134499235877793929",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "UGC / 生活",
+   "also_in": []
+  },
+  {
+   "id": "96d27632f6",
+   "added_at": "2026-12-29",
+   "keys": [
+    "t:e06feb0ce7d0f7dd",
+    "x:2135141397603000467"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/Distribea"
+   },
+   "title": "The wrong taxi on a rainy night",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/Distribea/status/2135141397603000467",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "9e22a341d1",
+   "added_at": "2026-12-29",
+   "keys": [
+    "t:8d8f19cfda717466",
+    "x:2134859913293975775"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/yunojuno6"
+   },
+   "title": "A plush editor gets another revision",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/yunojuno6/status/2134859913293975775",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "视频编辑 / 续写",
+   "also_in": []
+  },
+  {
+   "id": "a77b5b4b89",
+   "added_at": "2026-12-29",
+   "keys": [
+    "t:867d3863c54d1495",
+    "x:2134429593792627180"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/JSFILMZ0412"
+   },
+   "title": "Four models take the fight and elevator tests",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/JSFILMZ0412/status/2134429593792627180",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "ad83d89a30",
+   "added_at": "2026-12-29",
+   "keys": [
+    "t:aaf55d1a0fcf1907",
+    "x:2134883413811413446"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/EWoodswe75802"
+   },
+   "title": "Two holiday gifts, one in each hand",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/EWoodswe75802/status/2134883413811413446",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "b0b01dcb67",
+   "added_at": "2026-12-29",
+   "keys": [
+    "t:f63bfdd9bd4148dd",
+    "x:2134638981296111741"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/aziz4ai"
+   },
+   "title": "A phone call from the driver’s seat",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/aziz4ai/status/2134638981296111741",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "b23e624898",
+   "added_at": "2026-12-29",
+   "keys": [
+    "t:28fd3110ddd990f2",
+    "x:2137376129338229124"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "客厅监控拍到圆滚滚白色小羊玩偶钻进日式暖桌 10 秒实测",
+   "title_zh": "客厅监控拍到圆滚滚白色小羊玩偶钻进日式暖桌 10 秒实测",
+   "title_en": "Security-Cam Plush Sheep Crawling Under a Japanese Kotatsu",
+   "original_url": "https://x.com/count3to1interr/status/2137376129338229124",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/count3to1interr-229124.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/count3to1interr-229124.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/count3to1interr-229124.webp",
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "b605245b6b",
+   "added_at": "2026-12-29",
+   "keys": [
+    "t:a37b331e0ce56ab1",
+    "x:2135122752843772154"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/miho_07"
+   },
+   "title": "Outtakes from a tiny adventurer’s film",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/miho_07/status/2135122752843772154",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "dbb1bf8f55",
+   "added_at": "2026-12-29",
+   "keys": [
+    "t:8f4dde70fcf890a0",
+    "x:2134868765259235717"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/AIillust_studio"
+   },
+   "title": "A sunglasses reveal in a clothing store",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/AIillust_studio/status/2134868765259235717",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "e8fd71adc2",
+   "added_at": "2026-12-29",
+   "keys": [
+    "t:f6c18afc76e4d541",
+    "x:2134881636701581699"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/WonderCreators"
+   },
+   "title": "A building sign spells out Muse",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/WonderCreators/status/2134881636701581699",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "ee0e8e9a69",
+   "added_at": "2026-12-29",
+   "keys": [
+    "t:f3655fa0823ce21d",
+    "x:2134899497377616073"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/ikiware13"
+   },
+   "title": "A toy workshop takes flight",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/ikiware13/status/2134899497377616073",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "ee6afef6b5",
+   "added_at": "2026-12-29",
+   "keys": [
+    "fp:68b8eb0acc77803c",
+    "t:eacf380b4feec3fc",
+    "x:2137609273429651741"
+   ],
+   "mode": "full",
+   "prompt": "A single 13-second vertical front camera phone recording. Image 1 establishes the adult woman, her natural dark brown hair, washed black crewneck T-shirt, cushion and uneven evening light for every frame. She lies on her back holding her phone over her face. Small wrist drift, exposure settling at close range, faint low-light noise. Skin retains pores, freckles and slight redness. No digital zoom, cuts, beauty filter, lettering or music.\n\nGenerate native synchronized English speech. One close, clear, conversational American female voice with a lightly teasing, matter-of-fact delivery, like a private voice note. Natural pace, tiny breaths, quiet bedroom tone. Pronounce AI and UGC letter by letter, Muse as mews and 2 as two. Speak only these lines verbatim, once, uncensored:\nStill think AI influencers look fake?\nCome closer.\nI look so fucking real… but I don’t exist.\nKevin made me with Muse Video 2.\nWanna make UGC like this?\nCheck his profile.\n\n0–2s: Speak immediately at arm's length. Raise one eyebrow on fake.\n2–3s: On Come closer, move the phone toward one cheek.\n3–5.1s: One eye, cheek and edge of mouth fill the frame. Press a fingertip softly into the cheek and release on real. Pause a beat.\n5.1–6.8s: Pull back with natural wrist blur on but I don’t exist.\n6.8–9.4s: Look into the lens with a knowing smile while clearly crediting Kevin and Muse Video Two.\n9.4–11.8s: Ask Wanna make UGC like this? with a slight eyebrow lift. Give each letter of U G C its own sound.\n11.8–13s: Finish Check his profile clearly by 12.9s. Hold eye contact. No extra speech.",
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "13 秒弱光卧室前置自拍口播 UGC（近景按压脸颊微距写实脚本）",
+   "title_zh": "13 秒弱光卧室前置自拍口播 UGC（近景按压脸颊微距写实脚本）",
+   "title_en": "13s Low-Light Bedroom Front-Camera UGC with Cheek-Press Close-Up",
+   "original_url": "https://x.com/heyitskevinai/status/2137609273429651741",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/heyitskevinai-651741.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/heyitskevinai-651741.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/heyitskevinai-651741.webp",
+   "category": "UGC / 生活",
+   "also_in": []
+  },
+  {
+   "id": "fb2383cfd4",
+   "added_at": "2026-12-29",
+   "keys": [
+    "t:f4892681d2122598",
+    "x:2134334868129517668"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/gianlucasrgnt"
+   },
+   "title": "Two models follow the same evening run",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/gianlucasrgnt/status/2134334868129517668",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "fc38b364fa",
+   "added_at": "2026-12-29",
+   "keys": [
+    "fp:9e5fe519e97adace",
+    "t:6ce69db097c6db43",
+    "x:2137670308345610262"
+   ],
+   "mode": "full",
+   "prompt": "=== VIDEO & REFERENCE CONSISTENCY ===\n\nVertical 9:16 ultra-realistic iPhone front-camera video, exactly 11 seconds, 30 FPS. Authentic TikTok-style before-and-after outfit transformation recorded at home using a stationary smartphone.\n\nUse the attached image as the exact starting frame and visual reference. Preserve the woman's facial identity, facial proportions, skin tone, natural skin texture and body shape throughout both sequences.\n\nInitially, she wears a loose lavender bathrobe tied around her waist, with her dark brown hair casually tied back. After the transformation, she wears a fitted black short-sleeved V-neck button-front top, low-rise blue jeans and subtle accessories. Her long, naturally wavy dark brown hair is now loose, with small light-colored hair clips on one side.\n\nDo not modify her facial identity or physical proportions during the transformation.\n\n=== ACTION & NATURAL MOVEMENT ===\n\n0–2s: She stands facing the stationary camera, wearing the lavender bathrobe. One arm is folded horizontally across her waist while the opposite elbow rests against it. Her raised hand gently touches her chin and lower cheek, with the oversized sleeve partially covering her fingers. She maintains direct eye contact with a relaxed, slightly serious expression, making subtle head adjustments and natural blinks.\n\n2–3.5s: Keeping one arm folded across her torso, she extends her other hand toward the camera. Her fingers naturally spread apart before loosely curling inward. She takes a small step forward, bringing her hand progressively closer to the lens while maintaining a composed facial expression.\n\n3.5–4.5s: She performs a playful finger gesture directly in front of the camera, briefly extending her index finger sideways while bending the remaining fingers. Her hand rotates naturally at the wrist, creating realistic perspective distortion and foreground motion blur. She then pulls her hand slightly backward and begins raising the same arm above her head.\n\n4.5–5s: She raises one arm above her head while sweeping the opposite arm diagonally across her torso. The loose lavender sleeves follow the movement with natural fabric inertia. She immediately brings her raised hand downward toward the camera, creating a brief foreground obstruction and natural motion blur.\n\nHARD CUT — OUTFIT TRANSFORMATION AT APPROXIMATELY 5s.\n\n5–6s: Reveal the exact same woman wearing the fitted black V-neck top and low-rise blue jeans, with her long wavy hair now loose. Her hand continues the downward movement from the previous shot, passing close to the lens before naturally lowering beside her body. She slightly raises her chin and maintains a confident, relaxed expression.\n\n6–7s: She takes small steps backward, revealing more of her new outfit. She places both hands on her hips, with her fingers resting naturally along the waistband of her jeans and her elbows pointing outward.\n\n7–9s: She holds a casual frontal outfit-check pose, subtly transferring her weight between her legs. She briefly looks downward, closes her eyes naturally, slightly tilts her head and returns her gaze toward the camera. Her lips remain relaxed or gently pursed.\n\n9–10s: She smoothly rotates her body into a three-quarter rear pose, turning her torso toward the right side of the frame while looking back at the camera over her shoulder. Her hands move naturally from her hips toward the sides of her jeans.\n\n10–11s: She maintains the three-quarter rear pose, briefly purses her lips and then transitions into a subtle, confident smile. Her long hair settles naturally along her back. The recording ends abruptly while she is still posing.\n\n=== OUTFIT TRANSFORMATION & HAND MOVEMENT ===\n\nThe transformation must occur through a single hard cut at approximately 5 seconds, synchronized precisely with the downward hand movement in front of the camera.\n\nBefore the cut, she wears the lavender bathrobe with her hair tied back. After the cut, she wears the black fitted top and blue jeans with her hair loose.\n\nThe hand movement must continue naturally across the cut, maintaining consistent direction, speed, wrist orientation and anatomical proportions.\n\nThe hand briefly passes close to the lens but does not need to completely cover the entire frame. Use natural foreground motion blur to visually connect the two sequences.\n\nPay particular attention to finger articulation, realistic knuckle movement, natural finger spacing and believable wrist rotation. The oversized bathrobe sleeve partially conceals her hand during the first sequence.\n\nNo visible clothing morphing, magical transformations, dissolving fabric, artificial flashes or digital transition effects.\n\n=== CAMERA REALISM ===\n\nAuthentic stationary iPhone front-camera recording, positioned on a stable surface at approximately waist-to-chest height, with a slightly upward-facing perspective.\n\nMaintain identical camera position, focal length, viewing angle and background composition throughout both sequences.\n\nThe subject changes size within the frame exclusively by physically approaching or stepping away from the camera.\n\nWhen her hand approaches the lens, it becomes naturally larger and slightly out of focus due to its proximity. Include realistic smartphone autofocus behavior, subtle exposure adjustments and natural motion blur during fast hand movements.\n\nNo artificial zoom, camera tracking, cinematic movements, exaggerated shaking or professional stabilization.\n\n=== HUMAN REALISM & PHYSICS ===\n\nNatural irregular blinking, subtle eye movements, realistic lip compression, tiny eyebrow adjustments and smooth, slightly asymmetrical facial expressions. Every gesture feels spontaneous, confident and unplanned.\n\nInclude realistic weight transfers between her legs, relaxed shoulders, subtle hip movements, natural breathing and small posture corrections.\n\nThe loose lavender bathrobe sleeves react naturally to gravity, wrist rotations and rapid arm movements. The fabric follows the motion with realistic weight and delayed secondary movement.\n\nAfter the transformation, her long wavy hair moves naturally with her footsteps, head tilts and body rotation. Individual strands move independently, maintaining realistic weight, texture and momentum.\n\nThe fitted black top maintains natural fabric tension, while the low-rise blue jeans develop subtle folds around her waist and hips as she changes posture.\n\nHer hands maintain believable physical contact with her waist and jeans. No stiff fingers, floating hands, unnatural joint movements or exaggerated posing.\n\n=== ENVIRONMENT, LIGHTING & IMAGE QUALITY ===\n\nPreserve the exact bright residential bedroom environment from the reference image, including off-white walls, high white ceiling, recessed ceiling lights, rectangular ventilation grille, open doorway on the right, white drawers, framed monochrome artwork, partially visible bed and everyday objects resting on the floor.\n\nMaintain identical background geometry, furniture placement, lighting direction and room proportions before and after the transformation.\n\nSoft natural daylight illuminates her face and body from the front, creating gentle shadows and realistic highlights across her skin and hair.\n\nAuthentic iPhone front-camera image quality with mild digital compression, realistic smartphone sharpening, subtle noise, natural color rendering and occasional motion softness.\n\nPreserve visible skin pores, natural imperfections and realistic hair texture. No beauty filters, skin smoothing, artificial background blur, cinematic color grading or professional studio lighting.\n\n=== AUDIO LAYER (COMPLETELY SILENT) ===\n\nGenerate the entire video with no audio. No dialogue, singing, intentional lip-syncing, finger-snapping sounds, footsteps, breathing, clothing rustle, environmental sounds or background music.\n\nHer occasional lip pursing, subtle mouth movements and spontaneous smiles remain completely silent and naturally connected to her facial expressions.\n\nMusic will be added separately in post-production.\n\n=== STRICT CONSISTENCY & NEGATIVE CONSTRAINTS ===\n\nNo facial identity drift, face morphing, body deformation, changing body proportions, unnatural fingers, extra fingers, fused fingers, distorted hands, duplicated limbs, broken wrists, floating fabric, robotic expressions, background warping or flickering textures.\n\nOnly one hard cut during the hand movement at approximately 5 seconds. The outfit and hairstyle change exclusively during this cut.\n\nThe camera must remain completely stationary throughout the recording. No additional cuts, artificial transitions, slow motion, speed ramps, captions, text, watermarks or overlays.\n\nThe final result must look indistinguishable from an authentic 11-second iPhone TikTok outfit transformation video of the exact woman in the attached reference image, transitioning from a casual lavender bathrobe to a styled black top and low-rise jeans through a playful hand gesture, followed by confident and natural outfit-check poses.",
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "11 秒前置手机卧室换装对比 UGC（完整逐秒动作与镜头脚本）",
+   "title_zh": "11 秒前置手机卧室换装对比 UGC（完整逐秒动作与镜头脚本）",
+   "title_en": "11s iPhone Before-and-After Outfit Transformation UGC (Full Script)",
+   "original_url": "https://x.com/chrisonss/status/2137670308345610262",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/chrisonss-610262.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/chrisonss-610262.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/chrisonss-610262.webp",
+   "category": "动作 / 武打",
    "also_in": []
   }
  ]
