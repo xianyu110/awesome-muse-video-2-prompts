@@ -1,6 +1,6 @@
 {
- "added": 32,
- "total": 1652,
+ "added": 16,
+ "total": 1668,
  "sources": {
   "beatapi": {
    "status": "ok",
@@ -24,7 +24,7 @@
   },
   "mofa": {
    "status": "ok",
-   "parsed": 225,
+   "parsed": 240,
    "mode": "full"
   },
   "joguray": {
@@ -34,7 +34,7 @@
   },
   "cheercheung": {
    "status": "ok",
-   "parsed": 874,
+   "parsed": 875,
    "mode": "full"
   }
  }

@@ -1,8 +1,8 @@
 {
  "name": "awesome-muse-video-2-prompts",
  "model": "Meta Muse Video 2",
- "updated_at": "2026-12-29",
- "count": 1652,
+ "updated_at": "2026-12-30",
+ "count": 1668,
  "sources": [
   {
    "id": "beatapi",
@@ -70,7 +70,7 @@
  ],
  "source_counts": {
   "cheercheung": {
-   "full": 806,
+   "full": 807,
    "link-only": 0
   },
   "beatapi": {
@@ -86,7 +86,7 @@
    "link-only": 0
   },
   "mofa": {
-   "full": 197,
+   "full": 212,
    "link-only": 0
   },
   "freebeatfit": {
@@ -69628,6 +69628,524 @@
    "ratio": null,
    "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/chrisonss-610262.webp",
    "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "000ea5a1a6",
+   "added_at": "2026-12-30",
+   "keys": [
+    "fp:5d24a28bd28f3ac6",
+    "t:6282fb5ca12a5125",
+    "x:2138066503752683675"
+   ],
+   "mode": "full",
+   "prompt": "FORMAT\n\nGenerate a new standalone 15-second 16:9 Muse Video 2 video with native sound. Use the attached photo only for adult Romy's identity, hair and red outfit.\n\nOriginal candid comedy: her squeaky sneakers become her accidental workout partner.\n\nCAMERA & LOOK\n\nBright gym studio, pale wooden floor, white trainers. A friend films from standing chest height on a slightly soft handheld DV camcorder. Two imperfect reframes, mild highlight bloom. Stay upright throughout. No selfies, mat or floor exercises.\n\nAUDIO\n\nOne natural American female voice. Romy visibly speaks each line once, lip synced. Rubber shoe squeaks match foot contact, room echo, real breathing. No voiceover or music.\n\nSTORYBOARD\n\n0–3s — Wide shot\n\nRomy does two jumping jacks. One surprisingly loud sneaker squeak on landing makes her freeze and look down.\n\n3–6s — Camera reaction\n\nPan up as she glances at her friend, mock serious:\n\nROMY: “That was the shoe.”\n\n6–10s — Wide shot\n\nShe does two lateral skater steps, each landing squeaks at a different pitch. She starts to grin.\n\n10–13s — Direct interaction\n\nFacing the lens she asks her sneakers:\n\nROMY: “You wanna count the reps?”\n\n13–15s — Comedic payoff\n\nShe taps one toe. A tiny answering squeak. She breaks into laughter and walks out of frame.\n\nCut mid-laugh. No text, captions, logos or outro.",
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/iamcodemagician"
+   },
+   "title": "A squeaky sneaker counts the reps",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/iamcodemagician/status/2138066503752683675",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "0cd94d7fe6",
+   "added_at": "2026-12-30",
+   "keys": [
+    "t:7af5ca2c3cac86bc",
+    "x:2137926656178507810"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "30 秒晨光日系社区面包房出炉热气与自然橱窗光影短片",
+   "title_zh": "30 秒晨光日系社区面包房出炉热气与自然橱窗光影短片",
+   "title_en": "30s Sunlit Japanese Neighborhood Bakery Morning Film",
+   "original_url": "https://x.com/Tsubuyakujiro/status/2137926656178507810",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/tsubuyakujiro-507810.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/tsubuyakujiro-507810.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/tsubuyakujiro-507810.webp",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "16f4c73830",
+   "added_at": "2026-12-30",
+   "keys": [
+    "t:2b1065da0fd6c713",
+    "x:2137999866605469763"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "60 秒治愈系动画《你与我的全部记忆》从黑白线框档案到瓶中微光",
+   "title_zh": "60 秒治愈系动画《你与我的全部记忆》从黑白线框档案到瓶中微光",
+   "title_en": "60s Animated Memory Archive Montage From Wireframe Logs to Bottled Light",
+   "original_url": "https://x.com/59Kja/status/2137999866605469763",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/59kja-469763.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/59kja-469763.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/59kja-469763.webp",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "1df531730d",
+   "added_at": "2026-12-30",
+   "keys": [
+    "fp:b287c369312d18c4",
+    "t:3c0a3f35ea681792",
+    "x:2137900157580820643"
+   ],
+   "mode": "full",
+   "prompt": "开场画面：北京，故宫太和殿屋顶一角，清晨正在下雪。长焦侧逆光，一只小小的黄琉璃脊兽在画面右三分之一处，迎着风雪。\n\n实景摄影质感的中国建筑纪录电影，横屏16:9，15秒，24fps。惟一地点是北京紫禁城，早晨空气清冽，温柔的冬日天光穿过雪云，自左后方勾出很薄的淡金轮廓。朱砂红、旧金黄、青绿彩画和银蓝雪影，暖色克制，白雪高光保有颗粒层次。细密真雪不停地从左上向右下飘，近镜头偶有大雪片虚焦掠过，远雪细小缓落。有重量、有景深、有空气透视。三个独立稳定机位，按时直接切镜，靠檐角的斜线承接构图。\n\n0至4秒，100毫米长焦特写，低角度平视屋脊上的一只古老黄琉璃小走兽，面向画左，后面同列小兽渐次虚化。细雪积在兽首、脊背和一垄垄筒瓦上，贴着釉面的边缘有细小融水和深浅不一的金色反光，暗红宫墙远远虚化。相机很慢地向右滑过一小段，焦点稳在兽首，几粒松雪被风拂落。\n\n4至9秒，硬切宫内实景中远景。镜头贴着虚焦的朱红宫柱缓慢横移，柱子从画左滑出，露出雪中太和殿侧前方，重檐庑殿顶线条舒展，金黄瓦当露在薄雪下面，檐下青绿斗拱和红柱，前景汉白玉栏板斜向引到殿前空旷的雪地。透视自然，纷飞的雪在红墙前清晰可见。\n\n9至15秒，硬切景山高处向正南俯瞰紫禁城的壮阔全景，庄严对称，中轴线向画面纵深延伸，前景几枝积雪的苍松只压住下角。无数道覆雪的金瓦屋脊与朱墙交错，宫殿由近到远逐层隐入银灰色雪雾，极远处天际透出淡淡暖光。相机极缓慢平稳前推，末两秒停稳让雪继续落下。\n\n建筑笔直稳固，琉璃脊兽始终是静止的陶塑。画面纯净，只有古建筑和雪景，空无一人。无现代物件，无字幕、标题、图标、水印、转场特效。声音仅有细微的冬风、雪落松枝的沙沙声，纯现场环境音，无人声、无配乐。\n\n无对白。\n\n结束画面：万重雪檐的中轴全景安静落定，雪花仍在飘，远方宫阙自然融入晨雾。",
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "15 秒故宫太和殿雪晨黄琉璃脊兽实景建筑纪录片（纯文生视频 · 含完整原文提示词）",
+   "title_zh": "15 秒故宫太和殿雪晨黄琉璃脊兽实景建筑纪录片（纯文生视频 · 含完整原文提示词）",
+   "title_en": "15s Snowy Forbidden City Hall of Supreme Harmony Glazed Ridge-Beast Documentary (Pure T2V)",
+   "original_url": "https://x.com/du_zt523523523/status/2137900157580820643",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/du_zt523523523-820643.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/du_zt523523523-820643.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/du_zt523523523-820643.webp",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "273a491403",
+   "added_at": "2026-12-30",
+   "keys": [
+    "fp:a3b91b12663926f3",
+    "t:4c8a2b439a2275ec",
+    "x:2137907532610125978"
+   ],
+   "mode": "full",
+   "prompt": "Generate a single full-frame vertical 9:16 anime video, exactly 15 seconds, 720p. One continuous full-frame video — NOT a grid, NOT panels, NOT a storyboard sheet. The supplied storyboard sheet image is only a reference for the order of shots; do not reproduce its grid, borders or numbers.\n\nReferences: the first image is the character's full-body front view, the second is her back view, the third is her face close-up identity reference, the fourth is the storyboard sheet for shot order, and the audio file is her exact voice saying the final line — use that voice and its timing for the final spoken line.\n\nCharacter: Velvet Argent, a petite adult vampire lady with very long silver hair, red eyes, a black headdress with red ribbons, a large red bow at her neck, and a black gothic high-low dress — short at the front showing her thighs and black frilled thigh-high stockings, long at the sides and back flowing to the ground, so from behind her legs are hidden. Keep this front-short / back-long asymmetry exactly. Preserve her identity, face, hair, clothes and colours exactly as in the references. Same anime illustration style throughout; no photorealism, no style change.\n\nOne continuous 15-second scene, one uninterrupted shot, no cuts. Setting: a medieval European town at night, cobblestone street, old brick buildings, a large full moon in a clear night sky. A classical violin-led orchestral piece plays softly throughout, elegant and slightly eerie, always underneath the voice.\n\nQuality and lighting for the whole scene: highest-end theatrical anime quality, detailed key animation, clean linework, finely painted backgrounds with real depth. Lighting stays physically consistent: cool blue moonlight as key light with silver rim light on hair and dress edges, warm amber lantern and window light as counterpoint, and the red glow of her eyes and the mist reflected in the wet cobblestones and brick walls. Volumetric moonbeams, drifting haze, soft shadows moving correctly with the camera, glowing red embers in the mist. Every effect layered and detailed, never a flat smoke blob.\n\n0–3 seconds: She stands full-body in the middle of the street facing the camera, the full moon behind her. Her red eyes flare and glow bright red. A slow, fearless smirk spreads across her face.\n\n3–5 seconds: She laughs softly, “フフッ”, and her body dissolves from the edges into a swirling red-and-black mist — hair, dress and train unravelling into the fog until she has completely vanished. Only the mist remains.\n\n5–10 seconds: SPEED IS THE POINT — genuinely fast, never drifting. The red-black mist rockets through a narrow alley at high velocity and the camera chases it in one aggressive dynamic FPV-style swoop: diving low along the cobblestones, banking hard around a corner, threading between brick walls with near-miss passes, subtle camera shake and strong parallax as walls, lanterns and archways whip past. Build speed with effects: directional motion blur and speed streaks, the mist stretched into long streaming tendrils and ribbons, layered wisps tearing off and trailing, red embers and dust streaking past the lens, lantern flames bending in the slipstream, puddles rippling and reflecting the red glow, and the shapes of her dress train and long hair briefly ghosting inside the fastest core of the mist. Her soft laugh echoes and reverberates from all around the street, as if the mist itself is laughing. No body, no new dialogue — only the echo of the same laugh.\n\n10–12 seconds: The mist whirls into one point ahead of the camera and gathers, condensing in reverse: first her silhouette, then her long silver hair, then her black dress and train, rebuilding her body piece by piece until she stands whole again, exactly the same as before.\n\n12–15 seconds: The camera pushes in quickly to a bust-up of her face. Her eyes glow red once more. With a bold, fearless smile she speaks one line in archaic, courteous Japanese, in the exact voice and timing of the supplied audio reference, saying only: “妾の姿に魅了されたか？” End on her glowing eyes and fearless smile, still lit and moving.\n\nSpeak only the quoted laugh and the quoted line, once each, clearly and precisely in sync. No other voices, no narration, no captions, titles, text or fade. No other characters. The mist is always red-and-black, never grey or white.",
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "15 秒一镜到底哥特银发吸血鬼红黑雾化穿巷动画（3 角色参考图+分镜稿 · 含完整原文提示词）",
+   "title_zh": "15 秒一镜到底哥特银发吸血鬼红黑雾化穿巷动画（3 角色参考图+分镜稿 · 含完整原文提示词）",
+   "title_en": "15s One-Cut Gothic Vampire Mist-Transformation Alley Dash (3 Char Refs + Storyboard Sheet)",
+   "original_url": "https://x.com/eairastya/status/2137907532610125978",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/eairastya-125978.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/eairastya-125978.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/eairastya-125978.webp",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "328b9a96d6",
+   "added_at": "2026-12-30",
+   "keys": [
+    "t:2efb58d56d6d58cd",
+    "x:2138082396834775181"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "22 秒近景落泪情绪表演实测与场记板切镜片段",
+   "title_zh": "22 秒近景落泪情绪表演实测与场记板切镜片段",
+   "title_en": "22s Close-Up Tearful Emotional Acting Test Reel With Clapperboard Cut",
+   "original_url": "https://x.com/nthfuture_x/status/2138082396834775181",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/nthfuture_x-775181.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/nthfuture_x-775181.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/nthfuture_x-775181.webp",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "3a3e9bbd01",
+   "added_at": "2026-12-30",
+   "keys": [
+    "t:ef3ee8663a3614a2",
+    "x:2138062778091073895"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "15 秒无滤镜日系素颜起床日常：顶着睡癖拉开窗帘冲咖啡出门",
+   "title_zh": "15 秒无滤镜日系素颜起床日常：顶着睡癖拉开窗帘冲咖啡出门",
+   "title_en": "15s Unfiltered Japanese Morning Routine (Bedhead, Curtains & Coffee)",
+   "original_url": "https://x.com/muku_sns/status/2138062778091073895",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/muku_sns-073895.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/muku_sns-073895.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/muku_sns-073895.webp",
+   "category": "广告 / 商业",
+   "also_in": []
+  },
+  {
+   "id": "4846f9e616",
+   "added_at": "2026-12-30",
+   "keys": [
+    "t:915d62f09928623d",
+    "x:2137998991124292059"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "15 秒治愈咖啡馆奇幻短片《这不是澡堂！》热可可棉花糖变熊猫和小猫",
+   "title_zh": "15 秒治愈咖啡馆奇幻短片《这不是澡堂！》热可可棉花糖变熊猫和小猫",
+   "title_en": "15s \"It's Not a Bath!\" Hot-Cocoa Marshmallow Panda & Kitten Vignette",
+   "original_url": "https://x.com/1234go_rock/status/2137998991124292059",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/1234go_rock-292059.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/1234go_rock-292059.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/1234go_rock-292059.webp",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "5ea8ad312d",
+   "added_at": "2026-12-30",
+   "keys": [
+    "fp:15e50842eb3cc686",
+    "t:5c9789b09cf5dc1d",
+    "x:2138024168142623101"
+   ],
+   "mode": "full",
+   "prompt": "[Image 1] is a frame from a science-fiction feature film. Make the 25-second scene it belongs to, beginning on the exact frame of Image 1 and keeping its people, faces, clothes, place, light and colour. One single continuous shot with no cuts: it holds the close-up of Image 1, his hand pressing the headphone to his ear, and barely moves. A signals operator at a remote listening post has picked up a message sent forty years ago from a ship long gone past the edge of the system. It is his wife's voice. He speaks to a colleague we do not see. Spoken lines: He: \"Quiet.\" He listens. \"It's her.\" A long breath. \"She's reading a shopping list. Forty years out past the edge and she's telling me we need eggs.\" He laughs once and it hurts. \"Don't write that down. Write: signal received.\" A pause. \"And eggs.\" Award-level screen acting, completely believable: small and unforced, the thought arriving in the eyes before each line, breath catching, natural voices with real pauses, nothing theatrical; the humour is dry and thrown away, never played for a laugh. Shot on RED V-RAPTOR with a Laowa Argus spherical lens, wide aperture, shallow depth of field: the eyes stay precisely focused, lights far behind become large soft round highlights, pores and wet skin texture stay visible, restrained handheld breathing with focus following small head movements. Each line is spoken once, clearly, in the order written, by the person named; the last word comes a few seconds before the end and the scene finishes without words. Photoreal live action. Native production sound and the spoken voices only, no music. No captions, no subtitles, no titles, no added text; the camera and lens describe the image only. End on a lit frame that is still in motion.",
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "Midjourney V9 × Muse Video 2 25 秒深空监听站科幻独白《收到信号，还要买鸡蛋》（含完整原文提示词）",
+   "title_zh": "Midjourney V9 × Muse Video 2 25 秒深空监听站科幻独白《收到信号，还要买鸡蛋》（含完整原文提示词）",
+   "title_en": "25s Deep-Space Listening Post \"Signal Received. And Eggs.\" Sci-Fi Monologue (MJ V9 → Muse Video 2)",
+   "original_url": "https://x.com/maxescu/status/2138024168142623101",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/maxescu-623101.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/maxescu-623101.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/maxescu-623101.webp",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "80b2a6fb99",
+   "added_at": "2026-12-30",
+   "keys": [
+    "fp:477ff5471edcb8f5",
+    "t:123075a77ca89fd0",
+    "x:2138001283013616100"
+   ],
+   "mode": "full",
+   "prompt": "=== VIDEO & REFERENCE CONSISTENCY ===\n\nVertical 9:16 ultra-realistic iPhone front-camera video, exactly 9 seconds, 24 FPS, single continuous take. Use the attached image as the exact starting frame and visual reference. Preserve the woman's facial identity, facial proportions, skin tone, natural skin texture, body shape, hairstyle and all accessories throughout the entire recording.\n\nMaintain the fitted white sleeveless boat-neck top, very short black shorts, decorative brown belt with a large metallic buckle, brown knee-high boots and olive-green shoulder bag. Preserve her loosely tied dark hair with face-framing strands.\n\nDo not redesign, beautify or modify her appearance. The video must look like a spontaneous, playful TikTok outfit check recorded at home using an ordinary smartphone.\n\n=== ACTION & NATURAL MOVEMENT ===\n\n0–1s: She begins very close to the camera, leaning slightly forward with one arm extended toward the phone as if she has just started recording. Her other hand rests near her waistband. She withdraws her arm, straightens her torso and begins taking small steps backward, briefly tilting her head sideways.\n\n1–2s: She continues stepping backward until almost her entire outfit becomes visible. Both hands briefly rest near her belt and waistband before she raises them toward the sides of her face. Her expression remains relaxed, confident and playful.\n\n2–3s: She places both hands behind her head, elbows pointing outward, and casually adjusts her tied hair. She gently lifts and rearranges loose strands before releasing them. Her shoulders and hips subtly shift as she transfers her weight between her feet.\n\n3–4s: She lowers both arms and places her hands on her hips. She turns her head toward the right side of the frame, briefly looking away from the camera while maintaining a relaxed outfit-check pose. Her loose hair strands naturally follow the head movement.\n\n4–5s: She releases one hand from her hip and begins a small, spontaneous dance-like movement. She gently bounces on her feet, sways her shoulders and raises one forearm with a relaxed wrist. Her shoulder bag subtly swings against her body.\n\n5–6.5s: She continues making playful, rhythmic shoulder and hip movements, alternating between looking at the camera and glancing sideways. Her hands perform small, casual gestures with naturally relaxed fingers. Her head tilts slightly with each movement, allowing loose strands of hair to brush against her cheeks.\n\n6.5–7.5s: She places one hand firmly on her hip and extends her opposite arm toward the camera, playfully pointing directly at the lens with her index finger. Her expression transitions into a genuine, cheerful smile.\n\n7.5–9s: Keeping one hand on her hip and the opposite arm extended toward the camera, she takes several confident, playful steps forward. Her smile gradually becomes wider, revealing her teeth. Her extended hand becomes progressively larger and slightly out of focus as it approaches the lens.\n\nThe recording ends abruptly while she is close to the camera, smiling and reaching forward. No artificial ending pose or fade-out.\n\n=== CAMERA REALISM ===\n\nAuthentic stationary iPhone front-camera recording, positioned on a stable surface at a relatively low height, with a slightly upward-facing perspective.\n\nThe camera remains stationary throughout the entire recording, except for a possible tiny physical movement when she reaches toward the phone at the beginning or end.\n\nThe framing naturally transitions from a close-up torso view to a full-body outfit view and back to a close-up exclusively through her physical movement.\n\nInclude realistic smartphone wide-angle perspective, subtle lens distortion, imperfect framing and natural motion blur during faster hand gestures and head movements.\n\nHer hand becomes naturally larger and softer in focus as it approaches the lens, with realistic perspective distortion.\n\nNo cinematic camera movements, artificial zoom, tracking shots, exaggerated camera shake or professional stabilization.\n\n=== HUMAN REALISM & PHYSICS ===\n\nNatural irregular blinking, subtle eye movements, realistic lip compression, spontaneous eyebrow adjustments and slightly asymmetrical facial expressions.\n\nHer movements must feel casual, rhythmic and improvised rather than professionally choreographed. Include natural weight transfers between her legs, gentle knee bouncing, independent shoulder movements, subtle hip oscillations and relaxed wrist movements.\n\nHer loosely tied hair reacts naturally to gravity, footsteps, head turns and hand movements. Individual loose strands move independently with realistic weight, momentum and delayed secondary motion.\n\nThe olive-green shoulder bag gently swings and settles against her body according to her movements. Its strap maintains realistic tension and physical contact with her shoulder.\n\nThe fitted white top develops subtle natural fabric folds around her waist. Her belt, shorts and boots maintain consistent shapes and realistic material behavior throughout the recording.\n\nPay particular attention to anatomically accurate hands, natural finger articulation and believable wrist rotation during the final pointing gesture.\n\nNo robotic dancing, exaggerated model-like posing, rigid hair or mechanically repeated movements.\n\n=== ENVIRONMENT, LIGHTING & IMAGE QUALITY ===\n\nPreserve the exact ordinary residential bedroom environment from the reference image, including light-colored walls, white wardrobe doors, warm wooden flooring, colorful hanging fabric on the left, clothing rack with various garments on the right and everyday household objects near the floor.\n\nMaintain identical background geometry, furniture placement and room proportions throughout the entire recording.\n\nWarm, slightly dim indoor evening lighting with subtle amber and pinkish undertones. Preserve the natural uneven illumination across her face, body and surrounding room.\n\nInclude realistic soft shadows, subtle low-light digital noise, imperfect smartphone sharpness and minor automatic exposure adjustments as she approaches or moves away from the camera.\n\nAuthentic unedited iPhone front-camera image quality. Natural color rendering, restrained saturation, realistic skin tones and slightly soft details caused by ordinary indoor lighting.\n\nPreserve visible skin pores, natural imperfections and realistic hair texture. No beauty filters, skin smoothing, artificial background blur, oversaturated colors, cinematic color grading or professional studio lighting.\n\n=== AUDIO LAYER (COMPLETELY SILENT) ===\n\nGenerate the entire video with no audio. No dialogue, singing, intentional lip-syncing, audible laughter, footsteps, breathing, clothing rustle, bag friction, phone handling sounds, environmental sounds or background music.\n\nHer occasional lip pursing, subtle mouth opening and spontaneous smiles remain completely silent and naturally connected to her facial expressions.\n\nHer small dance-like movements maintain a casual musical rhythm without attempting to synchronize her lips with imaginary lyrics.\n\nMusic will be added separately in post-production.\n\n=== STRICT CONSISTENCY & NEGATIVE CONSTRAINTS ===\n\nNo facial identity drift, face morphing, body deformation, changing body proportions, changing clothes, disappearing accessories, unnatural fingers, extra fingers, distorted hands, duplicated limbs, floating hair, unnatural walking, robotic expressions, background warping or flickering textures.\n\nNo cuts, transitions, slow motion, speed ramps, captions, text, watermarks or overlays.\n\nThe final result must look indistinguishable from a genuine, unedited 9-second iPhone TikTok outfit check of the exact woman in the attached reference image, casually stepping backward, adjusting her hair, making playful dance-like movements, pointing toward the camera and approaching it with a genuine smile.\n\nPrioritize authentic human spontaneity, natural physical movement and ordinary smartphone recording quality over visual perfection.",
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "9 秒竖屏 iPhone 卧室穿搭自拍轻舞一镜 UGC（含完整原文提示词）",
+   "title_zh": "9 秒竖屏 iPhone 卧室穿搭自拍轻舞一镜 UGC（含完整原文提示词）",
+   "title_en": "9s Vertical iPhone Bedroom Outfit-Check Dance UGC (Full Prompt)",
+   "original_url": "https://x.com/chrisonss/status/2138001283013616100",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/chrisonss-616100.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/chrisonss-616100.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/chrisonss-616100.webp",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "a191ce7adc",
+   "added_at": "2026-12-30",
+   "keys": [
+    "t:ed221c81c9c2db1d",
+    "x:2138067693907693813"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "23 秒仙侠国漫御剑对决：浮空青蓝灵剑阵硬刚赤红魔刃",
+   "title_zh": "23 秒仙侠国漫御剑对决：浮空青蓝灵剑阵硬刚赤红魔刃",
+   "title_en": "23s Xianxia Anime Spirit-Sword Clash Against Crimson Demon Blade",
+   "original_url": "https://x.com/CiferFusion/status/2138067693907693813",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/ciferfusion-693813.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/ciferfusion-693813.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/ciferfusion-693813.webp",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "d03d19eb97",
+   "added_at": "2026-12-30",
+   "keys": [
+    "t:63eabba5a230c518",
+    "x:2138032373035827517"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "Kling 4.5 (1080p) vs Muse Video 2 (720p) 同题对比：两只橘猫烛光晚餐用筷子抢最后一只生蚝（40 秒）",
+   "title_zh": "Kling 4.5 (1080p) vs Muse Video 2 (720p) 同题对比：两只橘猫烛光晚餐用筷子抢最后一只生蚝（40 秒）",
+   "title_en": "Kling 4.5 (1080p) vs Muse Video 2 (720p): Two Cats Sharing the Last Oyster (40s)",
+   "original_url": "https://x.com/ItsAIAndy/status/2138032373035827517",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/itsaiandy-827517.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/itsaiandy-827517.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/itsaiandy-827517.webp",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "d3d3df2add",
+   "added_at": "2026-12-30",
+   "keys": [
+    "t:8e8727ac72baf393",
+    "x:2138073739359404485"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "30 秒一气呵成敦煌大漠红绫中国古典舞直出（零人物飘移穿模）",
+   "title_zh": "30 秒一气呵成敦煌大漠红绫中国古典舞直出（零人物飘移穿模）",
+   "title_en": "30s Unbroken Dunhuang Desert Crimson-Ribbon Classical Chinese Dance",
+   "original_url": "https://x.com/du_zt523523523/status/2138073739359404485",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/du_zt523523523-404485.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/du_zt523523523-404485.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/du_zt523523523-404485.webp",
+   "category": "角色 / 一致性",
+   "also_in": []
+  },
+  {
+   "id": "e76af26ee7",
+   "added_at": "2026-12-30",
+   "keys": [
+    "t:a7ffd29476cd34d3",
+    "x:2137991351786782816"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "15 秒少年漫 2D 动画卧室倒立训练多镜锁角（参考图转视频）",
+   "title_zh": "15 秒少年漫 2D 动画卧室倒立训练多镜锁角（参考图转视频）",
+   "title_en": "15s Shonen 2D Anime Bedroom Handstand Training Sequence (R2V)",
+   "original_url": "https://x.com/kumo0x/status/2137991351786782816",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/kumo0x-782816.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/kumo0x-782816.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/kumo0x-782816.webp",
+   "category": "动漫 / 风格化",
+   "also_in": []
+  },
+  {
+   "id": "fb6df61889",
+   "added_at": "2026-12-30",
+   "keys": [
+    "t:67ff6dedaae016f9",
+    "x:2138085891914756100"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "15 秒元气 Q 版二次元角色波点背景轻快热舞循环",
+   "title_zh": "15 秒元气 Q 版二次元角色波点背景轻快热舞循环",
+   "title_en": "15s Upbeat Chibi Anime Pop Dance Loop",
+   "original_url": "https://x.com/IaaIto/status/2138085891914756100",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/iaaito-756100.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/iaaito-756100.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/iaaito-756100.webp",
+   "category": "动漫 / 风格化",
+   "also_in": []
+  },
+  {
+   "id": "fc1cfa46eb",
+   "added_at": "2026-12-30",
+   "keys": [
+    "fp:bb78fba51e09bfe8",
+    "t:37a0493411d1685b",
+    "x:2138039865094889715"
+   ],
+   "mode": "full",
+   "prompt": "繁華街の通りを人々を巧みにかわしつつ、サッカーボールをリフティングしながら華麗に駆け抜ける様子をカメラが追随する",
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "21 秒一镜追随：女子在热闹商业街穿梭人群连续颠球奔跑（含原文提示词）",
+   "title_zh": "21 秒一镜追随：女子在热闹商业街穿梭人群连续颠球奔跑（含原文提示词）",
+   "title_en": "21s Continuous Tracking Shot Juggling a Soccer Ball Through a Crowded Shopping Street",
+   "original_url": "https://x.com/SuzukiMisaki04/status/2138039865094889715",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/suzukimisaki04-889715.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/suzukimisaki04-889715.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/suzukimisaki04-889715.webp",
+   "category": "广告 / 商业",
    "also_in": []
   }
  ]
