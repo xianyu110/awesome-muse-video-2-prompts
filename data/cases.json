@@ -1,8 +1,8 @@
 {
  "name": "awesome-muse-video-2-prompts",
  "model": "Meta Muse Video 2",
- "updated_at": "2026-12-30",
- "count": 1668,
+ "updated_at": "2026-12-31",
+ "count": 1687,
  "sources": [
   {
    "id": "beatapi",
@@ -70,7 +70,7 @@
  ],
  "source_counts": {
   "cheercheung": {
-   "full": 807,
+   "full": 811,
    "link-only": 0
   },
   "beatapi": {
@@ -86,7 +86,7 @@
    "link-only": 0
   },
   "mofa": {
-   "full": 212,
+   "full": 227,
    "link-only": 0
   },
   "freebeatfit": {
@@ -70146,6 +70146,617 @@
    "ratio": null,
    "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/suzukimisaki04-889715.webp",
    "category": "广告 / 商业",
+   "also_in": []
+  },
+  {
+   "id": "0a6f388e4a",
+   "added_at": "2026-12-31",
+   "keys": [
+    "t:7213b11954e72708",
+    "x:2138422472534081863"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "60 秒东方仙侠奇幻微电影《画狐》书生、白衣狐妖与樱林白狐跃涧",
+   "title_zh": "60 秒东方仙侠奇幻微电影《画狐》书生、白衣狐妖与樱林白狐跃涧",
+   "title_en": "60s \"Painted Fox\" Chinese Xianxia Fantasy Mini-Film",
+   "original_url": "https://x.com/PixelAigc/status/2138422472534081863",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/pixelaigc-081863.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/pixelaigc-081863.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/pixelaigc-081863.webp",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "103381ea94",
+   "added_at": "2026-12-31",
+   "keys": [
+    "t:dc1fc620fa127bc7",
+    "x:2138345856608751948"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "27 秒白板代谢科普口播单镜复刻实测（Muse Video 2 增强版）",
+   "title_zh": "27 秒白板代谢科普口播单镜复刻实测（Muse Video 2 增强版）",
+   "title_en": "27s Whiteboard Metabolism Explainer Talking-Head Recreation (Enhanced)",
+   "original_url": "https://x.com/maxxmalist/status/2138345856608751948",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/maxxmalist-751948.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/maxxmalist-751948.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/maxxmalist-751948.webp",
+   "category": "广告 / 商业",
+   "also_in": []
+  },
+  {
+   "id": "1740dd461c",
+   "added_at": "2026-12-31",
+   "keys": [
+    "t:ebac82bbd1263188",
+    "x:2137021897690992736"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/allforbigfire"
+   },
+   "title": "A rope swing above the clockwork city",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/allforbigfire/status/2137021897690992736",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "1ae997b927",
+   "added_at": "2026-12-31",
+   "keys": [
+    "t:6decd3ed1ca87d61",
+    "x:2138381554326065447"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "29 秒独立游戏 #Afterworld 水墨笔触打击特效生成与精灵图实装演示",
+   "title_zh": "29 秒独立游戏 #Afterworld 水墨笔触打击特效生成与精灵图实装演示",
+   "title_en": "29s Calligraphic Ink-Brush Combat VFX Sprite Pipeline for Indie Game #Afterworld",
+   "original_url": "https://x.com/mikewty/status/2138381554326065447",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/mikewty-065447.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/mikewty-065447.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/mikewty-065447.webp",
+   "category": "角色 / 一致性",
+   "also_in": []
+  },
+  {
+   "id": "1b3735669a",
+   "added_at": "2026-12-31",
+   "keys": [
+    "t:0593edbd9792afd8",
+    "x:2138343542275883458"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "12 秒毛绒小团子含泪委屈一头倒在温暖地毯上《Reset》微短片",
+   "title_zh": "12 秒毛绒小团子含泪委屈一头倒在温暖地毯上《Reset》微短片",
+   "title_en": "12s \"Reset\" Tearful Fluffy Plush Character Plopping Onto Cozy Rug",
+   "original_url": "https://x.com/teghral/status/2138343542275883458",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/teghral-883458.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/teghral-883458.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/teghral-883458.webp",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "25d468beec",
+   "added_at": "2026-12-31",
+   "keys": [
+    "t:d9e81f625d4fb4ea",
+    "x:2138331232308208036"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "10 秒暖冬毛绒玩偶蜷在编织篮里伴着热茶微动治愈短片",
+   "title_zh": "10 秒暖冬毛绒玩偶蜷在编织篮里伴着热茶微动治愈短片",
+   "title_en": "10s Cozy Woven-Basket Plush Doll Nap Next to Steaming Tea",
+   "original_url": "https://x.com/otofuuu_ai/status/2138331232308208036",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/otofuuu_ai-208036.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/otofuuu_ai-208036.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/otofuuu_ai-208036.webp",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "2ff9d02f31",
+   "added_at": "2026-12-31",
+   "keys": [
+    "t:f53f62677fc12dfe",
+    "x:2138432925624652090"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "20 秒写实脑洞短片《人生狂按 Ctrl+Z》水倒流、杯复原一路撤回侏罗纪",
+   "title_zh": "20 秒写实脑洞短片《人生狂按 Ctrl+Z》水倒流、杯复原一路撤回侏罗纪",
+   "title_en": "20s Realistic \"Ctrl+Z\" Life Rewind Straight Back to the Jurassic Era",
+   "original_url": "https://x.com/du_zt523523523/status/2138432925624652090",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/du_zt523523523-652090.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/du_zt523523523-652090.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/du_zt523523523-652090.webp",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "43ad998ed3",
+   "added_at": "2026-12-31",
+   "keys": [
+    "fp:b2aa3f2af2e48cc0",
+    "t:b9340af3156b4fbe",
+    "x:2137022904131108946"
+   ],
+   "mode": "full",
+   "prompt": "FORMAT: Thirty seconds of extraordinarily believable live television coverage of the dramatic final moments of a fictional English domestic cup match between Chelsea FC and Coventry City at Stamford Bridge. Authentic contemporary British football television broadcasting, professional stadium broadcast cameras, clean HD picture, landscape 16:9, neutral television colors, ordinary white stadium floodlights, realistic skin tones, natural motion blur and genuine live sports atmosphere. The picture fills the entire frame.\n\nMATCH CONTEXT: Chelsea and Coventry City are drawing 2-2. Only two minutes of additional time were originally announced, but prolonged stoppages during added time have extended the match into the 96th minute. Chelsea have been awarded a direct free kick approximately 28 metres from goal, slightly left of center. This is almost certainly the final attacking opportunity of the match. Every player, supporter and commentator understands the significance of this moment.\n\nLOCATION: Stamford Bridge, Chelsea FC's home stadium in London, at night under powerful white stadium floodlights. Completely packed stands, thousands of Chelsea supporters wearing royal blue, realistic striped green grass with small areas of wear, accurate white pitch markings, professional goalposts and white goal nets. Advertising boards around the pitch, photographers behind the goal, stadium stewards wearing fluorescent jackets and supporters standing nervously behind the goal. Authentic English football stadium atmosphere.\n\nPERMANENT LIVE SCOREBOARD, LOCKED: A compact professional British football television scoreboard remains permanently visible in the upper-left corner of the screen throughout the entire video, including camera changes and close-ups. A clean dark navy rectangular broadcast graphic with white sans-serif typography. The exact scoreboard at the beginning reads \"CHE 2-2 COV\" with the running match clock \"96:00\" and a separate small additional-time indicator reading \"+2\". CHE always appears on the left. COV always appears on the right. The clock advances continuously in real time from 96:00 to 96:30. The additional-time indicator remains exactly +2 throughout. Following the confirmed goal, the score changes once from \"CHE 2-2 COV\" to \"CHE 3-2 COV\". Maintain identical scoreboard position, dimensions, typography, colors and team abbreviations across all camera angles. The scoreboard is a fixed television overlay independent of physical camera movement.\n\nSUBJECT, LOCKED: KHANG NGUYEN is the adult Vietnamese man from <<<Image1>>> . Use <<<Image1>>>  as the exclusive facial identity reference. Preserve his exact recognizable facial identity, youthful angular oval face, defined cheekbones, slightly tapered jawline, natural chin shape, dark brown almond-shaped eyes, straight dark eyebrows, distinctive small slit in his left eyebrow, straight nose, naturally shaped lips, subtle facial asymmetry, warm natural skin tone and realistic unretouched skin texture.\n\nPreserve his distinctive thick, medium-length jet-black hair, naturally parted slightly off-center, voluminous swept-back hairstyle with textured layers, shorter sides and a loose strand falling naturally over the right side of his forehead. His hair is slightly damp with sweat after playing more than 95 minutes of professional football. Preserve his original facial proportions, hairline, clean-shaven appearance and apparent age throughout the entire sequence.\n\nTake only the facial identity, hairstyle and recognizable physical features from <<<Image1>>> . Ignore the original studio background, casual clothing, jewelry, earrings, necklace and portrait lighting. Never display or animate the reference photograph.\n\nKHANG NGUYEN has a lean, athletic professional footballer's physique, natural body proportions, strong legs and realistic muscular definition. He is visibly fatigued after an intense match. Small beads of sweat remain around his temples. His chest rises and falls naturally. His football shirt is slightly damp and creased, with minor grass stains accumulated during the match.\n\nUNIFORM, ABSOLUTELY LOCKED: KHANG NGUYEN wears the authentic Chelsea FC royal blue home football kit with white detailing, the official Chelsea club crest on his left chest, a white Nike swoosh on his right chest, matching royal blue shorts, white football socks and professional football boots.\n\nThe exact name \"KHANG NGUYEN\" is printed clearly in uppercase white letters across his upper back, following the natural curvature of the jersey. A large single white number \"9\" appears directly underneath the name. A smaller white number 9 appears on his shorts.\n\nThe surname and number remain permanently consistent. Never shorten the name to KHANG or NGUYEN. Always display the complete name KHANG NGUYEN. No other player wears number 9 for Chelsea.\n\nChelsea teammates wear identical royal blue uniforms with different numbers. Coventry City players wear predominantly white away kits with subtle sky-blue detailing. The Coventry goalkeeper wears a bright yellow goalkeeper uniform with professional gloves. The referee wears black. All supporting players have distinct fictional identities. No famous footballers.\n\nPITCH GEOGRAPHY, LOCKED: Chelsea attacks from left to right in the main broadcast camera view. The stationary football is positioned approximately 28 metres from the Coventry goal, slightly left of the central shooting axis. Exactly five Coventry defenders form a compact defensive wall approximately 9.15 metres from the ball. The goalkeeper stands slightly toward the side of the goal left exposed by the wall. Chelsea teammates wait near the penalty area for a possible rebound.\n\nThere is exactly one football, one defensive wall and one visible target goal. Maintain the spatial relationships between KHANG NGUYEN, the football, the defensive wall, the goalkeeper, the penalty area and the goal throughout every camera angle.\n\n00–05s — THE PRESSURE: Begin immediately with an authentic professional telephoto close-up of KHANG NGUYEN's face following his preparation of the stationary football. His recognizable facial identity clearly matches <<<Image1>>> . His forehead is slightly sweaty. He breathes heavily through his mouth, briefly presses his lips together and looks toward the upper corner of the goal. His eyes move between the goalkeeper and the defensive wall. A loose strand of black hair moves against his forehead. He takes four measured steps backward into his preferred free-kick position.\n\nThe scoreboard clearly reads CHE 2-2 COV, 96:00, +2 and continues advancing naturally.\n\nThe lead British commentator says with mounting anticipation, \"Two minutes were added on. We've now played six... This has to be the last kick of the game.\"\n\n05–10s — THE FINAL OPPORTUNITY: A natural live broadcast cut to a low rear three-quarter telephoto angle behind the free-kick taker. The exact white jersey lettering KHANG NGUYEN and the large white number 9 are clearly readable. The stationary football lies several steps ahead of him. Beyond the ball, five Coventry defenders form their wall. The yellow goalkeeper points urgently and shouts instructions, making one small adjustment to his position. The defenders shuffle sideways. Thousands of supporters behind the goal stand with their hands covering their mouths.\n\nKHANG NGUYEN briefly rests his hands on his hips. He exhales slowly, takes one final look toward the goal and lowers his gaze toward the football. The referee blows one clear whistle.\n\nThe second British commentator says quietly, \"Khang Nguyen... twenty-eight metres out. Can he win it for Chelsea?\"\n\n10–15s — THE FREE KICK: Cut to the conventional elevated main television broadcast camera high above the near touchline. The entire free-kick taker, stationary football, defensive wall, goalkeeper and goal are visible within the same composition.\n\nFrom the beginning of his run-up until the ball has entered the goal, maintain one uninterrupted continuous broadcast shot. Absolutely no camera cuts during the strike or football flight.\n\nKHANG NGUYEN begins a controlled, slightly angled four-step run-up. His final stride lengthens. His left foot plants firmly beside the football. His left arm extends naturally for balance. His hips rotate, his right leg swings forward and the inside instep of his right boot makes clean, physically accurate contact with the football, generating powerful sidespin and forward dip.\n\nThe five Coventry defenders jump together as the ball leaves his boot. The football rises narrowly above the jumping defensive wall, bends around the outside edge of the wall and dips sharply toward the upper-left corner of the goal from the kicker's perspective.\n\nThe broadcast camera smoothly pans right with the ball, keeping the trajectory and goal visible. The goalkeeper reacts, pushes explosively off the grass and dives at full extension. His fingertips miss the spinning football by only a few centimetres.\n\nThe ball visibly crosses the goal line just beneath the crossbar and inside the post, striking the upper side netting. The white net stretches sharply backward and ripples naturally. The goalkeeper lands heavily on the grass.\n\nThe lead commentator suddenly shouts, \"NGUYENNNNN!\"\n\n15–20s — THE STADIUM ERUPTS: The football drops naturally inside the goal and settles against the lower netting. The goalkeeper turns his head in disbelief while remaining on the ground. One Coventry defender immediately places both hands on his head. Another stands motionless facing the goal.\n\nThousands of Chelsea supporters erupt almost simultaneously. People leap from their seats, embrace strangers, throw their arms into the air and celebrate with genuine uncontrolled excitement.\n\nThe main camera rapidly but naturally pans back toward KHANG NGUYEN, who has already begun sprinting toward the near corner flag with both arms extended horizontally.\n\nThe commentator explodes with excitement, \"OH, WHAT A GOAL! WHAT AN ABSOLUTELY SENSATIONAL GOAL!\"\n\nThe upper-left scoreboard updates naturally after a short broadcast delay from CHE 2-2 COV to CHE 3-2 COV. The clock continues running. The +2 indicator remains visible.\n\n20–26s — THE CELEBRATION: A professional live television cut to a pitch-side tracking camera positioned near the corner flag. KHANG NGUYEN continues sprinting toward the Chelsea supporters. His royal blue jersey moves naturally with his speed. His face shows genuine disbelief, overwhelming excitement and physical exhaustion.\n\nHe drops onto both knees and performs a realistic celebratory knee slide across the slightly damp grass. His body leans backward naturally, both arms extended. Small pieces of grass lift behind his knees. The slide gradually loses momentum before stopping.\n\nChelsea teammates sprint toward him from behind. The camera operator moves slightly backward to maintain framing. Supporters immediately behind the advertising boards are jumping and screaming.\n\nThe lead commentator shouts over the crowd, \"KHANG NGUYEN HAS WON IT FOR CHELSEA! WITH VIRTUALLY THE LAST KICK OF THE GAME!\"\n\n26–30s — THE HERO: The same pitch-side television camera progressively zooms into a sharp, recognizable frontal close-up of KHANG NGUYEN. His face matches <<<Image1>>>  precisely. His chest rises and falls rapidly. Sweat catches the stadium floodlights. His damp black hair moves naturally.\n\nHe looks toward the celebrating supporters, strikes the Chelsea crest on his chest twice with his right hand and releases a genuine spontaneous roar of joy. His initially overwhelmed expression transforms into an enormous, uncontrollable smile.\n\nThe referee's final whistle sounds in the distance as the crowd continues roaring. A Chelsea teammate reaches him and embraces him from behind without obscuring his face.\n\nThe second commentator says with genuine admiration, \"Remember the name. Khang Nguyen!\"\n\nEnd immediately on KHANG NGUYEN's joyful recognizable face with the Chelsea crest visible. The final scoreboard clearly displays CHE 3-2 COV, 96:30, +2.\n\nLIVE BROADCAST AUDIO: Authentic British football television broadcast audio. Continuous stadium atmosphere, thousands of supporters singing and shouting, distant whistles, players calling instructions, the referee's whistle, the distinct impact of a football boot striking the ball and the enormous collective roar following the goal.\n\nTwo distinct native British male football commentators working from a professional stadium commentary booth. The primary commentator has an experienced, emotionally expressive English football broadcasting voice. The secondary commentator is a former professional footballer with a deeper, more analytical voice.\n\nNatural British football commentary rhythm, genuine anticipation, spontaneous changes in volume, audible breathing, slight vocal strain during the goal celebration and realistic conversational overlap. The commentators become emotionally overwhelmed by the extraordinary significance of the goal.\n\nThe crowd is audibly tense before the strike. The stadium roar erupts only when the football visibly enters the net. Preserve the enormous acoustic difference between anticipation and celebration. The commentators occasionally struggle to be heard above the crowd.\n\nSpeak the quoted commentary lines naturally, exactly once and in chronological order. Pronounce KHANG NGUYEN consistently as a Vietnamese personal name. No scripted dialogue from KHANG NGUYEN himself.\n\nREALISM AND CONTINUITY: Authentic professional football broadcasting throughout. Realistic human weight, athletic biomechanics, accurate foot-to-ball contact, believable football spin, natural aerodynamic curvature, realistic goalkeeper reactions and physically accurate net movement.\n\nExactly one football throughout the entire sequence. The ball must remain stationary until KHANG NGUYEN physically strikes it. The ball must visibly clear the defensive wall, cross the goal line and strike the net before any celebration begins.\n\nMaintain consistent facial identity, hairstyle, body proportions, royal blue uniform, exact uppercase jersey name KHANG NGUYEN and single-digit number 9 across all camera angles.\n\nMaintain the same stadium, floodlights, crowd positions, match geography and uninterrupted running match clock. Only the Chelsea score changes, from 2 to 3, after the confirmed goal.\n\nNo identity drift, no face swapping, no duplicate characters, no changing jersey numbers, no misspelled player names, no disappearing football, no duplicated football, no teleportation, no impossible ball trajectory, no exaggerated superhero physics and no premature celebrations.\n\nProfessional television camera cuts only at the specified moments. No camera cuts during the run-up, strike, ball flight or goal-line crossing. No drone footage, no cinematic film look, no dramatic color grading, no artificial lighting effects, no slow motion, no instant replays and no music.\n\nThe permanent upper-left scoreboard is the only permitted broadcast graphic. No additional captions, subtitles, watermarks, channel logos, date stamps, black bars or fade to black.\n\nCapture the extraordinary emotional feeling of witnessing a decisive goal in the final seconds of a football match through entirely ordinary, believable professional television broadcasting.",
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/khangnguyen_ai"
+   },
+   "title": "A last-minute free kick on a fictional broadcast",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/khangnguyen_ai/status/2137022904131108946",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "5a7e0037f6",
+   "added_at": "2026-12-31",
+   "keys": [
+    "t:7ead244db4004815",
+    "x:2138423920814682250"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "15 秒毛绒角色 Jolly 跃出深夜涩谷巨屏广告牌（参考图转视频）",
+   "title_zh": "15 秒毛绒角色 Jolly 跃出深夜涩谷巨屏广告牌（参考图转视频）",
+   "title_en": "15s Giant Plush Mascot Jolly Breaking Out of Midnight Shibuya Billboards (R2V)",
+   "original_url": "https://x.com/___mochi_mlife/status/2138423920814682250",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/mochi-mlife-682250.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/mochi-mlife-682250.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/mochi-mlife-682250.webp",
+   "category": "广告 / 商业",
+   "also_in": []
+  },
+  {
+   "id": "5edd881f5a",
+   "added_at": "2026-12-31",
+   "keys": [
+    "t:a963660e5de5eeb2",
+    "x:2138097750990618713"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "27 秒大雪纷飞中的中式古刹飞檐、雪松与崖壁石窟佛像长镜头",
+   "title_zh": "27 秒大雪纷飞中的中式古刹飞檐、雪松与崖壁石窟佛像长镜头",
+   "title_en": "27s Snowfall Over Ancient Chinese Mountain Temple & Cliffside Stone Buddha Grotto",
+   "original_url": "https://x.com/yunjinbai/status/2138097750990618713",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/yunjinbai-618713.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/yunjinbai-618713.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/yunjinbai-618713.webp",
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "6559cf3d78",
+   "added_at": "2026-12-31",
+   "keys": [
+    "fp:7ec8a5e4c3993795",
+    "t:2aaee3c6fc5fe86f",
+    "x:2138374178398998896"
+   ],
+   "mode": "full",
+   "prompt": "=== VIDEO & REFERENCE CONSISTENCY ===\n\nVertical 9:16 ultra-realistic iPhone front-camera video, 16.03 seconds, 30 FPS. Authentic TikTok-style \"Get Ready With Me\" outfit transformation, consisting of several short sequences connected by simple hard cuts.\n\nUse the attached image as the exact starting frame and visual reference. Preserve the woman's facial identity, facial proportions, skin tone, natural skin texture, body shape and loosely tied dark hair with face-framing strands throughout the entire video.\n\nInitially, she wears a fitted pastel-pink long-sleeved top, matching loose pink lounge pants and oversized fluffy beige slippers. She gradually changes into a long black satin-like skirt with large golden-yellow floral patterns, a fitted black spaghetti-strap camisole, black platform sandals and a small black handbag.\n\nDo not redesign, beautify or modify her physical appearance.\n\n=== ACTION & NATURAL MOVEMENT ===\n\n0–1s: She stands facing the stationary camera in her pink lounge outfit, with both arms slightly extended beside her body and palms facing downward. She makes a small playful shoulder movement, briefly raises both hands toward her shoulders and smiles naturally.\n\n1–2.8s: She lifts a long black skirt with large golden-yellow floral patterns using one hand, allowing the fabric to hang freely beside her body. She then grabs the waistband with both hands, unfolds the skirt and holds it directly in front of her waist, displaying its length and floral design. The fabric hangs and folds naturally under gravity.\n\n2.8–4.8s: Hard cut revealing her wearing the floral skirt while still wearing the pink long-sleeved top. The pink pants and fluffy slippers are now removed. She extends both arms slightly outward, casually shifts her weight between her feet and smoothly rotates into a three-quarter side pose to display the skirt. The long fabric sways naturally around her ankles.\n\n4.8–6.8s: Hard cut to her standing slightly closer to the camera, holding a fitted black spaghetti-strap camisole by both shoulder straps. She raises it in front of her chest, briefly tilts her head and smiles. She positions the garment against her torso to demonstrate how it will look with the floral skirt, gently moving her shoulders from side to side.\n\n6.8–8.8s: Hard cut revealing her wearing the black camisole. The pink top is completely removed. She looks downward and adjusts the waistband of her skirt with both hands, then places her hands on her hips. She relaxes her arms outward and takes a small playful step forward, displaying the coordinated outfit while still barefoot.\n\n8.8–10.3s: Hard cut to her holding a pair of black platform sandals, one in each hand. She raises both shoes beside her shoulders, briefly displays their soles toward the camera and makes a cheerful expression. She gently lowers both arms while looking downward at the shoes.\n\n10.3–11.3s: Hard cut revealing her wearing the black platform sandals. She turns slightly sideways toward the bed, leans forward and places one hand against the mattress for balance. She briefly bends one knee and lifts her foot behind her, casually showing the footwear before returning to an upright position.\n\n11.3–12.4s: Facing the camera again, she looks downward and makes small adjustments around the waistband of her skirt and the lower edge of her black camisole. Her movements are relaxed, practical and spontaneous.\n\n12.4–14.2s: She introduces a small black handbag, casually placing its strap over one shoulder. She adjusts the strap with one hand before placing both hands on her hips. She holds a confident frontal outfit-check pose, subtly transferring her weight between her legs and tilting her head.\n\n14.2–16.03s: She removes the handbag from her shoulder and holds it naturally beside her body. With her free hand, she briefly touches the back of her head and adjusts her loose hair strands. She lowers her arm, smiles softly and takes several small, confident steps toward the camera, allowing the long floral skirt and handbag to sway naturally.\n\nThe recording ends abruptly while she is still approaching the camera.\n\n=== OUTFIT TRANSFORMATION & HARD CUTS ===\n\nEach clothing change occurs exclusively through a simple, abrupt hard cut, matching the editing style of an authentic GRWM TikTok.\n\nThe outfit develops progressively in this exact order:\n\nPink lounge outfit → black floral maxi skirt → black spaghetti-strap camisole → black platform sandals → small black handbag.\n\nEvery garment must retain the exact same color, pattern, texture, proportions and design when displayed in her hands and subsequently worn.\n\nThe golden-yellow floral patterns on the black skirt must remain consistent throughout every sequence. No shifting patterns, changing flower shapes or inconsistent fabric colors.\n\nPreviously added garments remain unchanged during subsequent outfit transformations.\n\nNo visible clothing morphing, magical transformations, dissolving fabric, artificial flashes or digital transition effects.\n\n=== CAMERA REALISM ===\n\nAuthentic stationary iPhone front-camera recording, positioned on a stable surface with a slightly upward-facing perspective.\n\nMaintain identical camera position, focal length, viewing angle and background composition throughout every sequence.\n\nThe framing shows her entire body from head to feet, with substantial empty space above her and part of the ceiling visible.\n\nThe subject changes size within the frame exclusively by physically approaching or stepping away from the camera.\n\nInclude realistic smartphone wide-angle perspective, subtle lens distortion, imperfect framing, minor autofocus adjustments and natural motion blur during faster hand movements.\n\nNo artificial zoom, camera tracking, cinematic movements, exaggerated shaking or professional stabilization.\n\n=== HUMAN REALISM & PHYSICS ===\n\nNatural irregular blinking, subtle eye movements, realistic lip compression, tiny eyebrow adjustments and smooth, slightly asymmetrical smiles. Every gesture must feel casual, spontaneous and unplanned.\n\nInclude natural weight transfers between her legs, relaxed shoulders, subtle hip movements, realistic foot placement and small posture corrections.\n\nHer loosely tied dark hair remains consistent throughout the video. Individual face-framing strands react naturally to gravity, head tilts and body movements.\n\nFabric physics are a major realism priority. The long floral skirt behaves like genuine lightweight satin-like fabric, with realistic weight, soft folds, subtle reflections and delayed secondary movement. It naturally sways around her legs during walking and body rotations.\n\nThe black camisole maintains realistic fabric tension and consistent shoulder strap positioning. The pink lounge clothing naturally folds and stretches during the opening sequence.\n\nHer fingers maintain believable physical contact with the garments, shoes and handbag. The handbag gently swings with realistic weight and inertia during the final walking sequence.\n\nMaintain natural balance when she briefly leans against the bed and lifts one foot to display her footwear.\n\nNo robotic movements, exaggerated model-like posing, rigid fabric or mechanically repeated gestures.\n\n=== ENVIRONMENT, LIGHTING & IMAGE QUALITY ===\n\nPreserve the exact minimalist bedroom environment from the reference image, including plain off-white walls, white ceiling, partially visible black ceiling fan blade, open doorway on the left, gray-brown wooden flooring and a bed with white bedding on the right.\n\nMaintain identical background geometry, furniture placement, room proportions and lighting direction throughout every outfit transformation.\n\nSoft natural daylight illuminates the subject and bedroom, creating gentle shadows, realistic skin tones and subtle reflections on the dark floral skirt.\n\nAuthentic unedited iPhone front-camera image quality. Natural color rendering, restrained saturation, realistic smartphone sharpness and occasional motion softness.\n\nPreserve visible skin pores, natural imperfections and realistic hair texture.\n\nNo artificial beauty lighting, skin smoothing, beauty filters, excessive digital compression, artificial background blur, oversaturated colors or cinematic color grading.\n\n=== AUDIO LAYER (COMPLETELY SILENT) ===\n\nGenerate the entire video with no audio. No dialogue, singing, intentional lip-syncing, footsteps, breathing, fabric rustling, shoe impacts, environmental sounds or background music.\n\nHer occasional lip pursing, subtle mouth movements and spontaneous smiles remain completely silent and naturally connected to her facial expressions.\n\nMusic will be added separately in post-production.\n\n=== STRICT CONSISTENCY & NEGATIVE CONSTRAINTS ===\n\nNo facial identity drift, face morphing, body deformation, changing body proportions, inconsistent hairstyle, unnatural fingers, extra fingers, distorted hands, duplicated limbs, floating garments, changing floral patterns, disappearing accessories, unnatural walking, robotic expressions, background warping or flickering textures.\n\nThe camera must remain completely stationary throughout the recording. Only simple hard cuts between outfit changes and accessory reveals.\n\nNo artificial transitions, slow motion, speed ramps, captions, text, emojis, watermarks or overlays.\n\nThe final result must look indistinguishable from a genuine 16-second iPhone GRWM TikTok video of the exact woman in the attached reference image, gradually transforming from a comfortable pink lounge outfit into an elegant evening outfit with a black camisole, golden floral maxi skirt, black platform sandals and a small black handbag.\n\nPrioritize authentic human spontaneity, realistic fabric physics, outfit continuity and ordinary smartphone recording quality over visual perfection.",
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "16 秒竖屏 iPhone 卧室 GRWM 多套穿搭换装硬切 UGC（含完整原文提示词）",
+   "title_zh": "16 秒竖屏 iPhone 卧室 GRWM 多套穿搭换装硬切 UGC（含完整原文提示词）",
+   "title_en": "16s Vertical iPhone Bedroom GRWM Outfit Transformation (Full Prompt)",
+   "original_url": "https://x.com/chrisonss/status/2138374178398998896",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/chrisonss-998896.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/chrisonss-998896.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/chrisonss-998896.webp",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "75bb1b1129",
+   "added_at": "2026-12-31",
+   "keys": [
+    "t:8a2d1684e0f7e8bc",
+    "x:2138381640519102904"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "48 秒合成器流行单曲《El Cassette》复古磁带微电影转 3D 霓虹公路飙车 MV",
+   "title_zh": "48 秒合成器流行单曲《El Cassette》复古磁带微电影转 3D 霓虹公路飙车 MV",
+   "title_en": "48s \"El Cassette\" Synth-Pop Mini-Movie & 3D Retro Highway Promo (Muse Video 2 + Claude Opus 5.6)",
+   "original_url": "https://x.com/MarcAstr0/status/2138381640519102904",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/marcastr0-102904.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/marcastr0-102904.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/marcastr0-102904.webp",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "7b94c3f30b",
+   "added_at": "2026-12-31",
+   "keys": [
+    "t:8f64ef4d1a568e3f",
+    "x:2137022265493778460"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/allforbigfire"
+   },
+   "title": "A carp climbs a waterfall and becomes a dragon",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/allforbigfire/status/2137022265493778460",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "7fc8ee4af6",
+   "added_at": "2026-12-31",
+   "keys": [
+    "fp:61ed762278c740ce",
+    "t:92fc8e6ee4c6af87",
+    "x:2138287227021279389"
+   ],
+   "mode": "full",
+   "prompt": "Casual handheld iPhone front-camera UGC video, vertical 9:16, 15 seconds, single continuous take. Looks exactly like a real person casually filming a skincare review while sitting on her bed, not an ad or content.\n\nUse the attached reference image as the exact identity lock. Preserve her face, freckles, messy bun, skin tone, green t-shirt, and all details 100% throughout. Natural skin with visible pores, freckles, slight redness, and real texture. No beautification, no smoothing.\n\nCAMERA:\nPhone held at arm’s length with natural slight unsteady wrist movement and soft sway throughout the entire clip. Imperfect framing, mild phone grain, soft focus on background. No stabilization, no cinematic moves.\n\nSETTING:\nSitting on a bed in a normal lived-in bedroom. Soft daylight from the window on the left, warm lamp light on the wooden nightstand to the right. Visible books, mug, cables, and slightly messy bedding. Natural mixed lighting.\n\nSPEECH STYLE (critical for realism):\nSpeak casually like she’s telling a friend something. Include small natural pauses, one soft breath, uneven pacing, and one tiny filler. Eyes leave the lens multiple times and return casually. Natural blinking, small head tilts, and relaxed micro-expressions. Do not maintain perfect eye contact.\n\nSCRIPT:\n“Okay so… I wasn’t even gonna post this. But I’ve been using this for like two weeks and my skin has actually calmed down. No sticky feeling or anything. I just do two drops in the morning and that’s it.”\n\nACTION:\n0–4s: Holds the dropper bottle near her face with slight head tilt, looking at camera then briefly away.\n4–8s: Pulls the bottle back a little, glances down at it, then back to camera while talking with a small pause.\n8–12s: Lowers the bottle and applies the product to her cheek with light, slightly messy finger movements (not precise or posed). Eyes drift off camera once during this.\n12–15s: Small genuine relaxed smile, slight head tilt, ends mid-motion while still looking at the camera.\n\nAUDIO:\nNatural casual voice with mild morning rasp. Phone microphone sound with soft room tone, subtle fabric rustle, and light product sounds. Perfect lip sync. No music, no captions, no ad-style delivery.\n\nNEGATIVES:\nNo plastic skin, perfect symmetry, robotic movement, studio lighting, overly stable camera, extra fingers, identity drift, precise posing, subtitles, or polished ending.",
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "15 秒手持卧室自然光护肤精华真实口播 UGC（含完整原文提示词）",
+   "title_zh": "15 秒手持卧室自然光护肤精华真实口播 UGC（含完整原文提示词）",
+   "title_en": "15s Handheld Bedroom Skincare Serum Review Story UGC (Full Prompt)",
+   "original_url": "https://x.com/salbareesh/status/2138287227021279389",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/salbareesh-279389.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/salbareesh-279389.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/salbareesh-279389.webp",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "a6be600e32",
+   "added_at": "2026-12-31",
+   "keys": [
+    "t:08cbaa2aa2a43278",
+    "x:2137022906416935095"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/allforbigfire"
+   },
+   "title": "A New Year fan dance in pale ink",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/allforbigfire/status/2137022906416935095",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "音乐 / MV",
+   "also_in": []
+  },
+  {
+   "id": "b89ba038c8",
+   "added_at": "2026-12-31",
+   "keys": [
+    "t:fb21558e122b2db0",
+    "x:2138455292236992896"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "Kling 4.5 (1080p) vs Muse Video 2 (720p) 同题对比：橘猫铁板烧大厨每道菜先偷吃一口（60 秒）",
+   "title_zh": "Kling 4.5 (1080p) vs Muse Video 2 (720p) 同题对比：橘猫铁板烧大厨每道菜先偷吃一口（60 秒）",
+   "title_en": "Kling 4.5 (1080p) vs Muse Video 2 (720p): Orange Cat Teppanyaki Chef Tasting Every Dish (60s)",
+   "original_url": "https://x.com/ItsAIAndy/status/2138455292236992896",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/itsaiandy-992896.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/itsaiandy-992896.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/itsaiandy-992896.webp",
+   "category": "对话 / 音效",
+   "also_in": []
+  },
+  {
+   "id": "d677fd00e5",
+   "added_at": "2026-12-31",
+   "keys": [
+    "t:ee80ea2450b782da",
+    "x:2138213574522577347"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "Kling 4.5 (1080p) vs Muse Video 2 (720p) 同题对比：白发热血番主角直冲巨兽烈焰（60 秒）",
+   "title_zh": "Kling 4.5 (1080p) vs Muse Video 2 (720p) 同题对比：白发热血番主角直冲巨兽烈焰（60 秒）",
+   "title_en": "Kling 4.5 (1080p) vs Muse Video 2 (720p): Anime Hero Charging Monster Fire (60s)",
+   "original_url": "https://x.com/ItsAIAndy/status/2138213574522577347",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/itsaiandy-577347.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/itsaiandy-577347.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/itsaiandy-577347.webp",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "f68e0ee1dc",
+   "added_at": "2026-12-31",
+   "keys": [
+    "t:e1f15e762485da0f",
+    "x:2138420814131462627"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "10 秒新年镜饼造型毛绒小团子雪景榻榻米贺岁短片",
+   "title_zh": "10 秒新年镜饼造型毛绒小团子雪景榻榻米贺岁短片",
+   "title_en": "10s New Year Kagami-Mochi Plush Mascot Greeting in Snowy Tatami Room",
+   "original_url": "https://x.com/micchan_works/status/2138420814131462627",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/micchan_works-462627.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/micchan_works-462627.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/micchan_works-462627.webp",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "f88ffa4f8e",
+   "added_at": "2026-12-31",
+   "keys": [
+    "t:25a64002f069265c",
+    "x:2138313145307353200"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "mofa",
+    "repo": "mofa-si/awesome-muse-video-2-videos",
+    "url": "https://github.com/mofa-si/awesome-muse-video-2-videos/blob/main/data/collection.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "81 秒霓虹酒吧时空穿越科幻对话短片《Dying to Meet You》",
+   "title_zh": "81 秒霓虹酒吧时空穿越科幻对话短片《Dying to Meet You》",
+   "title_en": "81s \"Dying to Meet You\" Neon Cocktail-Bar Time-Travel Short Film",
+   "original_url": "https://x.com/soundsof_echoes/status/2138313145307353200",
+   "video_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/soundsof_echoes-353200.mp4",
+   "poster_url": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/soundsof_echoes-353200.webp",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/soundsof_echoes-353200.webp",
+   "category": "电影 / 剧情",
    "also_in": []
   }
  ]
