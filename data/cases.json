@@ -1,8 +1,8 @@
 {
  "name": "awesome-muse-video-2-prompts",
  "model": "Meta Muse Video 2",
- "updated_at": "2026-12-31",
- "count": 1687,
+ "updated_at": "2027-01-02",
+ "count": 1754,
  "sources": [
   {
    "id": "beatapi",
@@ -70,7 +70,7 @@
  ],
  "source_counts": {
   "cheercheung": {
-   "full": 811,
+   "full": 829,
    "link-only": 0
   },
   "beatapi": {
@@ -94,7 +94,7 @@
    "link-only": 0
   },
   "joguray": {
-   "full": 31,
+   "full": 80,
    "link-only": 0
   }
  },
@@ -45336,6 +45336,7 @@
    "added_at": "2026-12-20",
    "keys": [
     "fp:4432982b5bf1a540",
+    "t:0081165134493c2d",
     "t:470be9b8eb5de59f",
     "x:2133882931232022945"
    ],
@@ -45352,17 +45353,22 @@
     "url": "https://x.com/sakisuta_"
    },
    "title": "Following a BMX rider across Tokyo rooftops",
-   "title_zh": null,
-   "title_en": null,
+   "title_zh": "屋顶 BMX 追拍，第一人称鱼眼视角",
+   "title_en": "Rooftop BMX chase with a fisheye camera",
    "original_url": "https://x.com/sakisuta_/status/2133882931232022945",
-   "video_url": null,
-   "poster_url": null,
+   "video_url": "https://video.twimg.com/amplify_video/2133881862032658432/vid/avc1/720x1280/KehXEUL2F22U62f5.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2133881862032658432/img/B5tge_F0qHNmewG6.jpg",
    "model": "Muse Video 2",
    "duration": null,
    "ratio": null,
-   "image": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2133881862032658432/img/B5tge_F0qHNmewG6.jpg",
    "category": "其他案例",
-   "also_in": [],
+   "also_in": [
+    {
+     "source": "joguray",
+     "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json"
+    }
+   ],
    "title_i18n": {
     "en": "Following a BMX Rider Across Tokyo Rooftops",
     "zh": "跟随 BMX 骑手穿越东京屋顶",
@@ -61624,8 +61630,10 @@
    "id": "7d219bb589",
    "added_at": "2026-12-21",
    "keys": [
+    "fp:0d7e5a2d523aee2d",
     "fp:ddde01fdf3f64868",
     "t:57041edfdc409692",
+    "t:6b9ee2f68009fb46",
     "x:2134273684814569653"
    ],
    "mode": "full",
@@ -61645,13 +61653,18 @@
    "title_en": "NBA Arena Broadcast Dance Cam Selfie Reference (Full Prompt)",
    "original_url": "https://x.com/techhalla/status/2134273684814569653",
    "video_url": "https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-79-techhalla-a54008f13921.webp",
-   "poster_url": null,
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2134273008353026048/img/RIb41IJn3hv_WyYt.jpg",
    "model": "Muse Video 2",
    "duration": "30s",
    "ratio": "16:9",
-   "image": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2134273008353026048/img/RIb41IJn3hv_WyYt.jpg",
    "category": "电影 / 剧情",
-   "also_in": [],
+   "also_in": [
+    {
+     "source": "joguray",
+     "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json"
+    }
+   ],
    "title_i18n": {
     "en": "NBA Live Court Big Screen Dancing Selfie Reference (Full Prompt)",
     "zh": "NBA 赛场直播大屏舞动镜头自拍参考（完整提示词）",
@@ -66114,7 +66127,9 @@
    "id": "5efcf1779a",
    "added_at": "2026-12-24",
    "keys": [
+    "fp:7f3aacd7c3e29fc4",
     "fp:c857141a1e83652e",
+    "t:331e70c5340f4a81",
     "t:c3ac095849847f96",
     "x:2135663948833685577"
    ],
@@ -66141,7 +66156,12 @@
    "ratio": null,
    "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/maxescu-685577.webp",
    "category": "动作 / 武打",
-   "also_in": [],
+   "also_in": [
+    {
+     "source": "joguray",
+     "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json"
+    }
+   ],
    "title_i18n": {
     "en": "Midjourney V9 → Muse Video 2: 25s Cinematic Monologue One-Shot (Tesseract Color Grading)",
     "zh": "Midjourney V9 → Muse Video 2：25 秒电影级独白一镜到底（Tesseract 调色）",
@@ -66486,6 +66506,7 @@
    "id": "38190c96f7",
    "added_at": "2026-12-25",
    "keys": [
+    "t:138b7b6eb90f2231",
     "t:603c94f6c63c7a7f",
     "x:2136197002346263020"
    ],
@@ -66512,7 +66533,12 @@
    "ratio": null,
    "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/benmildenhall-263020.webp",
    "category": "提示词工程",
-   "also_in": [],
+   "also_in": [
+    {
+     "source": "cheercheung",
+     "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json"
+    }
+   ],
    "title_i18n": {
     "en": "NeRF Core Author Orange Peeling Test: Muse Video 2 (54.6s / $0.80) vs Codex + Blender (8.4h / $315)",
     "zh": "NeRF 核心作者实测剥橘子：Muse Video 2（54.6 秒 / $0.80）对比 Codex + Blender（8.4 小时 / $315）",
@@ -66650,6 +66676,8 @@
    "id": "7cfeec75bd",
    "added_at": "2026-12-25",
    "keys": [
+    "fp:06014f28c514cc79",
+    "t:4c7d8f3a69202770",
     "t:b7a842891d23106e",
     "x:2136196531946684738"
    ],
@@ -66676,7 +66704,12 @@
    "ratio": null,
    "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/kentherogers-684738.webp",
    "category": "动作 / 武打",
-   "also_in": [],
+   "also_in": [
+    {
+     "source": "cheercheung",
+     "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json"
+    }
+   ],
    "title_i18n": {
     "en": "56s American TV show 'The Office' style Christmas mockumentary (Directed by Astra 6.3 + MCP)",
     "zh": "56 秒美剧《办公室》风圣诞伪纪录片（Astra 6.3 + MCP 执导）",
@@ -66732,6 +66765,8 @@
    "id": "a0d84ab105",
    "added_at": "2026-12-25",
    "keys": [
+    "fp:bf693d71431ae292",
+    "t:02d038da3c5b07a3",
     "t:ec893440465f53c3",
     "x:2136197678543355995"
    ],
@@ -66758,7 +66793,12 @@
    "ratio": null,
    "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/leogabrielny-355995.webp",
    "category": "UGC / 生活",
-   "also_in": [],
+   "also_in": [
+    {
+     "source": "cheercheung",
+     "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json"
+    }
+   ],
    "title_i18n": {
     "en": "Three-model 15s side-by-side script discipline test: Wan 3.0 vs Kling 4.0 vs Muse Video 2",
     "zh": "三模型 15 秒同屏脚本纪律实测：Wan 3.0 vs Kling 4.0 vs Muse Video 2",
@@ -68054,8 +68094,10 @@
    "id": "1359ff0e45",
    "added_at": "2026-12-28",
    "keys": [
+    "fp:d2b03a4ab0a58a19",
     "fp:f1be6b802672aaf2",
     "t:6919883f6d56c726",
+    "t:adc975859137c30b",
     "x:2137366423995658630"
    ],
    "mode": "full",
@@ -68081,7 +68123,12 @@
    "ratio": null,
    "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/lopez_gillopez-658630.webp",
    "category": "动作 / 武打",
-   "also_in": []
+   "also_in": [
+    {
+     "source": "joguray",
+     "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json"
+    }
+   ]
   },
   {
    "id": "47731bda8c",
@@ -68592,7 +68639,7 @@
    "title_zh": "深夜困倦嗓音演绎",
    "title_en": "Sleepy late-night voice delivery",
    "original_url": "https://x.com/kumo0x/status/2136122522491814223",
-   "video_url": null,
+   "video_url": "https://video.twimg.com/amplify_video/2136118580055830528/vid/avc1/1280x720/OX03VJlCAkpnW9pW.mp4?tag=29",
    "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2136122444551118848/img/OQhCj3pQp8v8Hj9k?format=webp&name=medium",
    "model": "Muse Video 2",
    "duration": null,
@@ -68734,7 +68781,9 @@
    "added_at": "2026-12-29",
    "keys": [
     "fp:1e2cb475fd645f60",
+    "fp:54ca410f52b85051",
     "t:17551e26425125b8",
+    "t:a6c6e8a0fd211df4",
     "x:2137704371106599318"
    ],
    "mode": "full",
@@ -68760,7 +68809,12 @@
    "ratio": null,
    "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/morningfznl1-599318.webp",
    "category": "动作 / 武打",
-   "also_in": []
+   "also_in": [
+    {
+     "source": "joguray",
+     "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json"
+    }
+   ]
   },
   {
    "id": "295775d31f",
@@ -69894,7 +69948,9 @@
    "added_at": "2026-12-30",
    "keys": [
     "fp:15e50842eb3cc686",
+    "fp:30118ae77005e5a2",
     "t:5c9789b09cf5dc1d",
+    "t:6870fb8bb267ade0",
     "x:2138024168142623101"
    ],
    "mode": "full",
@@ -69920,7 +69976,12 @@
    "ratio": null,
    "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/maxescu-623101.webp",
    "category": "动作 / 武打",
-   "also_in": []
+   "also_in": [
+    {
+     "source": "joguray",
+     "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json"
+    }
+   ]
   },
   {
    "id": "80b2a6fb99",
@@ -70248,7 +70309,9 @@
    "id": "1ae997b927",
    "added_at": "2026-12-31",
    "keys": [
+    "fp:b3b21eb487039b11",
     "t:6decd3ed1ca87d61",
+    "t:cf65a964fe0886dc",
     "x:2138381554326065447"
    ],
    "mode": "full",
@@ -70274,7 +70337,12 @@
    "ratio": null,
    "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/mikewty-065447.webp",
    "category": "角色 / 一致性",
-   "also_in": []
+   "also_in": [
+    {
+     "source": "joguray",
+     "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json"
+    }
+   ]
   },
   {
    "id": "1b3735669a",
@@ -70474,7 +70542,9 @@
    "added_at": "2026-12-31",
    "keys": [
     "fp:7ec8a5e4c3993795",
+    "fp:ad1b0af61a030091",
     "t:2aaee3c6fc5fe86f",
+    "t:8ac84bc66be64038",
     "x:2138374178398998896"
    ],
    "mode": "full",
@@ -70500,7 +70570,12 @@
    "ratio": null,
    "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/chrisonss-998896.webp",
    "category": "动作 / 武打",
-   "also_in": []
+   "also_in": [
+    {
+     "source": "joguray",
+     "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json"
+    }
+   ]
   },
   {
    "id": "75bb1b1129",
@@ -70757,6 +70832,2209 @@
    "ratio": null,
    "image": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/soundsof_echoes-353200.webp",
    "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "034258a9a7",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:bff09db7ae2d31cd",
+    "t:773abfbf54cca705",
+    "x:2138979894260650276"
+   ],
+   "mode": "full",
+   "prompt": "serene mountain valley at dawn, clouds gliding over sunlit ridges, winding river below, steady cinematic pan",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@KeaMorganink",
+    "url": "https://x.com/KeaMorganink"
+   },
+   "title": "晨雾山谷，沿河缓摇的长镜头",
+   "title_zh": "晨雾山谷，沿河缓摇的长镜头",
+   "title_en": "A slow pan across a mountain valley at dawn",
+   "original_url": "https://x.com/KeaMorganink/status/2138979894260650276",
+   "video_url": "https://video.twimg.com/amplify_video/2138979751503253505/vid/avc1/1280x720/nNHdU7JEyXHR1Nqw.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2138979751503253505/img/a3XMxedm_g_FHJEt.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2138979751503253505/img/a3XMxedm_g_FHJEt.jpg",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "0b57c87b36",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:4108eab18743fc81",
+    "t:104ceaebf4b8287a",
+    "x:2136708075759513707"
+   ],
+   "mode": "full",
+   "prompt": "Create a 12-second, 16:9 ultra-photorealistic HEIS luxury eyewear commercial following all shots in chronological order. Preserve the exact model identity, black leather jacket, sculptural chrome sunglasses, amber lenses and openwork temples. Begin with the model thrusting the sunglasses toward the camera, rotating them through dramatic angles, followed by extreme macro shots of chrome details, hinges and amber reflections. She puts on the sunglasses, transitions into a black studio, performs confident fashion poses, sharp head turns and elegant hair movements. Orbit around her profile as she lowers the glasses and looks directly at the camera.",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@rovvmut_",
+    "url": "https://x.com/rovvmut_"
+   },
+   "title": "眼镜广告，从铬金属微距推向琥珀镜片（节选）",
+   "title_zh": "眼镜广告，从铬金属微距推向琥珀镜片（节选）",
+   "title_en": "Eyewear commercial, chrome to amber glass (excerpt)",
+   "original_url": "https://x.com/rovvmut_/status/2136708075759513707",
+   "video_url": "https://video.twimg.com/amplify_video/2136708035192229889/vid/avc1/1280x720/KB7GI4z1SiI8tbn7.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/media/Haccqo_bYAAPyf8.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/media/Haccqo_bYAAPyf8.jpg",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "0c8bf07e62",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:ab3dd51fc33d828c",
+    "t:8c1b30b33d6995db",
+    "x:2136046733453033928"
+   ],
+   "mode": "full",
+   "prompt": "0秒から1.6秒。添付の超広角そのまま、弦の奥に大きな顔。出だしの0.1秒からピックを弦に当て、指板の指が手前から一気にボディ側へスライド。カメラも弦をなぞって指と一緒に奥へ加速、1秒以内に真剣な瞳を捉える。\n\n1.6〜3.2秒。ピック側の手元の超アップに切る。支点は手首、赤いピックで素早い3連のオルタネイト。弦が震え、照明が反射。\n\n3.2〜5.6秒。背中越しに一面の金色の客席。腰を落ち着けたままギターのネックを斜め上に持ち上げ、カメラが側面から顔へ回り込む。高音のチョーキングで扇状にライトが開く。三つ編みが風を切る。\n\n5.6〜8秒。指板と顔の寄り。同じ指先で弦を揺らしビブラート。指先を追っていた目が上がりこちらを捉えて一瞬だけ自信たっぷりにニヤッ。最後に弦をミュート、音と同時にカメラ停止。",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@hapinyanlab",
+    "url": "https://x.com/hapinyanlab"
+   },
+   "title": "摇滚舞台，镜头穿过琴弦看向人物（节选）",
+   "title_zh": "摇滚舞台，镜头穿过琴弦看向人物（节选）",
+   "title_en": "Looking through guitar strings on stage (excerpt)",
+   "original_url": "https://x.com/hapinyanlab/status/2136046733453033928",
+   "video_url": "https://video.twimg.com/amplify_video/2134638164463718400/vid/avc1/720x960/hVEG2SVceKyb38xN.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2134638164463718400/img/mbv9AbwDn5Ls4g3m.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2134638164463718400/img/mbv9AbwDn5Ls4g3m.jpg",
+   "category": "角色 / 一致性",
+   "also_in": []
+  },
+  {
+   "id": "169e8f51d0",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:912f086d28c00ef9",
+    "t:eb8a508d36fa1685",
+    "x:2137858667898945994"
+   ],
+   "mode": "full",
+   "prompt": "0〜1.5秒。いきなり画面いっぱいにこちらを覗く大きな目。両手をエプロンの前で重ねてぺこっとお辞儀。カメラは高速で真上に上がり、こちらを見上げる笑顔と広がるフリル。\n1.5〜3秒。床の高さから茶色いストラップ靴が右左とリズムを踏み、エプロンの裾が跳ねる。\n3〜5.5秒。腰の高さで全身、両手を横に大きく広げて軽く跳ね、そのまま一回転。後ろの白い大きな蝶結びをかすめて正面に回り込む。\n5.5〜8秒。ほとこが両手の指でひとつのハートを作ってカメラに差し出す。ハートの奥の笑顔にピントが移り、片目でウインク。鈴とピアノ、弾むウッドベースのスウィング120BPM。ドアベル、靴音、最後のキラッを拍に合わせる。",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@hapinyanlab",
+    "url": "https://x.com/hapinyanlab"
+   },
+   "title": "甜品店迎客，鞠躬与手势连拍（节选）",
+   "title_zh": "甜品店迎客，鞠躬与手势连拍（节选）",
+   "title_en": "Café greeting with a bow and hand heart (excerpt)",
+   "original_url": "https://x.com/hapinyanlab/status/2137858667898945994",
+   "video_url": "https://video.twimg.com/amplify_video/2137492305833771008/vid/avc1/720x960/-Xu5yoJRNrNkB3hp.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2137492305833771008/img/52FJVYFN_d_FWpL1.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2137492305833771008/img/52FJVYFN_d_FWpL1.jpg",
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "1d5f358bf5",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:712eca90b08bd8db",
+    "t:8f21e55614888b03",
+    "x:2138684106485444786"
+   ],
+   "mode": "full",
+   "prompt": "Preserve her exact facial identity, warm olive complexion, expressive dark brown eyes, long copper-auburn wavy hair loosely clipped back, and fitted black spaghetti-strap dress. Maintain the same bathroom environment, sage-green ceramic tiles, open wooden door, white sink and everyday toiletries visible in the reference image.\n\nThe phone is propped horizontally beside the bathroom sink, slightly below eye level. The camera remains completely stationary throughout the video. She naturally moves closer to and farther away from the lens. Use realistic smartphone wide-angle perspective, natural indoor lighting, slightly uneven exposure, visible skin pores, subtle facial imperfections, individual flyaway hairs and gentle sensor noise. Keep the background naturally sharp and clearly visible. Everything should feel candid, ordinary and unstaged.\n\nShe speaks directly to the camera in natural conversational American English, with a warm, slightly husky young adult female voice. Her personality is effortlessly confident, subtly sarcastic and playfully self-aware. She sounds like she's casually talking to a close friend, with natural breathing, spontaneous micro-expressions and understated humor.",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@heyitskevinai",
+    "url": "https://x.com/heyitskevinai"
+   },
+   "title": "洗手池旁的固定机位，边准备边口播（节选）",
+   "title_zh": "洗手池旁的固定机位，边准备边口播（节选）",
+   "title_en": "Fixed phone framing at a bathroom sink (excerpt)",
+   "original_url": "https://x.com/heyitskevinai/status/2138684106485444786",
+   "video_url": "https://video.twimg.com/amplify_video/2138650894908694528/vid/avc1/1280x720/BsqcrbcICZ5s9I40.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2138650894908694528/img/2dvoACQ1OdEgqs1E.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2138650894908694528/img/2dvoACQ1OdEgqs1E.jpg",
+   "category": "角色 / 一致性",
+   "also_in": []
+  },
+  {
+   "id": "20c40c1d83",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:b4a6dfa9bc1272da",
+    "t:4bf5cf2757f2ba72",
+    "x:2135913641308533099"
+   ],
+   "mode": "full",
+   "prompt": "【镜头与构成】港湾小镇木码头全景人物居中、海港城灯塔条纹飞艇占背景；靴子特写占下半屏木码头；面部特写脸占满屏；戳脸特写手指占右半屏。\n【骨架姿态链】托腮挥手、靴子踏木码头、抱胸比心、剪刀手、眼部极近眨眼、转圈裙摆飞扬、戳脸特写、双手合十收尾。双手逐镜登记位置，斗篷发丝带惯性。动作压重拍2.0、2.9、4.6、5.5、7.2、8.1、9.0、9.4、10.3、10.7、11.6、13.3秒。\n【空间背景与色卡】治愈系港湾小镇木码头、海港城、灯塔、条纹飞艇、蓝天白云。色卡主天蓝与奶油黄、辅红斗篷、点缀深绿裙、高光阳光。氛围：童话插画活过来的治愈冒险。\n【镜头卡点与转场】约12镜硬切，切点1.8、2.5、4.0、5.3、6.5、7.5、10.0、10.3、10.7、10.9、11.2、11.5秒。转场全硬切。\n【时间轴】0-4秒托腮挥手接靴子特写；4-7.5秒抱胸比心剪刀手；7.5-11.5秒眼部极近接转圈裙摆；11.5-15秒戳脸特写接双手合十收尾。\n【表情三层】眼神直视眨眼；嘴角半幅上扬；呼吸肩头起伏呆毛轻晃。只写肌肉动作。",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@sandmrk",
+    "url": "https://x.com/sandmrk"
+   },
+   "title": "水彩港湾，灯塔与飞艇的十二镜（节选）",
+   "title_zh": "水彩港湾，灯塔与飞艇的十二镜（节选）",
+   "title_en": "Watercolor harbor with a lighthouse and airship (excerpt)",
+   "original_url": "https://x.com/sandmrk/status/2135913641308533099",
+   "video_url": "https://video.twimg.com/amplify_video/2135913590431604736/vid/avc1/768x960/nxz-FUdSnJnYPfeF.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2135913590431604736/img/TG3EuXnbCyhXhkCA.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2135913590431604736/img/TG3EuXnbCyhXhkCA.jpg",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "2cab4e147e",
+   "added_at": "2027-01-02",
+   "keys": [
+    "t:985da3549f77a2ec",
+    "x:2136411213538181535"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/petrroyce"
+   },
+   "title": "Santa on the night shift",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/petrroyce/status/2136411213538181535",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "2cc9613dab",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:3de5a41001865aa4",
+    "t:8f7e982eaa1db180",
+    "x:2138945833144066307"
+   ],
+   "mode": "full",
+   "prompt": "縦3:4、720×960、8秒。音声付き。オリジナルの劇場版手描き2Dアニメの短いMV。ほとこ一人。丸い頬、大きく開いた茶色い瞳、栗色の前髪と本人の右肩の太い三つ編み一本、毛先の小さな赤いリボン、3頭身。各カットで人物が自分から生き生きと動き、視線、口元、指先、髪や服のなびきも丁寧に作画。設定画や分割画面を出さず最初の1コマから本編。曲と動きのアクセントを同期。曲はこの映像のために新規作曲。既存の曲・歌詞・セリフ、舌出し、字幕、ロゴ、暗転はなし。\n\n06_Hitsuji　未年の初踊り。06_Hitsujiを冒頭の絵と衣装、Faceを顔だけの資料に。白いふわふわの羊の角付きフードにたれ耳、白梅の朱赤い振袖に金帯と翡翠の帯締め、白ミトン。光の透ける手描きアニメ、金屏風、畳に差し込む朝日。羊の耳、ミトン、袖に少しずつ時間差がある柔らかなダンス。\n0〜2秒。絵の笑顔のまま左右に小さく弾みながら、頬に添えたミトンを交互に前に押し出し、首をかしげる。両耳が遅れてぴょこんと跳ねる。\n2〜4秒。正面から足先までの全身。両腕を開き草履でちょこちょこと右、左、片足をひょいと上げてバランスをとる。長い両袖が大きく揺れる。\n4〜6秒。足元から顔までカメラが上がり、小さく一回転、朱と金の袖がふわっとレンズを払う。\n6〜8秒。正面に戻りミトンを合わせて新年のお辞儀。耳が前へぱたん。ぱっと顔を上げ、カメラを見てにっこり。軽やかな和風ポップス120BPM。琴、笛、弾む小鼓と鈴。最後のお辞儀で一拍止めて笑顔で決める。",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@hapinyanlab",
+    "url": "https://x.com/hapinyanlab"
+   },
+   "title": "新年振袖舞，羊耳和袖摆的时间差（节选）",
+   "title_zh": "新年振袖舞，羊耳和袖摆的时间差（节选）",
+   "title_en": "New Year dance with delayed ear and sleeve motion (excerpt)",
+   "original_url": "https://x.com/hapinyanlab/status/2138945833144066307",
+   "video_url": "https://video.twimg.com/amplify_video/2136435332627464192/vid/avc1/720x960/E8aXsQXnTwEm2TW6.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2136435332627464192/img/lv8cf2TThOn2S5PH.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2136435332627464192/img/lv8cf2TThOn2S5PH.jpg",
+   "category": "角色 / 一致性",
+   "also_in": []
+  },
+  {
+   "id": "2dfdb5be54",
+   "added_at": "2027-01-02",
+   "keys": [
+    "t:26a49bc70221c4af",
+    "x:2136404876850811311"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/n_gti"
+   },
+   "title": "Cocoa and a guitar by the Christmas tree",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/n_gti/status/2136404876850811311",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "30ae7758ca",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:ef0791d36f242eac",
+    "t:6c2d7bb458d5a78b",
+    "x:2137496279643029878"
+   ],
+   "mode": "full",
+   "prompt": "0〜1.8秒。右手で弦を頬まで引き絞った添付画のまま、吐息が白く流れ、視線は的へ。カメラが矢に沿って鋭い瞳へすっと寄る。\n1.8〜3秒。弽をつけた右手と矢羽根の接写。息が止む。弦を放つと右手が耳の後ろへ抜け、矢が右へ飛び出す。一射だけ。\n3〜4.6秒。風を切る一本の矢を後方から追って白い庭を横断、黒い同心円の丸い弓道の的の中心に刺さる。矢羽が細かく震える。\n4.6〜8秒。引いた画で左手に長い和弓、左右に腕の伸びた残身。斜め前にカメラが回り、真剣な目がふっと和らぎ、小さく笑みがこぼれる。低い弦楽と琴、放つ直前は無音、弦音と的中音は鋭く、余韻に澄んだ琴。",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@hapinyanlab",
+    "url": "https://x.com/hapinyanlab"
+   },
+   "title": "冬日弓道，拉弦到命中的四个切点（节选）",
+   "title_zh": "冬日弓道，拉弦到命中的四个切点（节选）",
+   "title_en": "Winter archery, from draw to target (excerpt)",
+   "original_url": "https://x.com/hapinyanlab/status/2137496279643029878",
+   "video_url": "https://video.twimg.com/amplify_video/2136433926579347456/vid/avc1/720x960/2V2YGYZQ6eynavML.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2136433926579347456/img/dHjejib_9ElAAGS1.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2136433926579347456/img/dHjejib_9ElAAGS1.jpg",
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "361c018e8d",
+   "added_at": "2027-01-02",
+   "keys": [
+    "t:d8d6b04e8f363bf5",
+    "x:2136404095757959620"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/Picsart"
+   },
+   "title": "An ice dive and a crowded ski station",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/Picsart/status/2136404095757959620",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "广告 / 商业",
+   "also_in": []
+  },
+  {
+   "id": "36b77637fd",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:8f9c0d7250aafa53",
+    "t:feb6af197bee0772",
+    "x:2135691896152293712"
+   ],
+   "mode": "full",
+   "prompt": "0〜3秒：女性が画像2の赤いベルベットのサンタワンピース、サンタ帽、黒いロングブーツ姿。照れ笑いしながらカメラに手を振り、ノリノリで軽く跳ねる。3秒ちょうどに右手を顔の横に上げ、親指と中指をこすって指を鳴らす。\n3〜6秒：指を鳴らした瞬間、衣装が画像3の黒いベルベットのサンタワンピース、黒いサンタ帽、黒いロングブーツに一瞬で変わる。女性は自分の服を見て「どう？」という顔で笑い、その場でくるっと回って見せ、6秒ちょうどに指を鳴らす。",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@nukegala83",
+    "url": "https://x.com/nukegala83"
+   },
+   "title": "派对换装，响指落点对齐服装切换（节选）",
+   "title_zh": "派对换装，响指落点对齐服装切换（节选）",
+   "title_en": "Party outfits that change on a finger snap (excerpt)",
+   "original_url": "https://x.com/nukegala83/status/2135691896152293712",
+   "video_url": "https://video.twimg.com/amplify_video/2135665946601897986/vid/avc1/720x1280/rHmG2crNL0MJGxjP.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2135665946601897986/img/FCn08zwxw4vrmeC2.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2135665946601897986/img/FCn08zwxw4vrmeC2.jpg",
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "387a31e3ee",
+   "added_at": "2027-01-02",
+   "keys": [
+    "t:98e7b12df1083236",
+    "x:2136401223729492410"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/muse_to_nichijo"
+   },
+   "title": "A tiny carol singer with two handbells",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/muse_to_nichijo/status/2136401223729492410",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "音乐 / MV",
+   "also_in": []
+  },
+  {
+   "id": "39c92d5929",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:3b963e88ff02660f",
+    "t:04bf623595607c3e",
+    "x:2136492167023440221"
+   ],
+   "mode": "full",
+   "prompt": "a cinematic high end surf lifestyle commercial",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@KChap75151",
+    "url": "https://x.com/KChap75151"
+   },
+   "title": "冲浪生活方式广告，单图七词",
+   "title_zh": "冲浪生活方式广告，单图七词",
+   "title_en": "A surf commercial in seven words",
+   "original_url": "https://x.com/KChap75151/status/2136492167023440221",
+   "video_url": "https://video.twimg.com/amplify_video/2135001892933578752/vid/avc1/1280x720/_5B8K8a5IXyx8xnD.mp4?tag=14",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2135001892933578752/img/ksHgTSE8YKf4GBJy.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2135001892933578752/img/ksHgTSE8YKf4GBJy.jpg",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "39e867b16b",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:946837048856da55",
+    "t:3d6f89856ce706c8",
+    "x:2139083372236316701"
+   ],
+   "mode": "full",
+   "prompt": "She brings the opening of the milk jug directly to her lips, tilting the container upward while slightly raising her chin. She takes a casual drink while standing sideways, keeping her free arm relaxed beside her body. Include realistic swallowing movements, natural jaw positioning and believable contact between her lips and the jug opening. She gradually lowers the container.",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@chrisonss",
+    "url": "https://x.com/chrisonss"
+   },
+   "title": "厨房随拍，提壶喝奶时下巴和手的配合（节选）",
+   "title_zh": "厨房随拍，提壶喝奶时下巴和手的配合（节选）",
+   "title_en": "Kitchen selfie with a lifelike sip from a milk jug (excerpt)",
+   "original_url": "https://x.com/chrisonss/status/2139083372236316701",
+   "video_url": "https://video.twimg.com/amplify_video/2139082626136694785/vid/avc1/720x1280/I-HztETusUS81DVY.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2139082626136694785/img/stLr6iOl0O6uC7mc.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2139082626136694785/img/stLr6iOl0O6uC7mc.jpg",
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "3d75362a1f",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:971530eeaaf4c357",
+    "t:39b5ad3e6cd630f7",
+    "x:2136815660781150278"
+   ],
+   "mode": "full",
+   "prompt": "6.0-11.0 s: Standing sideways in full-body view with both hands gripping the iron club, she aligns cleanly to the white golf ball, makes a smooth athletic backswing, and executes one crisp full golf swing—striking the ball cleanly toward the white simulator net screen on the right with a balanced natural follow-through. Holding her finish for a beat as she watches the ball strike the right screen, she shows a satisfied closed-lip half-smile and slight playful raised eyebrow.",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@AJCreatesAI",
+    "url": "https://x.com/AJCreatesAI"
+   },
+   "title": "室内高尔夫，固定机位挥杆与收杆（节选）",
+   "title_zh": "室内高尔夫，固定机位挥杆与收杆（节选）",
+   "title_en": "Indoor golf swing from a locked tripod (excerpt)",
+   "original_url": "https://x.com/AJCreatesAI/status/2136815660781150278",
+   "video_url": "https://video.twimg.com/amplify_video/2136814314753544192/vid/avc1/720x1280/Exr4SNuEebV4s8sl.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2136814314753544192/img/3MjNSgMQdwRAhNg8.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2136814314753544192/img/3MjNSgMQdwRAhNg8.jpg",
+   "category": "音乐 / MV",
+   "also_in": []
+  },
+  {
+   "id": "45281a1154",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:77c2957e53bdeb11",
+    "t:8fa189fc2aa332df",
+    "x:2135672033287512496"
+   ],
+   "mode": "full",
+   "prompt": "场景：纯蓝天背景，柔光洒在头发和脸上，空气里漂浮细小光尘，整体淡蓝柔光氛围感。\n【镜头空间路线，一镜到底无剪切】镜头在她面前约0.35米、与眼睛同高，面部极近特写脸占画面80%铺满，极慢推近加极轻微手持呼吸晃动，她右手托腮肘部固定，步摇流苏随呼吸极轻晃动，空间关系恒定。\n【动作与表情三层】0-3秒她平静直视镜头，视线先躲开再看回来，眼睑半垂，嘴角极轻抿动；3-6秒她微微嘟嘴，眉头极轻蹙起，托腮手指轻压脸颊肉，呼吸可见肩头起伏；6-10秒她嘴角半幅上扬一侧先动，浅笑加深，眨眼放慢，碎发被微风吹动，最后一帧定格浅笑。动作连续到最后一帧仍微动。\n【声音】微风声、远处鸟鸣、轻柔古琴单音，无人声。",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@sandmrk",
+    "url": "https://x.com/sandmrk"
+   },
+   "title": "古风托腮特写，眼神与嘴角的三层变化（节选）",
+   "title_zh": "古风托腮特写，眼神与嘴角的三层变化（节选）",
+   "title_en": "A ten-second smile in extreme close-up (excerpt)",
+   "original_url": "https://x.com/sandmrk/status/2135672033287512496",
+   "video_url": "https://video.twimg.com/amplify_video/2135672001876635648/vid/avc1/720x1280/fZ5DFxmw_aWu8h1W.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2135672001876635648/img/AzdIu9Gp4voEOrH-.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2135672001876635648/img/AzdIu9Gp4voEOrH-.jpg",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "4731e0a153",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:9da45d7c2549af32",
+    "t:0215f246f20b32ed",
+    "t:952c669651b3abc3",
+    "x:2136409117220810860"
+   ],
+   "mode": "full",
+   "prompt": "0.00–1.50秒 いきなり車窓をいっぱいに覆う青い巨大なクジラの黒い濡れた片目の超アップ。前景右下に窓の内側で見つめるほとこの丸い横顔。目と顔が同じ大きさ。クジラがまばたき、ガラスにほとこの顔がうっすら反射。ほとこの目が丸くなる。\n\n1.50–3.5秒 CUT 車内の通路から見たミディアム。大きな一枚窓の外をクジラの白い長い胸びれが低空の雲を切りながら滑らかに通過。ほとこは窓に手のひらを当てて見上げる。きらきらと顔に動く反射光。\n\n3.50–6.5秒 CUT 雲の上の壮大な空撮。金色の光を受ける赤いレトロな列車が細い高架橋を走り、すぐ隣にその何倍も大きい一頭のザトウクジラの全身が雲からせり上がり空中を並走する。幅広い尾から雲の飛沫。カメラは列車と一緒に前進。\n\n6.50–8.0秒 CUT 車窓の外からほとこの正面へ。ガラスに映り込む大きな尾が上に抜けて、目を輝かせたほとこの笑顔が現れる。",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@hapinyanlab",
+    "url": "https://x.com/hapinyanlab"
+   },
+   "title": "云海列车，车窗近景切向巨鲸航拍（节选）",
+   "title_zh": "云海列车，车窗近景切向巨鲸航拍（节选）",
+   "title_en": "A sky train passes a cloud whale (excerpt)",
+   "original_url": "https://x.com/hapinyanlab/status/2136409117220810860",
+   "video_url": "https://video.twimg.com/amplify_video/2134638171128541184/vid/avc1/720x960/TVGgikhs13wk7z4i.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2134638171128541184/img/qMlbPp_lR_1SZr6K.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2134638171128541184/img/qMlbPp_lR_1SZr6K.jpg",
+   "category": "其他案例",
+   "also_in": [
+    {
+     "source": "cheercheung",
+     "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json"
+    }
+   ]
+  },
+  {
+   "id": "47fd7fcb93",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:c9a4d330d2d683c5",
+    "t:6b6f835967a1606f",
+    "x:2138960932424544423"
+   ],
+   "mode": "full",
+   "prompt": "生成一条10秒横屏16:9电影感写实视频，单个镜头全程不切镜，{景别}：\n{身份锁定句 / 无人}，{地点环境}，{一个具体动作}，{主色}，\n机位静止环境在动：{动的元素，如经幡/湖水/人群/风}，{季节光线}，\n绝不换脸，无字幕无文字无水印，只有自然环境音。\n身份锁定句（露脸镜每镜原样重复）：\n参考图同一位{年龄}岁女生，同一张脸，{发型}，身高{身高}高挑，\n穿{标志穿搭}，无墨镜无头饰无帽子",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@nima2qisi2",
+    "url": "https://x.com/nima2qisi2"
+   },
+   "title": "仙本那旅行短片，23 镜通用公式（节选）",
+   "title_zh": "仙本那旅行短片，23 镜通用公式（节选）",
+   "title_en": "Semporna travel film, a 23-shot template (excerpt)",
+   "original_url": "https://x.com/nima2qisi2/status/2138960932424544423",
+   "video_url": "https://video.twimg.com/amplify_video/2138252373156147200/vid/avc1/2560x1440/ErTvSeQyaEhGrc4A.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2138252373156147200/img/o7lAl6e4M_pCVVUe.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2138252373156147200/img/o7lAl6e4M_pCVVUe.jpg",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "4a7114fa7d",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:4aef5a6acb2660db",
+    "t:d1eeb07018b1a4b3",
+    "x:2135469357933445389"
+   ],
+   "mode": "full",
+   "prompt": "Image 1 is a frame from a science-fiction feature film. Make the 25-second scene it belongs to, beginning on the exact frame of Image 1 and keeping its people, faces, clothes, place, light and colour. One single continuous shot with no cuts: a very slow push from the frame of Image 1 toward the daughter, the old man's profile soft in the foreground. A clinic that copies a dying mind into storage. The electrodes on the old man's head are recording his memory; his daughter has just been told the machine is full. Spoken lines: He, eyes closed: \"How far did they get?\" She: \"Up to when you were thirty.\" He: \"That's before you were born.\" She: \"I know, Dad.\" He: \"Then tell them to keep going.\" She: \"It's full.\" A long pause. He opens his eyes and finds her: \"Then take out the war. Make room. Put you in.\"",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@maxescu",
+    "url": "https://x.com/maxescu"
+   },
+   "title": "记忆诊所，父女对话与前景虚焦（节选）",
+   "title_zh": "记忆诊所，父女对话与前景虚焦（节选）",
+   "title_en": "A memory clinic with no storage left (excerpt)",
+   "original_url": "https://x.com/maxescu/status/2135469357933445389",
+   "video_url": "https://video.twimg.com/amplify_video/2135469239288868865/vid/avc1/1280x1440/qmgmztyDayiazyzD.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2135469239288868865/img/1eeujDb54qmZ9XGt.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2135469239288868865/img/1eeujDb54qmZ9XGt.jpg",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "4a9c659df7",
+   "added_at": "2027-01-02",
+   "keys": [
+    "t:b4730d76a623e86e",
+    "x:2136414825240822009"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/amurobaka"
+   },
+   "title": "A top hat, a rooftop and a night flight",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/amurobaka/status/2136414825240822009",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "5049961ec3",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:829c90070907d3a0",
+    "t:fe31d5cb007ce484",
+    "x:2135356051633405995"
+   ],
+   "mode": "full",
+   "prompt": "ACTIVE REFERENCES\n\n@image1 — Man seated screen left. Use the left portrait for his exact facial identity, including when he turns toward the woman. Preserve his wavy brown hair, hazel eyes, natural skin imperfections and the moustache and uneven stubble visible in the reference. Use the outfit panels for his washed slate-blue oversized T-shirt and jeans.\n\n@image2 — Woman seated screen right. Preserve her exact facial identity, freckles, green-hazel eyes, chestnut hair, gold earrings, burgundy sleeveless top and dark jeans.\n\n@image3 — Match the parked car interior, charcoal fabric seats, partially visible rearview mirror, dashboard perspective, exterior parking area and daylight direction.\n\n@image4 — Match the printed cardboard pizza box, grease-stained parchment, pepperoni pizza and two dipping sauces. Keep the orange sauce on screen left and the white sauce on screen right.\n\nUse the character sheets for identity and wardrobe. Light both characters according to their positions in the car. Compose one full-screen, photorealistic live-action frame throughout.\n\nFIRST FRAME AND BLOCKING\n\nOpen mid-action. The woman leans forward from the passenger seat on screen right, using her right hand to adjust the recording iPhone where it rests against the dashboard. Her face is closer to the lens and slightly cropped. She concentrates on the phone screen as her fingertips briefly cover the upper-right corner of the frame.\n\nThe man is already reclined comfortably on screen left, eyes down, quietly chewing pizza and ignoring the recording. His partly eaten pepperoni slice is in his right hand below chest level.\n\nThe closed pizza box rests securely across their inner thighs in the lower foreground. One remaining slice lies on the grease-stained parchment on top of the box. Both sauce containers are visible and stay in place. Keep the man screen left and the woman screen right for the entire video.",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@VibloAI",
+    "url": "https://x.com/VibloAI"
+   },
+   "title": "停车场双人对白，座位与披萨盒的调度（节选）",
+   "title_zh": "停车场双人对白，座位与披萨盒的调度（节选）",
+   "title_en": "Parked car dialogue, two seats and a pizza box (excerpt)",
+   "original_url": "https://x.com/VibloAI/status/2135356051633405995",
+   "video_url": "https://video.twimg.com/ext_tw_video/2135356023133077504/pu/vid/avc1/720x1280/bq_BygKKuaZRIdjf.mp4?tag=12",
+   "poster_url": "https://pbs.twimg.com/ext_tw_video_thumb/2135356023133077504/pu/img/3-yszK_vqnLJ9Aus.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/ext_tw_video_thumb/2135356023133077504/pu/img/3-yszK_vqnLJ9Aus.jpg",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "53796d1aa8",
+   "added_at": "2027-01-02",
+   "keys": [
+    "t:d59c0f5d90791af2",
+    "x:2136199557889552555"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/AIMevzulari"
+   },
+   "title": "A street football game comes right up to the lens",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/AIMevzulari/status/2136199557889552555",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "5567cf335e",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:2285ea861a0cb76a",
+    "t:b84a19f1b45e338c",
+    "x:2138282622618886173"
+   ],
+   "mode": "full",
+   "prompt": "{image1} vertical 9:16 phone on the sink, white tiled bathroom with a glass shower and a hanging towel, adult woman with long black hair half-up, tan skin, curvy figure, baby-blue crop tee and matching seamless leggings\n0-2s: she looks down and starts a small hip sway\n2-5s: arm rolls across her chest, lip-syncing, eyes on the lens\n5-7s: shimmies her shoulders and smirks",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@entyper",
+    "url": "https://x.com/entyper"
+   },
+   "title": "洗手台固定镜头，肩部与手臂节拍",
+   "title_zh": "洗手台固定镜头，肩部与手臂节拍",
+   "title_en": "Sink-side camera, shoulder and arm rhythm",
+   "original_url": "https://x.com/entyper/status/2138282622618886173",
+   "video_url": "https://video.twimg.com/amplify_video/2137464658273464320/vid/avc1/576x956/qy0beMKBFK81ZwNG.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2137464658273464320/img/FG-kZh0XdXFO9krx.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2137464658273464320/img/FG-kZh0XdXFO9krx.jpg",
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "56aadcd9ed",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:783d7d56693a0472",
+    "t:0245a3ddad060ab5",
+    "x:2138221060545991146"
+   ],
+   "mode": "full",
+   "prompt": "0〜1.6秒　最初の絵の床から即座に蹴り出していた右足を引き、左右のキックアウトを交互に二発。床すれすれ、レンズの前で靴底が素早く入れ替わる。引いて全身を入れる。\n1.6〜3.2秒　斜め前の全身広角。片手を軸に伸ばした脚を低く一周させ、もう片方の足が跳び越す。靴の先に一筋の光が走る。勢いで起き上がり両足を開いて着地、肩をガッと止める。\n3.2〜4.8秒　正面から体全体。胸の前で両腕をクロス、一気に左右に振り切り、軸足を入れ替えスパッと鋭いクロスステップを2回。スネアで右肘を直角に引き、顎を落として一瞬だけ静止。\n4.8〜6.4秒　重低音のドロップ。腰を深く落として手を突き、回し蹴りのように片脚を床すれすれに大きく払う。カメラが赤い靴を追って床から回り込む。\n6.4〜8秒　鋭い一発で冒頭の片手キックアウトに急停止、全身をピタッとフリーズ。余韻で袖と三つ編みが落ちる。挑む目に急接近、片方の口角が上がる瞬間に曲を切る。",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@hapinyanlab",
+    "url": "https://x.com/hapinyanlab"
+   },
+   "title": "街舞定格，贴地机位与鞋底透视（节选）",
+   "title_zh": "街舞定格，贴地机位与鞋底透视（节选）",
+   "title_en": "Floor-level breakdance freeze (excerpt)",
+   "original_url": "https://x.com/hapinyanlab/status/2138221060545991146",
+   "video_url": "https://video.twimg.com/amplify_video/2136434873988677632/vid/avc1/720x960/BjSmW-zalN_ezYdU.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2136434873988677632/img/4kXPWgdVBZ2bgcjl.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2136434873988677632/img/4kXPWgdVBZ2bgcjl.jpg",
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "57c3bb44ac",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:8094d8d6faac57be",
+    "t:ebb22ff6dd425186",
+    "x:2138479631296807417"
+   ],
+   "mode": "full",
+   "prompt": "参照画像の怪物の動画。カットなしのワンテイク。\n\n0〜3秒：床に黒いネバネバの水たまりが広がり、その中心から怪物が湧き上がって、全身が現れる。\n3〜7秒：怪物が細い脚で這いながら一周回り、全身を見せる。\n7〜9秒：カメラに向かって素早くせまり、口を大きく開けて、低く濁った声で鳴く。\n9〜12秒：体が溶けるように崩れて、黒いネバネバの水たまりに戻り、床に広がる。",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@sakisuta_",
+    "url": "https://x.com/sakisuta_"
+   },
+   "title": "黑色黏液怪，从水洼出现再融化",
+   "title_zh": "黑色黏液怪，从水洼出现再融化",
+   "title_en": "A tar creature rises and melts back into a puddle",
+   "original_url": "https://x.com/sakisuta_/status/2138479631296807417",
+   "video_url": "https://video.twimg.com/amplify_video/2138456246521057280/vid/avc1/1920x1080/g8yDYaW5VsF6M2tE.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2138456246521057280/img/ttRL-jAsDva1UY8d.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2138456246521057280/img/ttRL-jAsDva1UY8d.jpg",
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "585a0dfcc7",
+   "added_at": "2027-01-02",
+   "keys": [
+    "t:ac5690e33af00e68",
+    "x:2136404587783623066"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/NovaC2001"
+   },
+   "title": "One croissant, two café videos",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/NovaC2001/status/2136404587783623066",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "5a57a09424",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:769893acc68bc550",
+    "t:3842e6d26b49a44e",
+    "x:2136771506130858458"
+   ],
+   "mode": "full",
+   "prompt": "0〜1.35秒 帽子の内側から真上を見上げる超広角。黒い丸の縁のすぐ向こうに、大きな瞳でのぞき込むほとこの顔。観客が帽子の中にいる主観映像。画面下の手前に真っ白なピンクの内耳のウサギの長い耳が2本ぴょこん！彼女の鼻をくすぐる。\n\n1.35〜3.2秒 CUT 正面から胸上。ほとこが両手でつばを支える帽子からウサギが顔を出す。ふたりが目を合わせる。カメラは少し低く。\n\n3.2〜5.5秒 CUT 真横の寄り。ウサギが軽やかに飛び上がり、金の星屑が弧を描く。カメラもウサギを追って上へティルト。ほとこが目で追う。\n\n5.5〜8秒 CUT 正面ポートレート。ウサギがほとこの頭の上にふわっと着地して座り、耳が片方だけ倒れる。ほとこが上目遣いのあと、カメラ目線で得意げににっこり。帽子は胸の前。ピタッと音楽と同時に決める。",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@hapinyanlab",
+    "url": "https://x.com/hapinyanlab"
+   },
+   "title": "魔术帽里的意外，帽内仰拍到揭晓（节选）",
+   "title_zh": "魔术帽里的意外，帽内仰拍到揭晓（节选）",
+   "title_en": "A magic hat and an unexpected reveal (excerpt)",
+   "original_url": "https://x.com/hapinyanlab/status/2136771506130858458",
+   "video_url": "https://video.twimg.com/amplify_video/2134633018228973569/vid/avc1/720x960/UphGKDIAkKDbzBux.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2134633018228973569/img/J93p3hh4aPxP_M2K.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2134633018228973569/img/J93p3hh4aPxP_M2K.jpg",
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "5ad15d1af9",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:5e7c8f7531b1f598",
+    "t:f9a1fa09f4c93a44",
+    "x:2138621214969000283"
+   ],
+   "mode": "full",
+   "prompt": "【第一段开场 Prompt（0–16s · 多模态参考挂载 8 张灰底三视图 @Image1–@Image8｜9:16｜720p）】\nAn unguarded thirty seconds of real life, already unfolding as the clip starts. Candid vertical 9:16 handheld first-person POV footage filmed inside a bright, spacious modern Chinese living room decorated for Chinese New Year with festive red paper lanterns, red window cutouts, and a large red diamond Fu calligraphy poster on the clean white wall. Clean neutral-white realistic daytime indoor lighting from large bright windows (strictly no warm yellow filter, no sunset glow, no studio softbox, honest raw handheld camera texture with slight natural grain and authentic human movement). Strictly map the eight distinct young East Asian women standing in a neat gentle arc from LEFT to RIGHT to @Image1–@Image8—keep every face, hairstyle, hair color, and outfit 100% distinct and faithful throughout, never blend faces into twins, and never show any grey studio backdrop or split reference panels.\n0.0-2.5 s: First-person POV pushes open the bright living room double doors with a crisp click, stepping inside to reveal all eight distinct women standing in a gentle semicircle holding small rolled-up bright red paper greeting cards.\n2.5-16.5 s: Handheld POV glides close and pans steadily left to right in strict order. Whenever one woman speaks, all other visible women remain completely silent with mouths closed:\n- @Image1 snaps open \"暴富发财\", ONLY @Image1 says: \"祝你新年暴富！\"\n- @Image2 snaps open \"身强力壮\", ONLY @Image2 says: \"祝你身强力壮！\"\n- @Image3 snaps open \"一飞冲天\", ONLY @Image3 says: \"祝你一飞冲天！\"\n- @Image4 snaps open \"万事如意\", ONLY @Image4 says: \"祝你万事如意！\"\n- @Image5 snaps open \"心想事成\", ONLY @Image5 says: \"祝你心想事成！\"\n\n【第二段零接缝续拍 Prompt（16–31s · 切原生「视频续写」：上传前段末尾 5s 视频 + 挂载 @Image1–@Image8｜15s）】\nDirect seamless single-take continuation from the exact final frame, living room lighting, and continuous rightward handheld POV pan of the input video (zero cut, zero jump). Keep all eight distinct women 100% faithful to @Image1–@Image8 throughout.\n0.0-3.2 s: Continuing smoothly right from @Image5 smiling silently holding \"心想事成\", pan right onto @Image6; she snaps open \"日进斗金\" and ONLY @Image6 says ONCE: \"祝你日进斗金！\"\n3.2-6.4 s: Pan right onto @Image7; she snaps open \"鸿运当头\" (strictly write \"鸿\" with 氵 on the left) and ONLY @Image7 says ONCE: \"祝你鸿运当头！\"\n6.4-9.6 s: Pan right onto @Image8; she snaps open \"大吉大利\" and ONLY @Image8 says ONCE with crisp \"利\": \"祝你大吉大利！\"\n9.6-15.0 s: Pull straight back into a wide living room shot. ALL EIGHT distinct women gather into a balanced two-row staggered group so all 8 faces are clearly visible: front row of four (@Image1, @Image2, @Image5 with twin pigtails and glasses, @Image8), back row of four (@Image3, @Image4, @Image6, @Image7). Together they raise both hands in the traditional clasped-fist New Year salute (作揖抱拳) and chorus in energetic Mandarin unison: \"祝老板，新年快乐！\"\nLive sound: realistic room acoustics, crisp paper snaps, strict turn-taking Mandarin voices without overlap, energetic eight-voice chorus, distant firecrackers outside (\"噼里啪啦\"). Strictly NO background music, NO loud awkward laughter, no subtitles, no watermarks.",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@AJCreatesAI",
+    "url": "https://x.com/AJCreatesAI"
+   },
+   "title": "八人拜年，两段接拍与轮流对白",
+   "title_zh": "八人拜年，两段接拍与轮流对白",
+   "title_en": "Eight New Year greetings in two takes",
+   "original_url": "https://x.com/AJCreatesAI/status/2138621214969000283",
+   "video_url": "https://video.twimg.com/amplify_video/2138551409952030720/vid/avc1/720x1280/6WEwlUyXCf6CgesP.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2138551409952030720/img/XqpWrXu1N7dee9jB.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2138551409952030720/img/XqpWrXu1N7dee9jB.jpg",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "5d0d106d10",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:d330635a491d9120",
+    "t:54399ae594af0d55",
+    "x:2138352673774776819"
+   ],
+   "mode": "full",
+   "prompt": "0–1.8 s. You are already wearing the dress. Reach toward this phone. It lands slightly crooked with a soft tap. Check the corner of the screen, nudge it level, withdraw your hand. Two quick light steps back with spring in the second. A small audible breath before you talk.\n\n1.8–4.7 s. Let “Okay guys” come out bright and quick as your eyes lift to the lens. Grin because they caught you scrambling. A tiny hesitation on “think” as you look at the waist, let “I gained a little” run together, then drop a note and finish the t in “weight.” Check the fit for half a beat.\n\n4.7–7.2 s. Take a small breath, turn left toward the offscreen mirror and sweep your hair over your front shoulder. “I wore this” moves quickly, hang briefly on “like,” lift “two” with disbelief, stress “weeks” and fall on “ago.” By “ago” we see your upper back at a three-quarter angle, face in left profile. Leave your seam clear for half a second before reaching. Match the uncovered zipper in image 2. Your dress has been partly zipped since the beginning. One visible pull sits between the shoulder blades about a hand span below the neckline. The only opening is the narrow V of fabric ABOVE the slider, ending at the nape. Below the slider the seam is already joined to the waist.\n\n7.2–12.1 s. “Now the zipper’s stuck right here.” Quicken on “now,” slow to find it, let the k in “stuck” land. Left hand from below steadies the fabric a few inches below the slider. The left hand stays planted and never pulls the zipper. Right hand reaches over your right shoulder, away from your visible profile. A fingertip just misses, a small shoulder shimmy, then pinch the single tab at “here.” Pull it up a fraction until it snags. The cloth puckers and your chin tucks. A small laugh in the voiced “Oh,” quick lower “my God.” Ease the shoulder, keep the lower hand still and draw that same tab upwards to the nape. Hear a short fine rasp with that movement. The V gets progressively shorter above your moving hand. Only a joined seam remains behind it. The tab rests at the collar. Let go.",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@lopez_gillopez",
+    "url": "https://x.com/lopez_gillopez"
+   },
+   "title": "手机一镜到底，从摆歪机位到拉链卡住（节选）",
+   "title_zh": "手机一镜到底，从摆歪机位到拉链卡住（节选）",
+   "title_en": "One phone take, from a crooked frame to a stuck zipper (excerpt)",
+   "original_url": "https://x.com/lopez_gillopez/status/2138352673774776819",
+   "video_url": "https://video.twimg.com/amplify_video/2138307457105494016/vid/avc1/720x1280/VJ4DmBSSJ8i5eFcc.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2138307457105494016/img/3qj5Y-wyAEp_bGcl.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2138307457105494016/img/3qj5Y-wyAEp_bGcl.jpg",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "5e23f25080",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:5bf7bcaaf9a4ce72",
+    "t:0ed84c4cac2b0d2e",
+    "x:2138724958700462553"
+   ],
+   "mode": "full",
+   "prompt": "{image1} vertical 9:16 phone at chest height, dark metal elevator with warm ceiling light, adult woman with long curly black hair, pink sequin mini dress, small pink handbag\n0-1s: looks down and smiles\n1-3s: presses a button on the panel\n3-5s: turns to the lens, hands on her hips, big smile\n5-8s: the doors open, she walks out and the elevator stays empty",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@entyper",
+    "url": "https://x.com/entyper"
+   },
+   "title": "粉色亮片裙，电梯里的四拍动作",
+   "title_zh": "粉色亮片裙，电梯里的四拍动作",
+   "title_en": "Pink sequin dress in an elevator, four beats",
+   "original_url": "https://x.com/entyper/status/2138724958700462553",
+   "video_url": "https://video.twimg.com/amplify_video/2138282373443620864/vid/avc1/576x1024/YHESlhfipkMZB6xZ.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2138282373443620864/img/jewOWvj4SZxMhsxk.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2138282373443620864/img/jewOWvj4SZxMhsxk.jpg",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "6412a17c9b",
+   "added_at": "2027-01-02",
+   "keys": [
+    "t:3bc9c6b921a4946b",
+    "x:2136401568853528716"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/yume_suisho"
+   },
+   "title": "Santa delivers to the final boss",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/yume_suisho/status/2136401568853528716",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "697ae69d29",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:05884a4bc2739fa7",
+    "t:dee14f04f0bb51e0",
+    "x:2136808167380238545"
+   ],
+   "mode": "full",
+   "prompt": "[5.0-8.2s] FILL IT\nShe turns to the bench and sets the bag down. In goes the laptop, then the bottle, then the book. Each item goes fully inside and stays there. The bag gets visibly heavier.\n\n[8.2-9.6s] LIFT TEST\nShe puts it back on her shoulder, bounces once on her heels and raises her eyebrows, pleasantly surprised.",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@anujbhargava50",
+    "url": "https://x.com/anujbhargava50"
+   },
+   "title": "帆布包承重演示，装入三件物品后提肩试重（节选）",
+   "title_zh": "帆布包承重演示，装入三件物品后提肩试重（节选）",
+   "title_en": "A tote bag takes on weight one item at a time (excerpt)",
+   "original_url": "https://x.com/anujbhargava50/status/2136808167380238545",
+   "video_url": "https://video.twimg.com/amplify_video/2136808137013489664/vid/avc1/720x1280/EzJ_4Aaj88Dl1VnM.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2136808137013489664/img/lYg4Yz7pgHeIEDif.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2136808137013489664/img/lYg4Yz7pgHeIEDif.jpg",
+   "category": "提示词工程",
+   "also_in": []
+  },
+  {
+   "id": "69cdc965f0",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:c9772a39aadd9276",
+    "t:d0c0793c206ca932",
+    "x:2135766966350524461"
+   ],
+   "mode": "full",
+   "prompt": "SCENE & BACKGROUND:\n\nShe sits in the driver's seat of a parked car at dusk, seatbelt off, one elbow on the door. Beige leather seats, a parking lot with a few blurred cars and one street lamp behind the rear window. The phone is propped on the dashboard.\n\nPERFORMANCE:\n\nShe speaks naturally, as if telling a close friend something she just found out. Expressive, confident, slightly playful.\n\nFrequent eyebrow movements, natural blinking, subtle eye widening, spontaneous half smiles, head tilts, small nods and one quick glance out of the side window.\n\nWith her free hand she makes one open-palm gesture and tucks her hair behind her ear once. Head, shoulders and upper body stay naturally animated. Avoid static posture, repetitive gestures and robotic movements.\n\nCAMERA & LIGHTING:\n\nAuthentic iPhone front-camera recording, chest-up framing with her hands entering the frame. Camera slightly below eye level, generous space above her head.\n\nSoft cool daylight from the windshield mixed with a warm dashboard glow. Realistic skin texture, natural shadows, subtle low-light noise, smartphone compression and realistic motion blur.",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@kumo0x",
+    "url": "https://x.com/kumo0x"
+   },
+   "title": "车内独白，开口前的表演设计（节选）",
+   "title_zh": "车内独白，开口前的表演设计（节选）",
+   "title_en": "In-car monologue, performance before dialogue (excerpt)",
+   "original_url": "https://x.com/kumo0x/status/2135766966350524461",
+   "video_url": "https://video.twimg.com/amplify_video/2135746882181763073/vid/avc1/1280x720/kDUc2CK21y4ZEbgH.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2135746882181763073/img/OE1qT6jwdZX-kyrk.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2135746882181763073/img/OE1qT6jwdZX-kyrk.jpg",
+   "category": "广告 / 商业",
+   "also_in": []
+  },
+  {
+   "id": "6e0bc37e6f",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:8e338af8e9cc5aa7",
+    "t:d559a3dc6a720dbf",
+    "x:2137883401944269214"
+   ],
+   "mode": "full",
+   "prompt": "{image1} vertical 9:16 phone propped on a dresser, warm gold glitter wallpaper, adult south asian woman with very long straight black hair, cream long-sleeve button crop top and wide-leg pajama pants with a small red cherry print\n0-3s: throws one arm up and sways, eyes half closed\n3-7s: small steps side to side, lip-syncing, hands near her chest\n7-10s: smiles at the lens and keeps dancing",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@entyper",
+    "url": "https://x.com/entyper"
+   },
+   "title": "亮片墙前的樱桃印花，左右小步与对口型",
+   "title_zh": "亮片墙前的樱桃印花，左右小步与对口型",
+   "title_en": "Cherry print pajamas against a glitter wall",
+   "original_url": "https://x.com/entyper/status/2137883401944269214",
+   "video_url": "https://video.twimg.com/amplify_video/2137734672507359232/vid/avc1/576x980/cRoKzImFliL4R-qy.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2137734672507359232/img/Y0M2PQ7srAkfDdvD.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2137734672507359232/img/Y0M2PQ7srAkfDdvD.jpg",
+   "category": "角色 / 一致性",
+   "also_in": []
+  },
+  {
+   "id": "6e4f4ba876",
+   "added_at": "2027-01-02",
+   "keys": [
+    "t:f988ad38820b0829",
+    "x:2136400393764761792"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/n_gti"
+   },
+   "title": "A shopping trip on a small budget",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/n_gti/status/2136400393764761792",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "70c188eabe",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:ce84b0a5d13b5d4f",
+    "t:01f1bb22f0973c83",
+    "x:2136401008393883970"
+   ],
+   "mode": "full",
+   "prompt": "【】の中のウマ娘の名前と口上を変えて下さい。添付画像1枚\n\n【起点】\n片尾角色名为“【ウマ娘の名前】”。\n第六镜中她本人边跑边说的唯一一句日语是「【口上】」。\n15秒，竖屏9:16，日式手绘运动番的原创SSR抽卡登场。@Image1 只作一名主角的造型参考，多视图也是同一人。开场她已经在冲刺。脚步、摆臂、变线和抢过镜头是主戏。从第一格一路跑进最后的招牌动作，台词也在奔跑中完成。4秒才露完整正脸，7.25秒才露全身，13秒亮出名字。她先转弯，刚才的跑姿还在沿直线向前冲！\n\n【造型】\n守住她的发型、瞳色、马耳与耳饰左右、胜负服轮廓、鞋和尾色。一对马耳，腰后一条尾巴。取衣装上一个最独特的形状作为中奖图案。从名字的意象和口吻找一个动词，把它编进步幅、摆臂、过弯、回头和最后的小表情。每次发明只属于她的变线方式、夸张动作、残影曲线、舞台异变和招牌姿势，笑点也从性格里来。\n\n【形变】\n主角本人逐格换姿势。着地压、蹬地伸、腾空换腿、反侧落地。左膝前送时右臂前摆，换步时左右互换，肩胯反拧。快到极点，支点钉死，近侧轮廓压成三分之一，一格扯出三倍长的弧，下一张关键画骨点归位。发梢再甩过头，衣摆晚到，尾尖最后反向抽回。让每个动作都有后半截。\n每次爆发都能看到刚才的姿势。用三层错开的残像依次重画约2格、5格、9格前的局部轮廓。最近一层还能认出弯膝、肘角、发束的形，第二层只剩衣装主色的断面，最远一层拖出两三个身长的干笔细线。每层沿原路径晚几拍走完相同动作，旧姿势追着新姿势跑，转向时尤其明显。只有本体有完整脸和身体。把拖影钉在跑道的空间里，镜头可以从中穿过。留三道最亮的笔尾一直追到结尾。\n\n【分镜】\n镜01｜0–0.5秒｜PROBE 贴芝横飞，第一帧只有疾掠的鞋边和一根草。后脚还没离画，前脚已经落地弹开。草尖拼起她的专属图形，只差最后一笔。最后一下声响悬着。\n镜02｜0.5–2.25秒｜PARALLEL CLIMB 追着她连续奔跑的步子，沿身体外侧贴身爬升。鞋尖甩到膝侧，翻起的衣摆扫镜，后摆的手指带镜头绕过腰部图案，沿背线蹿过肩峰、发梢，冲到耳尖。每一段跟着一个真实动作换速，始终平视经过的细节。\n镜03｜2.25–2.75秒｜WHIP PAN 她还在跑，听到身后动静，耳先扭、头猛回、肩还在往前。顺着发梢甩到单眼。她不经意地露出一个符合台词的小习惯。眼神突然钉向前方。\n镜04｜2.75–3.25秒｜FISHEYE 接她压肩俯冲，切到轴脚外侧。八毫米鱼眼里鞋纹占七成。脚尖钉地，鞋跟掀起，白栏弯到快折断。蹬开的那格只留一道白裂缝。鞋已经飞走，芝皮才卷成后浪。\n镜05｜3.25–4秒｜LOCKED-ON 咬住眼角。肘先提，手腕后甩，近拳猛地比远处的脸大三倍。前臂在一格里劈成长弧，手已挥过，脸颊才软软弹回。惯性把发梢甩过镜头，上一拍的弧形轮廓还在向前摆。\n镜06｜4–7.25秒｜SPEED-MATCHED ARC 从发丝后追出侧脸，与她同速并跑，一镜绕到正前方倒退，第一次看清整张脸。她大步飞跑着把指定日语台词原样说一次。开口时目光转向观众，重音上压肩换步，尾音上俏皮地抢近半步。随步伐从胸上拉到腰上再贴近，前后交替的手肘、起伏的肩线与飞退的栏柱连续可见。嘴眼清楚，口型逐音对准，手从脸外掠过。短句剩下的时间继续冲刺。\n镜07｜7.25–8.25秒｜SNAP PULLBACK 说完就蹬出一大步。镜头斜退到正侧，第一次耳尖到鞋底全入画。跟足一整个奔跑周期，清楚读到抬膝、前脚扒地、后腿折叠、腾空交替和另一脚接地。衣摆和尾巴在身后抽出两条不同的波。\n镜08｜8.25–9.25秒｜OVERHEAD DIVE 从外肩越到正俯视。她先向外虚晃半步，外脚抓地，肩腰压向弯心，内脚接住，连两步切进内线。残像却沿旧直线冲出两身位，才从同一个脚印一层层折回。镜头从两条轨迹间俯冲，追上她出弯的肩。\n镜09｜9.25–10秒｜SPEED RAMP 把口吻化成她独有的一次换挡，先用两下极短的碎步骗过镜头，再猛然放开大步幅。白栏从慢到快逐根劈过前景，她甩开第一层残像。\n镜10｜10–10.5秒｜LOSE & REACQUIRE 她贴镜掠出画框，相机被骗，跟着上一拍的彩色侧影多走了一小截，随即猛甩，发现本人已抢到前面。她的步子一刻未停。\n镜11｜10.5–11.25秒｜PASS THROUGH 相机沿上一次摆臂的弧线钻过残像，从她身后切到外侧。她压低肩线，收肘，紧接着一次爆发式后蹬。她从最亮的抽卡光旁超出一个身位。衣装上的图形从脚印中拔起，弧线一口气甩到天顶。\n镜12｜11.25–12秒｜WHIP ROLL 入弯时冲出外线的那笔残影从侧面折回，横扫脚前。她脚掌斜蹬，大跨步飞越光痕。腾空时迅速收膝换腿，肩和胯反向拧紧，尾巴绕出巨大的钩。镜头在腰高位置随钩斜翻，落脚前弹回水平。\n镜13｜12–12.5秒｜TRACK BACK 前脚落地，膝弯吸力，后脚划过半圆点地，反弹转肩面向镜头。她刹住前冲，腰还在转，摄影机却后滑半步。草屑、头发、衣角依次冲过她的肩线。\n镜14｜12.5–13秒｜PARALLAX 她借反力打开身体。两道粗影上下合拢，最细一道冲过头。她耳尖一拨，细线弹回，正好补齐开头的缺口。弯道上每一道迟到的轮廓沿原轨迹连续弹开，整座赛场翻出第二层巨型彩绘。爆发只在她身后，脸和手势留白。\n镜15｜13–14.5秒｜ARC GLIDE 她把刚才的小习惯放大成招牌姿势，先给一个帅气的反向假动作，再用手腕一翻把目光带回自己的笑脸。镜头从斜侧滑向正面，耳尖和鞋底留在画内。她的动作收住，尾尖还扫过一条大弧，迟到的手势轮廓贴回指尖。画面下方从13秒到15秒固定显示两行字，上行“SSR”，下行逐字照写开头指定的名字。镜头动，字不动。\n镜16｜14.5–15秒｜EASE OUT 她努力绷住刚才的表情，耳朵和嘴角却抢先暴露真心。最后一丝残像慢半拍才模仿这个小动作，缩成一粒亮点。眼睛最亮时硬切，字留到最后。\n\n【摄影】\n右前方起跑，正面和俯视交代换轴。先让人改变速度，摄影机再追。近处栏柱甩过数根，远处看台只滑一小段。每次擦镜都从上一个动作的出口接回同一动作，奔跑中不重置站姿。\n\n【作画】\n按24格手绘节奏。爆发一拍一，平跑一拍二，变向前压住两三格，立刻抽掉中间画。近大远小，弧形拖画，飞白断线，硬切的彩色赛璐璐阴影，冲击格线色错位，下一格扣回原位。疾驰中偶尔一滴汗擦镜，说话和结尾时眼睛晶亮，脸颊微红。只在末尾显示指定两行字。\n\n【声音】\n左右脚交替敲地，换步加密，掠过镜头后风声才到，残像再带一声细啸。她说话时压低风声，保留奔跑的落脚节奏。冲线前抽空半拍。耳尖拨回最后一笔时，开头欠的一响落下，全场欢呼炸开。最后听见一声轻轻的衣响。只有指定的一句人声。",
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/Ukiyo_il"
+   },
+   "title": "A sprint ends in a rare character card",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/Ukiyo_il/status/2136401008393883970",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "74c809c535",
+   "added_at": "2027-01-02",
+   "keys": [
+    "t:a343ec98faf7ffa9",
+    "x:2136404768105078963"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/wataamekokoko"
+   },
+   "title": "A kiss under a white baseball cap",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/wataamekokoko/status/2136404768105078963",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "音乐 / MV",
+   "also_in": []
+  },
+  {
+   "id": "76fde896d9",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:3cb995b874c4460f",
+    "t:a4dbe6ba9762b3f5",
+    "x:2137495733477712329"
+   ],
+   "mode": "full",
+   "prompt": "分镜时间轴\n0到4秒，极致舒缓温柔，升格\n筝笛独奏，约60到70 BPM，音符稀疏，极轻\n她几乎静止，呼吸带袖，升格腕指如水纹化开，一次深沉的慢落步\n镜头从虚焦玉兰枝后极慢推近，晨光掠过脸和袖口，首半秒看清全身\n\n4秒，突然戛然而止\n音乐与动作同时断掉，留一瞬静止，镜头定住再猛地一沉\n\n4到6秒，上筏，子弹时间\n她从木台纵身跃上湖中竹筏，子弹时间冻住半空，裙摆，水珠，发丝悬停，低机位镜头绕她弧线滑过\n恢复实速落筏，竹筏一晃，水纹荡开，不切镜\n\n6到14秒，疾风骤雨，实速为主\n提速至约100到110 BPM，琵琶轮指渐密，堂鼓催拍，动态最强\n小碎步，两次反向快转，甩袖大开大合，袖子一度铺满画面，裙褶炸开\n镜头最激进，快速360度绕行，贴地仰拍，再高处俯冲，鞋尖裙摆全程可见，廊柱与月洞门错开\n最烈的一转再进升格，裙褶炸开被拉长，然后猛地加速回实速\n\n14到20秒，再开始平息，升格\n渐慢回约60 BPM，音乐渐薄，只剩筝独奏\n动作拉长收慢，长线伸展，深蹲再起，筏上稳稳站住，左脚旁点，手腕如花瓣舒开\n侧身回眸，眼角先笑，筝泛音落下，耳坠衣摆渐静\n镜头缓缓升起拉远，露出整片湖，月洞门与水中倒影，末秒升格定格在眼神",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@0xbawan",
+    "url": "https://x.com/0xbawan"
+   },
+   "title": "雨后园林舞，跃上竹筏的变速长镜头（节选）",
+   "title_zh": "雨后园林舞，跃上竹筏的变速长镜头（节选）",
+   "title_en": "Garden dance from a wooden deck to a bamboo raft (excerpt)",
+   "original_url": "https://x.com/0xbawan/status/2137495733477712329",
+   "video_url": "https://video.twimg.com/amplify_video/2137495643874811904/vid/avc1/720x1280/SCiaFdJKXWfoK8l-.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2137495643874811904/img/IOPkAyNFgxEmYID8.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2137495643874811904/img/IOPkAyNFgxEmYID8.jpg",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "7a37db9e2c",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:727395e1065474ff",
+    "t:217e5445ca28ac0b",
+    "x:2135340690985169366"
+   ],
+   "mode": "full",
+   "prompt": "10秒一镜到底。\n0至2秒：微侧身，低头侧颜，眼睑微垂，晚风拂动鬓边长发，镜头极缓微弧环绕。\n2至3.5秒：眼神先抬起转向镜头，头部随后小幅回转，3.2秒双眸锁定镜头。\n3.5至6.5秒：画面右侧的手从下方缓缓抬入画面，指尖轻轻拢起面颊旁那缕长发，顺着颧骨外侧别到耳后，露出耳廓与下颌线；指尖在耳后短暂停留，再沿颈侧自然滑落，离开画面。动作松弛连贯，略带漫不经心，手始终不遮挡眼睛、鼻子和嘴唇。别发时视线随手微微垂下，手落下时重新抬眼看向镜头。\n6.5至8.5秒：微收下巴，静止凝视，7.2秒自然眨眼一次。几根碎发从耳后滑脱，重新落回颊边。\n8.5至10秒：维持凝视，视线微颤，唇角浮起极淡的笑意，若有若无，轻缓呼吸。\n\n头部总转动不超过20度，动作有自然的快慢变化，不匀速机械旋转，不仰头看天。全片仅眨眼一次，干净完整。只有一只手入画，五指结构正确，手指不变形、不增减、不与头发或脸部穿插。发丝被手指真实带动，不断裂、融化、漂移。骨相、瞳孔、五官全程稳定一致。镜头不推拉，保持胸口以上中近景。",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@alin_zone",
+    "url": "https://x.com/alin_zone"
+   },
+   "title": "蓝调庭院，先抬眼再转头的十秒表演（节选）",
+   "title_zh": "蓝调庭院，先抬眼再转头的十秒表演（节选）",
+   "title_en": "Blue-hour courtyard, a ten-second turn (excerpt)",
+   "original_url": "https://x.com/alin_zone/status/2135340690985169366",
+   "video_url": "https://video.twimg.com/amplify_video/2135339509160218624/vid/avc1/1680x720/2oD-6iBaWbgrCUFW.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2135339509160218624/img/itqrRzECtdoP5Ssh.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2135339509160218624/img/itqrRzECtdoP5Ssh.jpg",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "7e2e0ea0d3",
+   "added_at": "2027-01-02",
+   "keys": [
+    "t:9f141d081e44a495",
+    "x:2136401454734905657"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/ElaraVisionAI"
+   },
+   "title": "Two squeezes of a garlic press",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/ElaraVisionAI/status/2136401454734905657",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "广告 / 商业",
+   "also_in": []
+  },
+  {
+   "id": "8fc275fd1a",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:83cff3823189b167",
+    "t:587dea544c5cb250",
+    "x:2138911348629139674"
+   ],
+   "mode": "full",
+   "prompt": "Step 1 prompt (clay mannequin):\n\"Generate a silent 3D motion capture animation of a young female mannequin walking casually toward the camera in three natural steps, pausing with a relaxed hip shift, raising one hand to tuck imaginary hair behind her ear while tilting her head slightly, and leaning gently closer to the lens with a subtle playful posture. Use a bald, anonymized humanoid mannequin with realistic human anatomy, smooth indistinct facial features, matte light-gray clay skin, fitted monochromatic gray athletic crop top and leggings, and bare feet. High-quality 3D clay render, seamless neutral gray studio background, soft diffused lighting, subtle ambient occlusion and realistic contact shadows. Preserve natural biomechanics, accurate five-finger hand articulation, realistic weight transfer and fluid body movements. Vertical 9:16, 30fps. No visible joints, skeleton overlays, textures, text, watermarks or audio.\"\n\nCopy-paste Step 2 prompt (reference mode):\n\"Transform the reference video into an ultra-realistic handheld smartphone live-action lifestyle video using reference image 1 as the character sheet and reference image 2 as the location reference. Extract ONLY the movements, gestures, poses, timing, body rotations and camera framing from the reference video. Replace the mannequin with the exact person from reference image 1, preserving facial identity, hairstyle, natural skin texture, outfit, and jewelry throughout every frame. Place her naturally in the location from reference image 2 with golden-hour rim lighting, natural wind movement, authentic smartphone camera texture, and zero gray clay artifacts.\"",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@reapi_api",
+    "url": "https://x.com/reapi_api"
+   },
+   "title": "灰模走位转真人，分两步迁移动作",
+   "title_zh": "灰模走位转真人，分两步迁移动作",
+   "title_en": "Clay mannequin to live action in two steps",
+   "original_url": "https://x.com/reapi_api/status/2138911348629139674",
+   "video_url": "https://video.twimg.com/amplify_video/2138911240449851392/vid/avc1/1920x1080/5xmtyx_dkehEOLTc.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2138911240449851392/img/lA4VDEo3ME-lEjUa.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2138911240449851392/img/lA4VDEo3ME-lEjUa.jpg",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "9423c7f1f6",
+   "added_at": "2027-01-02",
+   "keys": [
+    "t:58df2d1c8ecbf621",
+    "x:2136406617935769627"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/marco_a_b_c"
+   },
+   "title": "A cat takes charge of Christmas dinner",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/marco_a_b_c/status/2136406617935769627",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "97ee49461e",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:3f8b07bb2186d621",
+    "t:21ff3cd1ff19b0e0",
+    "x:2137992743662346243"
+   ],
+   "mode": "full",
+   "prompt": "{image1} vertical 9:16 phone at chest height, plain grey wall with one soft spotlight, adult woman with long wavy dark-blonde hair, white crochet crop top, black zip jacket off her shoulders, black shorts\n0-4s: slow sway, one hand on her chest, smiles\n4-8s: opens the jacket, one arm behind her head\n8-14s: arm waves in front of the lens, turns to the side, laughs",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@entyper",
+    "url": "https://x.com/entyper"
+   },
+   "title": "灰墙前手臂波浪，衣袖与投影",
+   "title_zh": "灰墙前手臂波浪，衣袖与投影",
+   "title_en": "Arm waves against a gray wall",
+   "original_url": "https://x.com/entyper/status/2137992743662346243",
+   "video_url": "https://video.twimg.com/amplify_video/2137931988673744896/vid/avc1/720x1260/jCvC7vgKo3qQq63t.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2137931988673744896/img/Jek__w0wXZR0JxE9.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2137931988673744896/img/Jek__w0wXZR0JxE9.jpg",
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "9a68308983",
+   "added_at": "2027-01-02",
+   "keys": [
+    "t:c54f93ebf52cbb58",
+    "x:2136409857737769299"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/wagachanmini"
+   },
+   "title": "A sleepy walk from the bath to bed",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/wagachanmini/status/2136409857737769299",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "9c12bb928e",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:cf752f9f81a93d38",
+    "t:9dff3d7359b37c84",
+    "x:2135843389497364515"
+   ],
+   "mode": "full",
+   "prompt": "【镜头识别与构成】靴子特写双腿占左半屏CASINO招牌占右上；侧面中景她占左三分之一枪手5人占右；头目特写居中；帽檐特写脸占右半屏帽檐压上三分之一耳环垂坠；枪战全景酒馆门廊占满屏；侧翻滚全身居中蓝天占上半部；定格仰拍全身居中。\n【空间背景与色卡】西部小镇木建筑、CASINO招牌、酒馆门廊、沙土地面、蓝天积云。色卡主沙土黄与天蓝、辅白衬衫、阴影深棕木屋、高光正午阳光。\n【西部片氛围】经典西部片质感：正午烈日硬光、长影、热浪扭曲空气、沙尘漂浮、木建筑风化纹理、远处风滚草滚过街道、酒馆门廊阴影与街道暴晒强对比。色调沙土黄加褪色青蓝，胶片颗粒、轻微暗角、高光滚降。节奏先静后爆：对峙段长静默只有风声与靴跟声，枪响后快切爆发，收尾回到寂静街道。配乐口哨加口琴加低音吉他，枪声带空旷回声。\n【镜头卡点与转场】约16镜硬切，切点3.1、5.7、7.9、8.9、10.4、11.6、12.6、13.0、13.4、13.9、14.2、15.3、15.7、16.1、16.4、17.5秒，枪战段0.3-0.5秒快切。转场全硬切。\n【运镜】低机位跟靴上摇、固定对峙、快速推近帽檐、横移枪战、跟随侧翻滚、仰拍定格，每镜一种运镜。",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@sandmrk",
+    "url": "https://x.com/sandmrk"
+   },
+   "title": "西部小镇对峙，机位与动作衔接（节选）",
+   "title_zh": "西部小镇对峙，机位与动作衔接（节选）",
+   "title_en": "Western showdown, blocking and match cuts (excerpt)",
+   "original_url": "https://x.com/sandmrk/status/2135843389497364515",
+   "video_url": "https://video.twimg.com/amplify_video/2135798329305141248/vid/avc1/1280x720/SgY1AuTsDqPJLxxT.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2135798329305141248/img/8AOMeTcm8TBx1xdb.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2135798329305141248/img/8AOMeTcm8TBx1xdb.jpg",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "9c702ec321",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:7a917092c947abd8",
+    "t:c3047637c69b7424",
+    "x:2136192063079055697"
+   ],
+   "mode": "full",
+   "prompt": "{image1} vertical 9:16 iPhone on a table, sunny balcony behind, adult woman with very long straight black hair, small gold huggies, navy fitted sleeveless dress, holding a giant squishy bao toy\n0-4s: \"okay, I've had a week, a real week, and I bought myself this. it's a dumpling\"\n4-9s: squeezes it with both hands, \"and it comes back slowly\"\n9-12s: presses it to her cheek, \"look at it. it forgives you\"\n12-16s: \"took it to work. my manager squeezed it once, she gave me Friday off\"\n16-20s: hugs it, \"it's not food. I have to keep saying that, mostly to myself\"",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@entyper",
+    "url": "https://x.com/entyper"
+   },
+   "title": "巨型饺子解压玩具，边捏边说的产品展示",
+   "title_zh": "巨型饺子解压玩具，边捏边说的产品展示",
+   "title_en": "Giant dumpling stress toy demo",
+   "original_url": "https://x.com/entyper/status/2136192063079055697",
+   "video_url": "https://video.twimg.com/amplify_video/2135395977573867521/vid/avc1/720x1280/39qapKKizFxs4V4U.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2135395977573867521/img/XQXxUWjkEDCq0SvR.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2135395977573867521/img/XQXxUWjkEDCq0SvR.jpg",
+   "category": "广告 / 商业",
+   "also_in": []
+  },
+  {
+   "id": "9dcf9526c8",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:993744de85e36477",
+    "t:b914030a2386cba9",
+    "x:2135711624485126390"
+   ],
+   "mode": "full",
+   "prompt": "【视觉风格与色卡】霓虹粉、金属银、荧光黄、深紫四色基调全程不变。大胆单色背景、扭曲网格、液态反射、破损印刷纹理、锐利高光、强烈色差、正负片反转、故障艺术剪影叠加于实拍画面。背景与图形随音乐节拍几乎每拍切换一次，人物始终彩色真实、不被特效吞没。\n\n【摄影技巧】超广角鱼眼镜头、极端透视、剧烈荷兰角、急加速推镜、连续快拍变焦、高速环绕运镜、连续鞭式摇摄。互动式演出：窥视镜头、手指弹击镜头、抓握相机。以脸部特写为主，全身镜也必须填满画面。绝不静态拍摄、单调动作、远距离拍摄。无所畏惧的表情、挑衁目光、攻击性又带玩味的肢体动作；表情三层在快切中仍成立：视线钉住镜头带挑衅、单边眉毛挑起、嘴角半幅不对称勾笑，呼吸与马尾惯性真实，动作连续不僵。\n\n【闪切纪律】BPM160，重拍每0.375秒一个，切点压重拍。配合重音大量1至3格超短闪切：眼眸特写、伸舌瞬间、指尖、套装线条、锁骨、肌肤高光、双脚、反射光。瞬间切黑白、霓虹二值化、荧光剪影、负片反转，适时穿插鲜明常规脸部画面。不是连续闪烁，是锐利影像强调。生成端若吞闪切镜数，优先保脸部特写、踢腿、指尖、眼眸四类。",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@sandmrk",
+    "url": "https://x.com/sandmrk"
+   },
+   "title": "霓虹时装片，鱼眼镜头与节拍闪切（节选）",
+   "title_zh": "霓虹时装片，鱼眼镜头与节拍闪切（节选）",
+   "title_en": "Fisheye fashion cuts at 160 BPM (excerpt)",
+   "original_url": "https://x.com/sandmrk/status/2135711624485126390",
+   "video_url": "https://video.twimg.com/amplify_video/2135711565559271424/vid/avc1/720x1280/enq2_gvTtp7LQKLN.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2135711565559271424/img/pZtZMndqoEaNUeW0.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2135711565559271424/img/pZtZMndqoEaNUeW0.jpg",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "a55d285018",
+   "added_at": "2027-01-02",
+   "keys": [
+    "t:bd7550784578fc9f",
+    "x:2136411081773883864"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/nama_6800"
+   },
+   "title": "A train through snow and a wrapped present",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/nama_6800/status/2136411081773883864",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "音乐 / MV",
+   "also_in": []
+  },
+  {
+   "id": "adae638759",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:fb39a161c8e6a449",
+    "t:89f57323946b7a29",
+    "x:2138583442355044566"
+   ],
+   "mode": "full",
+   "prompt": "縦3:4、720×960、8秒。音声付き。オリジナルの劇場版手描き2Dアニメの短いMV。ほとこ一人。丸い頬、大きく開いた茶色い瞳、栗色の前髪と本人の右肩の太い三つ編み一本、毛先の小さな赤いリボン、3頭身。各カットで人物が自分から生き生きと動き、視線、口元、指先、髪や服のなびきも丁寧に作画。設定画や分割画面を出さず最初の1コマから本編。曲と動きのアクセントを同期。曲はこの映像のために新規作曲。既存の曲・歌詞・セリフ、舌出し、字幕、ロゴ、暗転はなし。\n\n05_Coat　ほとこと冬の観覧車。05_Coatの4面図だけを参照。からし色のダッフル、チェックのマフラー、白いミトン、赤茶のブーツを正確に。ずっと観客自身がほとこと目が合う一人称の劇場アニメ。繊細な表情芝居。冬の夕暮れから夜のイルミネーションへ。窓の反射、あたたかい息、風で揺れる前髪を丁寧に。\n0〜2秒。雪の降る遊園地。待ちくたびれたように頬を膨らませたほとこがレンズいっぱいに覗き込み、こちらに気づくと瞳を輝かせて駆け寄り、白いミトンをこちらへ伸ばす。\n2〜4秒。手を引かれて走るカメラ。マフラーの端が風になびく。振り返って笑い、向こうの大観覧車を指さす。\n4〜6秒。ゴンドラの向かいの席にカット。夕日の中、窓に顔を寄せる横顔。眼下の街が一斉に点灯し琥珀と青い光が瞳と窓に映る。\n6〜8秒。はっとしてこちらを見る。両手で窓を指して嬉しそうに笑う。窓の向こうに夜景がきらめく。ピアノと弦の温かなポップス、走る足音。点灯で一斉に高く開く旋律。",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@hapinyanlab",
+    "url": "https://x.com/hapinyanlab"
+   },
+   "title": "冬夜摩天轮，第一人称动画（节选）",
+   "title_zh": "冬夜摩天轮，第一人称动画（节选）",
+   "title_en": "Winter Ferris wheel in first person (excerpt)",
+   "original_url": "https://x.com/hapinyanlab/status/2138583442355044566",
+   "video_url": "https://video.twimg.com/amplify_video/2137493139611095040/vid/avc1/720x960/qedNCMNrQ3Yu8d83.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2137493139611095040/img/JGcpzBTPApVatJQU.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2137493139611095040/img/JGcpzBTPApVatJQU.jpg",
+   "category": "动漫 / 风格化",
+   "also_in": []
+  },
+  {
+   "id": "b68fc7def3",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:ddc305ffa931992b",
+    "t:c2f1044d62cfc016",
+    "x:2134398743646457915"
+   ],
+   "mode": "full",
+   "prompt": "CAST, LOCKED: a grey tabby cat in a tiny swim cap; a coach in a team tracksuit by the pool; five judges at a table.\nSCENE: an Olympic aquatic centre: the 3 m springboard on the left, the pool below, packed stands on the right, the judges' table by the water, big scoreboard on the far wall.\nTHE IDEA: a cat competes in the Olympic springboard final and pulls off the dive of the games.\nWHAT HAPPENS, in this order, as one live broadcast: Wide from the stands: the small figure of the cat walks to the end of the springboard; the crowd goes quiet. It bounces once, twice, the board bends deep, and it launches high into the air. A triple somersault high above the pool, seen wide with the crowd below. Cut to the far camera at the end of the pool: it enters the water with almost no splash. The judges hold up five 10s, the stands jump to their feet, the cat climbs out and the coach wraps it in a towel.",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@techhalla",
+    "url": "https://x.com/techhalla"
+   },
+   "title": "虎斑猫跳水决赛，模拟体育转播（节选）",
+   "title_zh": "虎斑猫跳水决赛，模拟体育转播（节选）",
+   "title_en": "A tabby cat in a televised diving final (excerpt)",
+   "original_url": "https://x.com/techhalla/status/2134398743646457915",
+   "video_url": "https://video.twimg.com/amplify_video/2134398019290181632/vid/avc1/1280x720/8DzeVE8TSqf47EeX.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2134398019290181632/img/RFRuwOrh9EWvsEzy.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2134398019290181632/img/RFRuwOrh9EWvsEzy.jpg",
+   "category": "音乐 / MV",
+   "also_in": []
+  },
+  {
+   "id": "b888c1d700",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:acdb88d922422cb3",
+    "t:d883793d8f4a4453",
+    "x:2135731864002588977"
+   ],
+   "mode": "full",
+   "prompt": "【8.8–11.8秒｜第四套造型：纯白高级时装与子弹时间】\n\n画面从明亮白光中恢复，进入纯白色无缝摄影棚。\n\n人物穿着白色高级定制短款西装外套、白色修身内搭、白色高腰宽腿裤和白色厚底时装鞋，搭配简约的银色珠宝。\n\n整体造型干净、明亮、高级。\n\n8.8–9.6秒：\n\n摄影机使用超广角镜头从略低机位向人物快速靠近。\n\n人物随着音乐轻盈地向前踏步，肩膀和身体跟随节奏弹动，带着极具感染力的笑容看向镜头。\n\n明亮的粉紫色与青蓝色霓虹能量轮廓紧贴人物肩膀和身体外缘，随着人物运动形成短暂的发光拖尾。\n\n9.6–9.8秒：\n\n人物自然屈膝下沉，双臂向后轻摆，身体积蓄力量。\n\n摄影机快速降低到接近地面的仰拍位置。\n\n9.8–11.0秒：\n\n在9.8秒强烈的低音Drop重拍上，人物双脚发力，完成一次轻盈而具有时尚表现力的腾空跳跃。\n\n双脚离开地面，双臂自然展开，头发和衣摆受到真实惯性影响向上扬起。\n\n跳跃达到最高点的瞬间，触发电影级三维子弹时间特效。\n\n人物、头发、衣服和周围数百颗悬浮的透明水滴与水晶颗粒同时进入近乎完全静止的时间状态。\n\n摄影机仍然保持流畅运动。\n\n摄影机在真实三维空间中围绕腾空的人物进行约120度的快速弧形环绕。\n\n不同距离的水滴与水晶颗粒产生清晰的空间视差、光线折射和高光闪烁。\n\n人物身体结构完整稳定，腾空姿态自然，面部保持自信的微笑。\n\n一道温暖的琥珀色胶片灼烧光晕沿画面边缘缓慢扫过，形成高级时尚广告的胶片曝光效果。\n\n11.0–11.8秒：\n\n冻结的时间突然恢复高速运动。\n\n悬浮水滴和水晶颗粒瞬间转化为高速飞行的橙红色流星火花。\n\n火花沿着原有三维运动轨迹向摄影机方向爆发，产生强烈的速度拖尾。\n\n摄影机穿过火花，纯白色摄影棚迅速被黑暗吞没。\n\n利用火花与暗场覆盖整个画面的瞬间完成第四次变装。\n\n【11.8–15.0秒｜第五套造型：黑色激光舞台终极造型】\n\n摄影机穿过黑暗，进入深邃纯黑色的高级激光舞台。\n\n人物穿着黑色高级时装皮夹克、黑色修身内搭、黑色高腰皮质长裤、黑色高跟短靴，搭配银色项链、金属腰带和精致的铬金属配饰。",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@songguoxiansen",
+    "url": "https://x.com/songguoxiansen"
+   },
+   "title": "时装变装，水滴凝固后穿越火花（节选）",
+   "title_zh": "时装变装，水滴凝固后穿越火花（节选）",
+   "title_en": "White runway to a black laser stage (excerpt)",
+   "original_url": "https://x.com/songguoxiansen/status/2135731864002588977",
+   "video_url": "https://video.twimg.com/amplify_video/2135731176791048192/vid/avc1/720x1280/OJviYn3qVq2eXgsJ.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2135731176791048192/img/D1ykkBZPtKi43Vx2.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2135731176791048192/img/D1ykkBZPtKi43Vx2.jpg",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "b90fa3ee16",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:359194cc837a6532",
+    "t:08b956c14fe07cf9",
+    "x:2139005361881522511"
+   ],
+   "mode": "full",
+   "prompt": "严格10秒，全程同一手机前置摄像头自拍视角，一镜到底，所有动作发生在同一条连续视频内部。\n\n必须完整呈现两次快速怼脸、一次明显退远、一次完整手指拨发别至耳后并梳理发尾、一次自然侧脸回眸以及最后歪头露出参考图标志性甜美笑容的动作。\n\n全程保持参考图人物的面部身份、披肩发、针织上衣与珍珠项链高度一致。\n\n无背景音乐，严禁任何配乐、歌曲或旋律性音乐；仅保留真实大街嘈杂环境音（车流、胎噪、引擎声、喇叭声、风声）与呼吸、动作音效，严禁生成任何人声。\n\n画面禁止字幕、文字、水印、Logo及任何可读文字。\n\n整个视频必须具有真实年轻女生随手自拍的生活感、临场感、松弛感与令人心动的亲近感。",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@0xmomonifty",
+    "url": "https://x.com/0xmomonifty"
+   },
+   "title": "街头自拍，推近退远与拨发（动作节选）",
+   "title_zh": "街头自拍，推近退远与拨发（动作节选）",
+   "title_en": "Street selfie with a push-in and a hair tuck (motion excerpt)",
+   "original_url": "https://x.com/0xmomonifty/status/2139005361881522511",
+   "video_url": "https://video.twimg.com/amplify_video/2139005263860703232/vid/avc1/720x1280/KFcHVRHc_ODcQZU2.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2139005263860703232/img/GV4d7ZID3GGQsprM.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2139005263860703232/img/GV4d7ZID3GGQsprM.jpg",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "c09cbf2eb3",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:d57cd75850cc1142",
+    "t:8c9b4f61e587b4b4",
+    "x:2136401740815585589"
+   ],
+   "mode": "full",
+   "prompt": "FORMAT: Genuine live TV football broadcast from the main camera gantry, high on the near side of the stadium, long lens. Clean present-day HD, plain natural or stadium light, neutral TV color, everything in focus, the picture fills the whole frame. One single continuous shot, no cuts. The operator pans to follow the action and at the end zooms in steadily until HALLA's face fills a good part of the picture and is clearly recognizable.\nLOCATION: A huge professional football stadium, night, floodlights.\nWHERE EVERYTHING IS, LOCKED, as seen in the picture from the first frame to the last: The camera looks across the pitch from the near side. LEFT: the halfway line. RIGHT: the only goal in the picture, with its goalkeeper. BOTTOM: the near touchline. BACKGROUND: the far stand, full. HALLA's team always attacks from left to right, toward the goal on the right.\nSUBJECTS, LOCKED: HALLA is the man from @Image1: keep exactly his face, shaved bald head, thick dark full beard, eyebrows and skin. He is very tall, 2 meters, 100 kg, broad shoulders. He wears the all-white Real Madrid home kit, exactly like the real one, with the real club crest and sponsor on the chest; the name TECHHALLA and the number 39 are only on the back, and football boots. Take only the identity from the photo; ignore its car, seat belt, hoodie, light and framing. HALLA appears only once and nobody else is bald or looks like him. His ten teammates wear the same kit with other numbers. The rival team wears plain dark blue shirts. One referee. All of them are invented players.\nACTION, in order. The very first frame is already in the middle of the action, understandable without sound:\n1. HALLA already has the ball at the halfway line and shoves it past the first defender.\n2. He keeps running, big heavy strides, and goes past two more defenders who bounce off his shoulder.\n3. He sells the goalkeeper a fake, goes around him on the right and rolls the ball into the empty net.\n4. He keeps running to the near touchline, arms spread like wings, and stops with his face to the camera, out of breath and laughing.\nSFX AND VOICES: the ball being hit, the crowd rising and exploding at the goal, two excited British football commentators.\nCONSTRAINTS: Something new happens every few seconds, no dead time, and the video ends right on the last beat. The layout never changes: left stays left, right stays right, nobody appears from nowhere. Real weight, real physics, correct hands and legs, stable faces, HALLA's face stays the same from beginning to end. Looks exactly like real footage, not cinematic: no film look, no shallow depth of field, no dramatic lighting. Everybody takes it seriously. Normal speed from beginning to end, no slow motion, no replays, natural motion blur. Invented ordinary people, no famous faces. Nobody is hurt, no blood. The only readable text is the name and number on the shirts. No on-screen graphics, no scoreboard, no captions, no date stamp, no added noise or scratches, no fade to black, no black bars, no subtitles, no music.",
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/techhalla"
+   },
+   "title": "A selfie becomes a televised goal",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/techhalla/status/2136401740815585589",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "c10be89464",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:7193a82dcfeb74fd",
+    "t:5dd63bc3e78eaabf",
+    "x:2135303147648123371"
+   ],
+   "mode": "full",
+   "prompt": "11.00–13.00 | SHOT 05\n\n100mm macro product insert at tabletop height. The closed MIREVALE lipstick stands upright on the ivory marble beside her espresso cup. Her fingertips initially steady the tube, then slowly release and withdraw.\n\nWarm sunlight catches the fine gold ridges. The MIREVALE engraving faces the camera, sharp and legible. Softly defocused gingham fabric and ivory porcelain behind it. Hold the composition still. No dialogue.\n\n13.00–15.70 | SHOT 06\n\n85mm intimate close-up of the woman. Her eyes rise from the table towards him. Her freshly applied brick-rose lipstick is clearly visible. She studies him for a brief moment before asking with sincere curiosity.\n\nWOMAN: “Do you wear makeup?”\n\n15.70–18.50 | SHOT 07\n\n85mm matching reverse close-up. His eyes narrow slightly with amusement, smile widening naturally as he answers.\n\nMAN: “No, of course not. I'm a man.”\n\nHe gives a small breath of laughter through his smile, completely comfortable with his answer.\n\n18.50–23.20 | SHOT 08\n\nStatic 85mm close-up of the woman. Hold uninterrupted on her face. She receives his answer, allows a small knowing smile to develop, then gradually relaxes her lips.\n\nWOMAN: “Then... where's your Porsche?”\n\nLeave approximately 1.5 seconds of silence after “Then”. Maintain eye contact throughout the pause. Deliver the remaining words quietly, with dry wit and effortless confidence. Let the smallest hint of satisfaction appear after the question.\n\n23.20–25.00 | SHOT 09\n\nReturn to the original 50mm wide two-shot. His confidence momentarily stalls as he processes her question. She calmly lifts her espresso cup from its saucer. The gold lipstick remains upright beside her cup.\n\nEnd on this quiet moment. No additional dialogue.",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@VibloAI",
+    "url": "https://x.com/VibloAI"
+   },
+   "title": "口红微短剧，从产品特写切向对白反转（节选）",
+   "title_zh": "口红微短剧，从产品特写切向对白反转（节选）",
+   "title_en": "Lipstick microdrama, from product insert to punchline (excerpt)",
+   "original_url": "https://x.com/VibloAI/status/2135303147648123371",
+   "video_url": "https://video.twimg.com/ext_tw_video/2135303122310344704/pu/vid/avc1/720x1280/4a9D4iVjHYYMzzfk.mp4?tag=12",
+   "poster_url": "https://pbs.twimg.com/ext_tw_video_thumb/2135303122310344704/pu/img/tsql27ktyePYrXpl.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/ext_tw_video_thumb/2135303122310344704/pu/img/tsql27ktyePYrXpl.jpg",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "c1632a95a4",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:79498c12e3ecaae5",
+    "t:d5a56b4c3ad16ab7",
+    "x:2136076935822516277"
+   ],
+   "mode": "full",
+   "prompt": "PRODUCT\n\nUse @Image2 as the sole reference for the featured product. Ignore the original sneakers in @Image1 as a product cue.\n\nIf the product is wearable, replace only the corresponding wardrobe item. Preserve its shape, proportions, colors, materials, markings and number of parts across all shots. Multiple views of one item describe the same product.\n\nInfer one familiar use from @Image2 and choose one visible detail to demonstrate. Let that detail drive the action, sound and conversation.\n\nFor an unclear product, show its design or texture. Avoid invented functions, prices, performance claims and extra copies.\n\nSHOT SEQUENCE\n\n0–3s:\nOpen tight on the man already using the product. Catch one small, believable reaction. Keep the product easy to recognize.\n\n3–5.5s:\nCut wider. He invites her to try it. Follow the handoff or pan to her as he steps aside for a stationary item.\n\n5.5–7s:\nCut to her first attempt. She looks down, tries it and reacts before speaking.\n\n7–10.5s:\nMove close to the detail they noticed. Show the action and its physical result in one shot. Keep hands, contact, weight and scale believable.\n\n10.5–15s:\nPull back to both friends. She playfully claims the product, he laughs and answers. Follow her if she walks away with it. End on their reaction.",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@heyitskevinai",
+    "url": "https://x.com/heyitskevinai"
+   },
+   "title": "双参考图开箱，五段式产品演示（节选）",
+   "title_zh": "双参考图开箱，五段式产品演示（节选）",
+   "title_en": "Two-reference product review in five beats (excerpt)",
+   "original_url": "https://x.com/heyitskevinai/status/2136076935822516277",
+   "video_url": "https://video.twimg.com/amplify_video/2136023943937208320/vid/avc1/720x960/MNUxpwqMUmr__Xlp.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2136023943937208320/img/nZcdgYSFC9vmLF4M.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2136023943937208320/img/nZcdgYSFC9vmLF4M.jpg",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "caed5d5ce8",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:fe453bcca7c07d57",
+    "t:05ada505900a3a75",
+    "x:2137934189982871662"
+   ],
+   "mode": "full",
+   "prompt": "IPHONE MICROPHONE\n\nSimulate a phone propped on the sink at chest height. Include tiled-room reverb, mild auto gain, level changes as she leans toward the lens and slight clipping on louder words.\n\nENVIRONMENTAL SFX\n\nGenerate bathroom room tone, a faint tap drip, cap clicks, tube squeeze, fingertip patting on skin, strap and fabric movement and towel brushing, all synced to the action.\n\nFACIAL SYNC\n\nSync lips and jaw to speech, with real skin compression where fingers press, natural blinking and expressions that react to the product before she talks about it.",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@kumo0x",
+    "url": "https://x.com/kumo0x"
+   },
+   "title": "浴室护肤口播，手机收音与口型同步（节选）",
+   "title_zh": "浴室护肤口播，手机收音与口型同步（节选）",
+   "title_en": "Bathroom skincare demo, phone audio and lip sync (excerpt)",
+   "original_url": "https://x.com/kumo0x/status/2137934189982871662",
+   "video_url": "https://video.twimg.com/amplify_video/2136118788936384512/vid/avc1/1280x720/4tAnZsSN-0cSYHMW.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2136118788936384512/img/iG21tlo3-DnmqFz8.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2136118788936384512/img/iG21tlo3-DnmqFz8.jpg",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "cee99bb536",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:8f0e74671dbdeaa3",
+    "t:d62ba648143b7229",
+    "x:2138153571703226687"
+   ],
+   "mode": "full",
+   "prompt": "0–3 seconds: A low-angle trackside camera positioned just inches above a shallow muddy puddle. The approaching rally car is visible in the distance, its headlights reflecting realistically across the uneven water surface. Individual raindrops create tiny overlapping ripples, distorting the reflections.\n\n3–7 seconds: The rally car enters the corner at high speed, sliding sideways with deliberate countersteering. The suspension compresses under weight transfer, tires deform slightly against the uneven terrain, and the front wheels cut through the puddle. A spectacular, physically accurate eruption of muddy water, gravel and wet soil bursts outward. Thousands of individual droplets catch the soft daylight. Heavy clumps of mud follow natural ballistic trajectories while finer water mist lingers in the air.\n\n7–10 seconds: The camera smoothly pans to follow the car accelerating out of the corner. The rear tires dig into the gravel, throwing a dense rooster tail of mud behind the vehicle. Small droplets strike and cling to the camera lens. The car disappears into the misty forest, leaving disturbed puddles, fresh tire tracks and slowly settling airborne particles.",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@rmncore7",
+    "url": "https://x.com/rmncore7"
+   },
+   "title": "雨中森林拉力赛，低机位水花追焦（节选）",
+   "title_zh": "雨中森林拉力赛，低机位水花追焦（节选）",
+   "title_en": "Forest rally car through a puddle (excerpt)",
+   "original_url": "https://x.com/rmncore7/status/2138153571703226687",
+   "video_url": "https://video.twimg.com/amplify_video/2138153514983641088/vid/avc1/1280x720/C42sJ7fRQHXOd6St.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2138153514983641088/img/kUT9hEiMEuWf50EC.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2138153514983641088/img/kUT9hEiMEuWf50EC.jpg",
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "d23d7a6be4",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:13fd9be2e1367355",
+    "t:ef3292c235f7091b",
+    "x:2139153505139237307"
+   ],
+   "mode": "full",
+   "prompt": "你是专业导演。我用一行字告诉你想拍的视频，请按 Muse Video 2 不容易翻车的方式做演出设计。这次只做文字设计。我明确提出之前，不要生成视频。\n\n（在这里用一行字写下想拍的视频。例如：傍晚的东京，一只白猫沿着屋顶跑过去，要有电影感。）\n\n从下面 36 项里，只挑这条视频需要的来设计。不要全部堆上。互相矛盾的指定要避开，并排出优先顺序。\n\n【基本 5 项，必须设计】\n1. 每秒在干什么\n2. 镜头：位置、角度、什么在动、什么不动\n3. 禁止事项：先列出来方便检查，写进生成指令时改成想看到的样子\n4. 声音：环境声、效果声。不要对白或背景音乐，要写明\n5. 开头画面和结尾画面，两段怎么接\n\n【画面】\n6. 一个镜头只做一件事\n7. 角色固定：位置、大小、服装、表情\n8. 光和颜色：时间、冷暖、鲜艳程度\n9. 速度有快有慢\n10. 画面比例：16:9、9:16、4:3、3:4、1:1、21:9\n11. 避免乱生成文字和标志\n12. 构图\n13. 背景疏密和颜色对比\n14. 质感和空气感\n\n【动作】\n15. 物理：重力、加速、头发和衣服怎么动\n16. 视线和表情\n17. 纵深：前景、中间、远景\n18. 镜头：广角、望远、背景虚实\n\n【开工前】\n19. 开头 1 秒抓住人\n20. 不要照抄参考片\n21. 需要循环时才做循环\n22. 分镜：每个镜头和秒数\n23. 要不要角色参考图，包括先用 Muse Image 2 做\n24. 需要时先做大约 4 秒试拍\n25. 合格标准\n26. 好版本怎么留下来\n27. 生成次数怎么分配，给修改留余量\n28. 记下提示词\n\n【收尾】\n29. 两段怎么接\n30. 颜色统一\n31. 清晰度和流畅度：按 720p、每秒 24 帧，后期再处理\n32. 声音对齐和音量平衡\n33. 封面和发布准备\n34. 检查脸、手、衣服、声音错位\n35. 用手机看一遍\n36. 记下别人的反应\n\n【请交出】\n1. 演出设计摘要：选了哪些项、为什么，写短\n2. 分镜表：镜头编号、秒数、内容、镜头、声音\n3. 每个镜头一段能直接粘贴的英文生成提示词\n4. 禁止事项清单，方便检查\n5. 合格标准清单\n6. 开头 5 分钟先做什么\n\n【注意】\n· 我指定的题材、动作、世界观优先\n· 不要擅自加我没要的东西\n· 禁止事项先列出来方便检查，写进画面生成指令时尽量改成想看到的样子\n· 不要对白或音乐时要写明\n· 同一个镜头里的时间安排，不要拆成几次生成\n· 生成提示词里只写画面和声音。剪辑、发布准备、次数管理另外说明\n· 译成英文时，专有名词和台词原文、所用语言保持不变\n· 不清楚就只问我 1 个问题。能不问就继续\n· 判断要不要先试拍。不需要就直接建议正式做\n· 这次只做文字设计。我明确提出之前，不要生成视频。",
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/0xluffy_eth"
+   },
+   "title": "Planning a rooftop run for a white cat",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/0xluffy_eth/status/2139153505139237307",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "d281b6b0a3",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:c29ccb27fc4c50cb",
+    "t:959850067476e7fb",
+    "x:2136965499024285892"
+   ],
+   "mode": "full",
+   "prompt": "8–11s — Close-up. She presses the plush fabric against her cheek, gently squeezing it between her fingers.\n\n‘Wait… this is actually so soft.’\n\nShe brings the fabric toward the camera until it completely covers the lens.\n\n11–16s — Seamless transition. She's now wearing the onesie, standing barefoot in her bedroom. She playfully lifts both ears, bursts into genuine laughter, turns around and discovers the little tail.\n\n‘STOP! It even has a little tail!’",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@SophieNavarrett",
+    "url": "https://x.com/SophieNavarrett"
+   },
+   "title": "睡衣开箱，绒面遮住镜头后切到试穿（节选）",
+   "title_zh": "睡衣开箱，绒面遮住镜头后切到试穿（节选）",
+   "title_en": "Pajama unboxing with a fabric wipe into the try-on (excerpt)",
+   "original_url": "https://x.com/SophieNavarrett/status/2136965499024285892",
+   "video_url": "https://video.twimg.com/amplify_video/2136965449615331328/vid/avc1/1440x2542/fVsPXtR-VfcQWHcK.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2136965449615331328/img/3TSgaXV_B-f8qkVb.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2136965449615331328/img/3TSgaXV_B-f8qkVb.jpg",
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "d54391d7f2",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:bf9f495de3e7ff54",
+    "t:dfa0427498f280d5",
+    "x:2136407877866913867"
+   ],
+   "mode": "full",
+   "prompt": "夕方の小さな喫茶店。窓ぎわの席に、30代の女性（黒いショートヘア、白いシャツ）と、20代の男性（眼鏡、紺のパーカー）が向かい合って座っている。テーブルにはコーヒーカップが2つ。\nカメラ：最初は2人を横から映すミディアムショット。男性が話すときは女性の肩越しに男性を、女性が話すときは男性の肩越しに女性を映す。\nセリフ（日本語・自然な会話のテンポで）：\n女性「ねえ、昨日送った企画書、読んでくれた？」\n男性「読んだよ。正直、3ページ目で泣きそうになった」\n女性「え、そんなに感動した？」\n男性「いや、誤字が多すぎて」\n女性（吹き出して笑う）「最悪！」\n音：店内の小さなジャズ、カップを置く音、最後に2人の笑い声。\n実写の映画のような質感。字幕・テロップ・ロゴは入れない。",
+   "source": {
+    "id": "cheercheung",
+    "repo": "cheercheung/awesome-muse-video-2-demos",
+    "url": "https://github.com/cheercheung/awesome-muse-video-2-demos/blob/main/data/use-cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": "https://x.com/rutinelabo"
+   },
+   "title": "A café joke lands a beat early",
+   "title_zh": null,
+   "title_en": null,
+   "original_url": "https://x.com/rutinelabo/status/2136407877866913867",
+   "video_url": null,
+   "poster_url": null,
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "da9e63ff63",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:5aefa17ae547f623",
+    "t:9778bb9d70c18054",
+    "x:2137746679583711251"
+   ],
+   "mode": "full",
+   "prompt": "【雰囲気】\nパステルのピンク、ラベンダー、ミント、クリーム色。キラキラ、雲、星、リボン。キャラの色は変えない。\n\n【カット】\n0〜1.6秒：ドット絵の空。大きなドット絵のちびキャラが雲に乗って降りてきて、星にタッチ。ハートがはじける。\n1.6〜3.3秒：スクラップブックのページ。ハート、雲、星の形のレース枠が順番に出て、目元、手、顔のアップ。下描きからふわっと色がつく。\n3.3〜5秒：顔のアップから素早く引いて全身へ。ジャンプは1回だけ、ゆっくりめに。軽くしゃがんで、ふわっと跳んで空中で一瞬止まり、両手を広げて笑顔で着地し、そのまま止まる。髪と服がふわっと弾む。背景は淡くぼかした大きなメリーゴーランド。頭、指先、靴は画面から切らない。\n5〜6.6秒：波打つ太いリボンで画面を区切り、髪、えり元、袖、靴のアップ。\n6.6〜8.3秒：パステルの市松模様、四隅にドット絵のちびキャラ。腰から上のアップで、胸の前で両手ハート → 首をかしげて片目だけウィンク。\n8.3〜10秒：雲がカーテンのように左右に開いて、星空の中の顔のアップ。こちらに身を乗り出し、まばたきを1回して、にこっと笑って止まる。",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@yoshi_na04",
+    "url": "https://x.com/yoshi_na04"
+   },
+   "title": "六镜角色介绍，从像素天空到剪贴画（节选）",
+   "title_zh": "六镜角色介绍，从像素天空到剪贴画（节选）",
+   "title_en": "Pastel character intro in six cuts (excerpt)",
+   "original_url": "https://x.com/yoshi_na04/status/2137746679583711251",
+   "video_url": "https://video.twimg.com/amplify_video/2137535925991391232/vid/avc1/720x1280/J9KeTOSQpHtMtWC-.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2137535925991391232/img/QGbKVuUFPnNoJZKs.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2137535925991391232/img/QGbKVuUFPnNoJZKs.jpg",
+   "category": "角色 / 一致性",
+   "also_in": []
+  },
+  {
+   "id": "dd61c703e9",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:b2db558441abf76c",
+    "t:3a3fdf8c3da85ef5",
+    "x:2137895065175429347"
+   ],
+   "mode": "full",
+   "prompt": "0.0–2.0s: She stands in front of the mirror, weight on one hip, holding the red phone at chest height, looking down at the screen with a calm unbothered expression. Slight handheld sway.\n2.0–4.0s: She brushes a strand of hair behind her ear with her free hand, glances up from the screen into the mirror, and gives a small playful smirk.",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@aCRRAV",
+    "url": "https://x.com/aCRRAV"
+   },
+   "title": "镜前自拍，视线从手机移到镜中（节选）",
+   "title_zh": "镜前自拍，视线从手机移到镜中（节选）",
+   "title_en": "Mirror selfie with a glance from screen to reflection (excerpt)",
+   "original_url": "https://x.com/aCRRAV/status/2137895065175429347",
+   "video_url": "https://video.twimg.com/amplify_video/2137894467571003394/vid/avc1/720x1280/rud5M38zSz1DnjId.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2137894467571003394/img/Mb1BMyJkaDWxxXV0.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2137894467571003394/img/Mb1BMyJkaDWxxXV0.jpg",
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "ddaaa196bc",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:1ab45d5da7681623",
+    "t:68bf4ae64270da43",
+    "x:2139069624209567869"
+   ],
+   "mode": "full",
+   "prompt": "CAMERA\nStationary iPhone front-facing camera positioned at chest height with a slightly upward angle. Single continuous take. All framing changes result from her physically moving toward or away from the camera. No zooms or cuts.\n\nMOTION & TIMELINE\n\n0–1.5s: Start close to the camera with a neutral expression, looking directly into the lens. Take two small steps backward, placing both hands on her hips.",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@simonecanciello",
+    "url": "https://x.com/simonecanciello"
+   },
+   "title": "健身展示，固定手机靠退步调整景别（节选）",
+   "title_zh": "健身展示，固定手机靠退步调整景别（节选）",
+   "title_en": "A fitness pose framed by two steps back (excerpt)",
+   "original_url": "https://x.com/simonecanciello/status/2139069624209567869",
+   "video_url": "https://video.twimg.com/amplify_video/2139069561999708160/vid/avc1/1080x1920/zcJf64xui6iyub-T.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2139069561999708160/img/eC1WE5MZ38eayWhG.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2139069561999708160/img/eC1WE5MZ38eayWhG.jpg",
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "ed1a4726c7",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:9e40267d9258e51c",
+    "t:5bf954e050941f3e",
+    "x:2138591490150379958"
+   ],
+   "mode": "full",
+   "prompt": "{image1} vertical 9:16 phone on a low tripod, empty bedroom with white doors and late sun on a wooden floor, adult woman with long wavy light-brown hair, white crop tank, navy wide-leg sweatpants, white sneakers\n0-4s: wide stance, bends her wrists by her shoulders, then points to the side\n4-8s: crosses her arms at chest height and opens both hands\n8-14s: steps closer to the lens, then both hands behind her head",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@entyper",
+    "url": "https://x.com/entyper"
+   },
+   "title": "低机位全身舞，交叉手臂后靠近镜头",
+   "title_zh": "低机位全身舞，交叉手臂后靠近镜头",
+   "title_en": "Low tripod, wide stance and a step forward",
+   "original_url": "https://x.com/entyper/status/2138591490150379958",
+   "video_url": "https://video.twimg.com/amplify_video/2138037574895534080/vid/avc1/720x1280/UNS5Iv8e8Pb92bV6.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2138037574895534080/img/fHOSFWzGrU_qUplH.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2138037574895534080/img/fHOSFWzGrU_qUplH.jpg",
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "f08c1ad568",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:2ad07c6affde06c2",
+    "t:b7f3de7b42fa7095",
+    "x:2138970632322719841"
+   ],
+   "mode": "full",
+   "prompt": "{image1} vertical 9:16 handheld phone, warm room with a round backlit mirror, candles and dark-red flowers, adult woman with long wavy pink hair, black fitted dress, dark-red nails\n0-3s: camera moves toward the mirror, she brushes her hair back\n3-7s: talks to her reflection, both hands in her hair\n7-10s: tilts her head, smiles and holds the look",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@entyper",
+    "url": "https://x.com/entyper"
+   },
+   "title": "圆镜前整理粉发，三段手持运镜",
+   "title_zh": "圆镜前整理粉发，三段手持运镜",
+   "title_en": "Pink hair in a backlit mirror, three handheld beats",
+   "original_url": "https://x.com/entyper/status/2138970632322719841",
+   "video_url": "https://video.twimg.com/amplify_video/2138023996029333504/vid/avc1/576x1024/RdDyauuuYWiUf0al.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2138023996029333504/img/3Q_dPaKsmmAIfwg8.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2138023996029333504/img/3Q_dPaKsmmAIfwg8.jpg",
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "f1a745fc51",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:d0afed528d3a9d6f",
+    "t:760391bd9134297e",
+    "x:2135336846242574412"
+   ],
+   "mode": "full",
+   "prompt": "Real live-action footage from a wide-angle action camera bolted low to the front of a wooden dog sled, looking forward over the red sled bag. One single continuous shot: the camera never leaves its mount and we ride every bump with it. Night in a snowy forest, lit only by the musher's warm headlamp from behind. Clean, sharp image, natural fur and snow, real speed.\n\nLocked: six huskies in three pairs, pulling one red sled on one central line, all running away from the camera. The two lead dogs are a white one on the left and a black one on the right. The musher is behind the camera, only heard.\n\n0-4s: The team runs flat out down a narrow trail between snow-loaded firs. The headlamp beam bounces over their backs.\n4-7s: The trail bends right. The dogs lean into it pair after pair, the sled slides wide and a branch drops its snow over the bag.\n7-10s: The trail straightens and begins to fall toward a pale opening between the trees. The dogs speed up.\n\nAudio: runners hissing on snow, panting, harness clinks, the musher calling \"Gee! Gee!\" No music.",
+   "source": {
+    "id": "joguray",
+    "repo": "joguray821/muse-video-prompts-hub",
+    "url": "https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@techhalla",
+    "url": "https://x.com/techhalla"
+   },
+   "title": "雪橇犬穿林，60 秒长镜头的开场（节选）",
+   "title_zh": "雪橇犬穿林，60 秒长镜头的开场（节选）",
+   "title_en": "Dog sled chase, the opening ten seconds (excerpt)",
+   "original_url": "https://x.com/techhalla/status/2135336846242574412",
+   "video_url": "https://video.twimg.com/amplify_video/2135336357140561920/vid/avc1/1280x720/RFmuvo1iOsJY3iSa.mp4?tag=29",
+   "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2135336357140561920/img/z5lwxtVZSjJdiHQa.jpg",
+   "model": "Muse Video 2",
+   "duration": null,
+   "ratio": null,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2135336357140561920/img/z5lwxtVZSjJdiHQa.jpg",
+   "category": "动作 / 武打",
    "also_in": []
   }
  ]

@@ -1,7 +1,7 @@
 # 自动同步案例库（Meta Muse Video 2）
 
 > 本页由 GitHub Actions 从多个公开上游仓库每日自动合并生成，按提示词去重并保留作者与来源署名。
-> 共 **1687** 条案例，最后同步：**2026-12-31**。结构化数据见 `data/cases.json`。
+> 共 **1754** 条案例，最后同步：**2027-01-02**。结构化数据见 `data/cases.json`。
 
 ## 案例目录
 
@@ -57,7 +57,7 @@
 - [A skincare routine at arm’s length](https://x.com/OriSilver/status/2134499235877793929) · 来源 `cheercheung`
 - [13 秒弱光卧室前置自拍口播 UGC（近景按压脸颊微距写实脚本）](https://x.com/heyitskevinai/status/2137609273429651741) · 来源 `mofa`
 
-### 其他案例（521）
+### 其他案例（545）
 
 - [An interview lit from one side](https://x.com/arcads_ai/status/2133861231089820120) · 来源 `cheercheung`
 - [Thirty seconds from one portrait](https://x.com/CHAO2U_AI/status/2133943162699936191) · 来源 `cheercheung`
@@ -452,7 +452,7 @@
 - [A resistance band in a home workout](https://x.com/Ciri_ai/status/2133899483142631495) · 来源 `cheercheung`
 - [A pink mascot introduces a serum](https://x.com/1_picomimi/status/2133369515211882599) · 来源 `cheercheung`
 - [Five o’clock on a Tokyo platform](https://x.com/CHAO2U_AI/status/2133698852897309159) · 来源 `cheercheung`
-- [Following a BMX rider across Tokyo rooftops](https://x.com/sakisuta_/status/2133882931232022945) · 来源 `cheercheung`
+- [屋顶 BMX 追拍，第一人称鱼眼视角](https://x.com/sakisuta_/status/2133882931232022945) · 来源 `cheercheung`
 - [长滑板下坡·10 秒叠接](https://x.com/Kashiko_AIart/status/2116460269664670066) — @Kashiko_AIart · 来源 `apimodels`
 - [Two views of a chess endgame](https://x.com/Ciri_ai/status/2133416340346323310) · 来源 `cheercheung`
 - [A plush driver drifts around the track](https://x.com/cleosoleil/status/2133387941317906835) · 来源 `cheercheung`
@@ -580,8 +580,32 @@
 - [A rope swing above the clockwork city](https://x.com/allforbigfire/status/2137021897690992736) · 来源 `cheercheung`
 - [27 秒大雪纷飞中的中式古刹飞檐、雪松与崖壁石窟佛像长镜头](https://x.com/yunjinbai/status/2138097750990618713) · 来源 `mofa`
 - [A carp climbs a waterfall and becomes a dragon](https://x.com/allforbigfire/status/2137022265493778460) · 来源 `cheercheung`
+- [甜品店迎客，鞠躬与手势连拍（节选）](https://x.com/hapinyanlab/status/2137858667898945994) — @hapinyanlab · 来源 `joguray`
+- [Santa on the night shift](https://x.com/petrroyce/status/2136411213538181535) · 来源 `cheercheung`
+- [Cocoa and a guitar by the Christmas tree](https://x.com/n_gti/status/2136404876850811311) · 来源 `cheercheung`
+- [冬日弓道，拉弦到命中的四个切点（节选）](https://x.com/hapinyanlab/status/2137496279643029878) — @hapinyanlab · 来源 `joguray`
+- [派对换装，响指落点对齐服装切换（节选）](https://x.com/nukegala83/status/2135691896152293712) — @nukegala83 · 来源 `joguray`
+- [厨房随拍，提壶喝奶时下巴和手的配合（节选）](https://x.com/chrisonss/status/2139083372236316701) — @chrisonss · 来源 `joguray`
+- [云海列车，车窗近景切向巨鲸航拍（节选）](https://x.com/hapinyanlab/status/2136409117220810860) — @hapinyanlab · 来源 `joguray`
+- [A top hat, a rooftop and a night flight](https://x.com/amurobaka/status/2136414825240822009) · 来源 `cheercheung`
+- [A street football game comes right up to the lens](https://x.com/AIMevzulari/status/2136199557889552555) · 来源 `cheercheung`
+- [洗手台固定镜头，肩部与手臂节拍](https://x.com/entyper/status/2138282622618886173) — @entyper · 来源 `joguray`
+- [街舞定格，贴地机位与鞋底透视（节选）](https://x.com/hapinyanlab/status/2138221060545991146) — @hapinyanlab · 来源 `joguray`
+- [黑色黏液怪，从水洼出现再融化](https://x.com/sakisuta_/status/2138479631296807417) — @sakisuta_ · 来源 `joguray`
+- [One croissant, two café videos](https://x.com/NovaC2001/status/2136404587783623066) · 来源 `cheercheung`
+- [魔术帽里的意外，帽内仰拍到揭晓（节选）](https://x.com/hapinyanlab/status/2136771506130858458) — @hapinyanlab · 来源 `joguray`
+- [Santa delivers to the final boss](https://x.com/yume_suisho/status/2136401568853528716) · 来源 `cheercheung`
+- [A shopping trip on a small budget](https://x.com/n_gti/status/2136400393764761792) · 来源 `cheercheung`
+- [灰墙前手臂波浪，衣袖与投影](https://x.com/entyper/status/2137992743662346243) — @entyper · 来源 `joguray`
+- [A sleepy walk from the bath to bed](https://x.com/wagachanmini/status/2136409857737769299) · 来源 `cheercheung`
+- [雨中森林拉力赛，低机位水花追焦（节选）](https://x.com/rmncore7/status/2138153571703226687) — @rmncore7 · 来源 `joguray`
+- [睡衣开箱，绒面遮住镜头后切到试穿（节选）](https://x.com/SophieNavarrett/status/2136965499024285892) — @SophieNavarrett · 来源 `joguray`
+- [镜前自拍，视线从手机移到镜中（节选）](https://x.com/aCRRAV/status/2137895065175429347) — @aCRRAV · 来源 `joguray`
+- [健身展示，固定手机靠退步调整景别（节选）](https://x.com/simonecanciello/status/2139069624209567869) — @simonecanciello · 来源 `joguray`
+- [低机位全身舞，交叉手臂后靠近镜头](https://x.com/entyper/status/2138591490150379958) — @entyper · 来源 `joguray`
+- [圆镜前整理粉发，三段手持运镜](https://x.com/entyper/status/2138970632322719841) — @entyper · 来源 `joguray`
 
-### 动作 / 武打（261）
+### 动作 / 武打（280）
 
 - [登顶盲测第一视频模型社区实测反馈](https://x.com/bobolv235824/status/2133364050167763329) — @bobolv235824 · 来源 `beatapi`
 - [南方乡村细雨田野](https://x.com/yangleiocx3/status/2106341712100532723) — @yangleiocx3 · 来源 `apimodels`
@@ -844,8 +868,27 @@
 - [48 秒合成器流行单曲《El Cassette》复古磁带微电影转 3D 霓虹公路飙车 MV](https://x.com/MarcAstr0/status/2138381640519102904) · 来源 `mofa`
 - [15 秒手持卧室自然光护肤精华真实口播 UGC（含完整原文提示词）](https://x.com/salbareesh/status/2138287227021279389) · 来源 `mofa`
 - [Kling 4.5 (1080p) vs Muse Video 2 (720p) 同题对比：白发热血番主角直冲巨兽烈焰（60 秒）](https://x.com/ItsAIAndy/status/2138213574522577347) · 来源 `mofa`
+- [水彩港湾，灯塔与飞艇的十二镜（节选）](https://x.com/sandmrk/status/2135913641308533099) — @sandmrk · 来源 `joguray`
+- [古风托腮特写，眼神与嘴角的三层变化（节选）](https://x.com/sandmrk/status/2135672033287512496) — @sandmrk · 来源 `joguray`
+- [仙本那旅行短片，23 镜通用公式（节选）](https://x.com/nima2qisi2/status/2138960932424544423) — @nima2qisi2 · 来源 `joguray`
+- [停车场双人对白，座位与披萨盒的调度（节选）](https://x.com/VibloAI/status/2135356051633405995) — @VibloAI · 来源 `joguray`
+- [手机一镜到底，从摆歪机位到拉链卡住（节选）](https://x.com/lopez_gillopez/status/2138352673774776819) — @lopez_gillopez · 来源 `joguray`
+- [粉色亮片裙，电梯里的四拍动作](https://x.com/entyper/status/2138724958700462553) — @entyper · 来源 `joguray`
+- [A sprint ends in a rare character card](https://x.com/Ukiyo_il/status/2136401008393883970) · 来源 `cheercheung`
+- [雨后园林舞，跃上竹筏的变速长镜头（节选）](https://x.com/0xbawan/status/2137495733477712329) — @0xbawan · 来源 `joguray`
+- [蓝调庭院，先抬眼再转头的十秒表演（节选）](https://x.com/alin_zone/status/2135340690985169366) — @alin_zone · 来源 `joguray`
+- [灰模走位转真人，分两步迁移动作](https://x.com/reapi_api/status/2138911348629139674) — @reapi_api · 来源 `joguray`
+- [西部小镇对峙，机位与动作衔接（节选）](https://x.com/sandmrk/status/2135843389497364515) — @sandmrk · 来源 `joguray`
+- [霓虹时装片，鱼眼镜头与节拍闪切（节选）](https://x.com/sandmrk/status/2135711624485126390) — @sandmrk · 来源 `joguray`
+- [街头自拍，推近退远与拨发（动作节选）](https://x.com/0xmomonifty/status/2139005361881522511) — @0xmomonifty · 来源 `joguray`
+- [A selfie becomes a televised goal](https://x.com/techhalla/status/2136401740815585589) · 来源 `cheercheung`
+- [口红微短剧，从产品特写切向对白反转（节选）](https://x.com/VibloAI/status/2135303147648123371) — @VibloAI · 来源 `joguray`
+- [双参考图开箱，五段式产品演示（节选）](https://x.com/heyitskevinai/status/2136076935822516277) — @heyitskevinai · 来源 `joguray`
+- [浴室护肤口播，手机收音与口型同步（节选）](https://x.com/kumo0x/status/2137934189982871662) — @kumo0x · 来源 `joguray`
+- [Planning a rooftop run for a white cat](https://x.com/0xluffy_eth/status/2139153505139237307) · 来源 `cheercheung`
+- [雪橇犬穿林，60 秒长镜头的开场（节选）](https://x.com/techhalla/status/2135336846242574412) — @techhalla · 来源 `joguray`
 
-### 动漫 / 风格化（45）
+### 动漫 / 风格化（46）
 
 - [宣纸水墨红白灵狐雨中跃竹桥（16:9文生视频）](https://plykit.ai/muse-video-2/prompts?case=MV2-15) — Plykit Lab · 来源 `plykitai`
 - [原创动画原片对比 Muse Video 2 同提示词+参考图重绘](https://x.com/DorayakiWalk/status/2133434753030504913) · 来源 `mofa`
@@ -892,6 +935,7 @@
 - [尾帧接续链式生成 20 秒 3D 铁匠铺动画：跨段人物零脸崩实测](https://x.com/SSGREAPER_/status/2137704820723318963) · 来源 `mofa`
 - [15 秒少年漫 2D 动画卧室倒立训练多镜锁角（参考图转视频）](https://x.com/kumo0x/status/2137991351786782816) · 来源 `mofa`
 - [15 秒元气 Q 版二次元角色波点背景轻快热舞循环](https://x.com/IaaIto/status/2138085891914756100) · 来源 `mofa`
+- [冬夜摩天轮，第一人称动画（节选）](https://x.com/hapinyanlab/status/2138583442355044566) — @hapinyanlab · 来源 `joguray`
 
 ### 对话 / 音效（36）
 
@@ -932,7 +976,7 @@
 - [Dialogue, a backflip and a wardrobe change](https://x.com/ccb117117/status/2135155097755631843) · 来源 `cheercheung`
 - [Kling 4.5 (1080p) vs Muse Video 2 (720p) 同题对比：橘猫铁板烧大厨每道菜先偷吃一口（60 秒）](https://x.com/ItsAIAndy/status/2138455292236992896) · 来源 `mofa`
 
-### 广告 / 商业（96）
+### 广告 / 商业（100）
 
 - [30 秒短视频与高质图像管线的行业影响](https://x.com/xminipopo/status/2133353365388349457) — @xminipopo · 来源 `beatapi`
 - [A production line for tiny green characters](https://x.com/TlanoAI/status/2133856572963221893) · 来源 `cheercheung`
@@ -1030,8 +1074,12 @@
 - [21 秒一镜追随：女子在热闹商业街穿梭人群连续颠球奔跑（含原文提示词）](https://x.com/SuzukiMisaki04/status/2138039865094889715) · 来源 `mofa`
 - [27 秒白板代谢科普口播单镜复刻实测（Muse Video 2 增强版）](https://x.com/maxxmalist/status/2138345856608751948) · 来源 `mofa`
 - [15 秒毛绒角色 Jolly 跃出深夜涩谷巨屏广告牌（参考图转视频）](https://x.com/___mochi_mlife/status/2138423920814682250) · 来源 `mofa`
+- [An ice dive and a crowded ski station](https://x.com/Picsart/status/2136404095757959620) · 来源 `cheercheung`
+- [车内独白，开口前的表演设计（节选）](https://x.com/kumo0x/status/2135766966350524461) — @kumo0x · 来源 `joguray`
+- [Two squeezes of a garlic press](https://x.com/ElaraVisionAI/status/2136401454734905657) · 来源 `cheercheung`
+- [巨型饺子解压玩具，边捏边说的产品展示](https://x.com/entyper/status/2136192063079055697) — @entyper · 来源 `joguray`
 
-### 提示词工程（17）
+### 提示词工程（18）
 
 - [Arena.ai 图像榜头部排名与低成本表现](https://x.com/arena/status/2133339114162512208) — @arena · 来源 `beatapi`
 - [同提示词代际对比：Muse 内置初代模型 vs Muse Video 2（夜景海风人像）](https://x.com/MeME2P00/status/2134172396798292375) · 来源 `mofa`
@@ -1050,6 +1098,7 @@
 - [NeRF 核心作者实测剥橘子：Muse Video 2（54.6 秒 / $0.80）对比 Codex + Blender（8.4 小时 / $315）](https://x.com/BenMildenhall/status/2136197002346263020) · 来源 `mofa`
 - [HappyWan vs Muse Video 2：30 秒圣诞金毛幼犬横向对比](https://x.com/iamahmedfaraz66/status/2136349476696539202) · 来源 `mofa`
 - [Muse Video 2 原片 vs 虚幻引擎 MetaHuman 表情重演横向对比（10 秒）](https://x.com/grankovsky/status/2137705170561904849) · 来源 `mofa`
+- [帆布包承重演示，装入三件物品后提肩试重（节选）](https://x.com/anujbhargava50/status/2136808167380238545) — @anujbhargava50 · 来源 `joguray`
 
 ### 特效 / 实验（4）
 
@@ -1058,7 +1107,7 @@
 - [From a magic burst to a game effect](https://x.com/kevin_t_ngo/status/2133594565752021034) · 来源 `cheercheung`
 - [悬浮白瓷杯倾泻紫水晶花瓣、星尘与蝶群 15 秒唯美空镜](https://x.com/zeng_wt/status/2136976398489104547) · 来源 `mofa`
 
-### 电影 / 剧情（461）
+### 电影 / 剧情（469）
 
 - [A pancake meets a ceiling fan](https://x.com/zentalksai/status/2133338183329050829) · 来源 `cheercheung`
 - [翡翠洞窟·发光锦鲤泉](https://x.com/hanagekkou/status/2115708607497138599) — @hanagekkou · 来源 `apimodels`
@@ -1521,6 +1570,14 @@
 - [20 秒写实脑洞短片《人生狂按 Ctrl+Z》水倒流、杯复原一路撤回侏罗纪](https://x.com/du_zt523523523/status/2138432925624652090) · 来源 `mofa`
 - [10 秒新年镜饼造型毛绒小团子雪景榻榻米贺岁短片](https://x.com/micchan_works/status/2138420814131462627) · 来源 `mofa`
 - [81 秒霓虹酒吧时空穿越科幻对话短片《Dying to Meet You》](https://x.com/soundsof_echoes/status/2138313145307353200) · 来源 `mofa`
+- [晨雾山谷，沿河缓摇的长镜头](https://x.com/KeaMorganink/status/2138979894260650276) — @KeaMorganink · 来源 `joguray`
+- [眼镜广告，从铬金属微距推向琥珀镜片（节选）](https://x.com/rovvmut_/status/2136708075759513707) — @rovvmut_ · 来源 `joguray`
+- [冲浪生活方式广告，单图七词](https://x.com/KChap75151/status/2136492167023440221) — @KChap75151 · 来源 `joguray`
+- [记忆诊所，父女对话与前景虚焦（节选）](https://x.com/maxescu/status/2135469357933445389) — @maxescu · 来源 `joguray`
+- [八人拜年，两段接拍与轮流对白](https://x.com/AJCreatesAI/status/2138621214969000283) — @AJCreatesAI · 来源 `joguray`
+- [A cat takes charge of Christmas dinner](https://x.com/marco_a_b_c/status/2136406617935769627) · 来源 `cheercheung`
+- [时装变装，水滴凝固后穿越火花（节选）](https://x.com/songguoxiansen/status/2135731864002588977) — @songguoxiansen · 来源 `joguray`
+- [A café joke lands a beat early](https://x.com/rutinelabo/status/2136407877866913867) · 来源 `cheercheung`
 
 ### 短剧 / 连续叙事（6）
 
@@ -1553,7 +1610,7 @@
 - [One green chair across the seasons](https://x.com/PUNPUNinuhime/status/2133374068724576605) · 来源 `cheercheung`
 - [A plush editor gets another revision](https://x.com/yunojuno6/status/2134859913293975775) · 来源 `cheercheung`
 
-### 角色 / 一致性（92）
+### 角色 / 一致性（97）
 
 - [地下停车场·冷光](https://x.com/beizhi606/status/2115743677985542411) — @beizhi606 · 来源 `apimodels`
 - [Two takes from one character drawing](https://x.com/SaltyPie_ai/status/2133471629871354244) · 来源 `cheercheung`
@@ -1647,8 +1704,13 @@
 - [9 秒单句提示词视频角色替换：精准锁住原微表情与光影机位](https://x.com/MdHamid_10/status/2137658054800023860) · 来源 `mofa`
 - [30 秒一气呵成敦煌大漠红绫中国古典舞直出（零人物飘移穿模）](https://x.com/du_zt523523523/status/2138073739359404485) · 来源 `mofa`
 - [29 秒独立游戏 #Afterworld 水墨笔触打击特效生成与精灵图实装演示](https://x.com/mikewty/status/2138381554326065447) · 来源 `mofa`
+- [摇滚舞台，镜头穿过琴弦看向人物（节选）](https://x.com/hapinyanlab/status/2136046733453033928) — @hapinyanlab · 来源 `joguray`
+- [洗手池旁的固定机位，边准备边口播（节选）](https://x.com/heyitskevinai/status/2138684106485444786) — @heyitskevinai · 来源 `joguray`
+- [新年振袖舞，羊耳和袖摆的时间差（节选）](https://x.com/hapinyanlab/status/2138945833144066307) — @hapinyanlab · 来源 `joguray`
+- [亮片墙前的樱桃印花，左右小步与对口型](https://x.com/entyper/status/2137883401944269214) — @entyper · 来源 `joguray`
+- [六镜角色介绍，从像素天空到剪贴画（节选）](https://x.com/yoshi_na04/status/2137746679583711251) — @yoshi_na04 · 来源 `joguray`
 
-### 音乐 / MV（80）
+### 音乐 / MV（85）
 
 - [A dance in a narrow hallway](https://x.com/simonecanciello/status/2133949401366208833) · 来源 `cheercheung`
 - [A photograph at a black-tie dinner](https://x.com/gizakdag/status/2133947817009762691) · 来源 `cheercheung`
@@ -1730,15 +1792,20 @@
 - [15 秒五色和服极速换装光效音乐 MV](https://x.com/jizomae/status/2136258008044761433) · 来源 `mofa`
 - [A kitchen song with a cup of tea](https://x.com/Jimmy_kkj/status/2134897477522522499) · 来源 `cheercheung`
 - [A New Year fan dance in pale ink](https://x.com/allforbigfire/status/2137022906416935095) · 来源 `cheercheung`
+- [A tiny carol singer with two handbells](https://x.com/muse_to_nichijo/status/2136401223729492410) · 来源 `cheercheung`
+- [室内高尔夫，固定机位挥杆与收杆（节选）](https://x.com/AJCreatesAI/status/2136815660781150278) — @AJCreatesAI · 来源 `joguray`
+- [A kiss under a white baseball cap](https://x.com/wataamekokoko/status/2136404768105078963) · 来源 `cheercheung`
+- [A train through snow and a wrapped present](https://x.com/nama_6800/status/2136411081773883864) · 来源 `cheercheung`
+- [虎斑猫跳水决赛，模拟体育转播（节选）](https://x.com/techhalla/status/2134398743646457915) — @techhalla · 来源 `joguray`
 
 ## 来源统计
 
 | 来源仓库 | 许可 | 完整提示词 | 仅链接 |
 |---|---|---:|---:|
-| [cheercheung](https://github.com/cheercheung/awesome-muse-video-2-demos) | MIT | 811 | 0 |
+| [cheercheung](https://github.com/cheercheung/awesome-muse-video-2-demos) | MIT | 829 | 0 |
 | [apimodels](https://github.com/apimodels/muse-video-2-prompts) | MIT | 319 | 0 |
 | [mofa](https://github.com/mofa-si/awesome-muse-video-2-videos) | MIT | 227 | 0 |
 | [beatapi](https://github.com/BeatAPI/awesome-muse-video-2-prompts) | MIT | 210 | 0 |
+| [joguray](https://github.com/joguray821/muse-video-prompts-hub) | MIT | 80 | 0 |
 | [freebeatfit](https://github.com/freebeatfit/awesome-muse-video-2-prompts) | MIT | 56 | 0 |
 | [plykitai](https://github.com/plykitai/awesome-muse-video-2-prompts) | MIT | 33 | 0 |
-| [joguray](https://github.com/joguray821/muse-video-prompts-hub) | MIT | 31 | 0 |
